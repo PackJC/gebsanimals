@@ -1,0 +1,229 @@
+EffectDef {
+ Emitors {
+  EmitorDef Animated1 {
+   ConeAngle 360 0 90
+   MaxNum 1
+   Offset 0 0.05 0
+   Angles -90 0 0
+   Material "{4F0915FB17D620A0}Graphics/Particles/materials/character/blood_anim_01.emat"
+   CenterX 0
+   CenterY 0.735
+   SizeMultiplier 1
+   SizeRND 0
+   RandomRotDir 0
+   VelAngle 1
+   RandomAngle 0
+   Sort 0
+   BillboardingType Full
+   Velocity 1
+   VelocityRND 1
+   AirResistance 1
+   GravityMultiply 0
+   AnimOnce 1
+   AnimFPS 30
+   LifetimeByAnim 1
+   RandomFrame 0
+   LifeTime 2
+   LifeTimeRND 1
+   Color {
+    0 1 1 0.2778 1 1 1 0.2778
+   }
+   Alpha {
+    0 1 0.71539 0.57595 1 0
+   }
+   Size {
+    0 0.25 1 1
+   }
+   EffectTime 0.1
+   Repeat 0
+  }
+  EmitorDef Animated2 {
+   ConeAngle 360 0 90
+   MaxNum 1
+   BirthRate 1
+   Offset 0 0.05 0
+   Angles -90 0 0
+   Material "{583929A7DA9DDAC5}Graphics/Particles/materials/character/blood_anim_05.emat"
+   CenterX 0
+   CenterY -0.6
+   ScaleX 1
+   SizeMultiplier 0.5
+   SizeRND 0
+   RandomRotDir 0
+   VelAngle 0
+   RandomAngle 0
+   BillboardingType Full
+   Velocity 0
+   VelocityRND 0
+   AirResistance 999
+   GravityMultiply 0
+   GravityMultiplyRND 0
+   AnimOnce 1
+   AnimFPS 30
+   LifetimeByAnim 1
+   RandomFrame 0
+   Color {
+    0 1 1 0.1446 1 0.7812 0.6454 0.08492
+   }
+   Alpha {
+    0 1 0.5 0.25 1 0
+   }
+   Size {
+    0 0.25 1 1
+   }
+   EffectTime 0.1
+   Repeat 0
+  }
+  EmitorDef Animated3 {
+   ConeAngle 360 0 90
+   MaxNum 1
+   BirthRate 1
+   Offset 0 0.02 0
+   Angles -90 0 0
+   Material "{11E13CB8A85BAEAF}Graphics/Particles/materials/character/blood_anim_02.emat"
+   CenterY -1
+   SizeMultiplier 0.5
+   SizeRND 0
+   VelAngle 0
+   RandomAngle 0
+   BillboardingType Full
+   Velocity 0
+   VelocityRND 0
+   AirResistance 999
+   GravityMultiply 0
+   AnimOnce 1
+   AnimFPS 30
+   LifetimeByAnim 1
+   RandomFrame 0
+   Color {
+    0 1 1 0.2778 1 1 1 0.2778
+   }
+   Alpha {
+    0 1 0.37542 0.31646 1 0
+   }
+   Size {
+    0 0.5 1 1
+   }
+   EffectTime 0.1
+   Repeat 0
+  }
+  EmitorDef emitor3_dust {
+   ShapeType Point
+   ShapeSize 0 0 0
+   ConeAngle 360 0 30
+   MaxNum 200
+   BirthRate 70
+   Offset 0 0.05 0
+   LocalTransform 0
+   Material "{5A939336004F3C25}Graphics/Particles/materials/character/blood_01.emat"
+   ScaleX 1
+   SizeMultiplier 0.5
+   SizeRND 0.3
+   RandomRotDir 1
+   RotMultiplier 0
+   RandomAngle 1
+   Velocity 1
+   VelocityRND 2
+   AirResistance 0.6
+   GravityMultiply 1
+   GravityMultiplyRND 0
+   AnimOnce 1
+   AnimFPS 10
+   LifetimeByAnim 0
+   RandomFrame 1
+   LifeTime 0.5
+   LifeTimeRND 0.3
+   Color {
+    0 1 1 0.1319 1 0.194 0.1602 0.02108
+   }
+   Alpha {
+    0 0.26582 1 0
+   }
+   Size {
+    0 0.07595 1 1
+   }
+   EffectTime 0.1
+   Repeat 0
+  }
+  EmitorDef emitor4_stones {
+   ConeAngle 360 0 20
+   MaxNum 100
+   BirthRate 50
+   Offset 0 0.05 0
+   Material "{118F069016CE1546}Graphics/Particles/materials/enviroment/stones.emat"
+   ScaleX 1
+   SizeMultiplier 0.05
+   SizeRND 0.1
+   RandomRotDir 1
+   RotMultiplier 200
+   RandomAngle 1
+   BillboardingType Full
+   Velocity 2
+   VelocityRND 3
+   AirResistance 1
+   GravityMultiply 1
+   GravityMultiplyRND 0
+   AnimOnce 0
+   AnimFPS 30
+   LifetimeByAnim 0
+   RandomFrame 1
+   LifeTime 1
+   LifeTimeRND 0.5
+   Color {
+    0 0.3861 0 0.0137 1 0.1985 0.1443 0.1087
+   }
+   Alpha {
+    0 1 0.87723 1 1 0
+   }
+   RotationSpeed {
+    0 1 1 0.51266
+   }
+   Size {
+    0 0 0.075 0.15 1 0
+   }
+   EffectTime 0.1
+   Repeat 0
+  }
+  EmitorDef emitor5_stones2 {
+   ConeAngle 360 0 20
+   MaxNum 100
+   BirthRate 30
+   Offset 0 0.05 0
+   Material "{118F069016CE1546}Graphics/Particles/materials/enviroment/stones.emat"
+   CenterY 0.68
+   ScaleX 0.502
+   SizeMultiplier 0.3
+   SizeRND 0.3
+   RandomRotDir 1
+   RotMultiplier 200
+   VelAngle 0
+   RandomAngle 1
+   BillboardingType Full
+   Velocity 2
+   VelocityRND 3
+   AirResistance 1
+   GravityMultiply 1
+   GravityMultiplyRND 0
+   AnimOnce 0
+   AnimFPS 30
+   LifetimeByAnim 0
+   RandomFrame 1
+   LifeTime 1
+   LifeTimeRND 0.5
+   Color {
+    0 0.8228 0 0.0137 1 0.1985 0.1443 0.1087
+   }
+   Alpha {
+    0 1 0.87723 1 1 0
+   }
+   RotationSpeed {
+    0 1 1 0.51266
+   }
+   Size {
+    0 0 0.075 0.15 1 0
+   }
+   EffectTime 0.1
+   Repeat 0
+  }
+ }
+}

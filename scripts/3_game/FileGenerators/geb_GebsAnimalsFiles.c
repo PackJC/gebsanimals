@@ -133,6 +133,8 @@ class geb_GebsAnimalsFiles
 		AddHerd("GebSeaLion", "California sea lions, a bull and his cows", "AnimalCow", "DZdomesticGroupBeh", 1, 2, 5).Add("geb_SeaLion", 1, 1).Add("geb_SeaLionCow", 1, 4);
 		// On the wolves' land: a lone cheetah or a pair
 		AddHerd("GebCheetah", "Cheetah", "AnimalWolf", "geb_CheetahGroupBeh", 2, 1, 2).Add("geb_Cheetah", 1, 2);
+		// ... and, alone, the giant spider (its AI is the wolf's; it hunts at night)
+		AddHerd("GebGiantSpider", "Giant spider, alone", "AnimalWolf", "geb_GiantSpiderGroupBeh", 1, 1, 1).Add("geb_GiantSpider", 1, 1);
 		// Near players: in the hens' zones by the farms, the hares' and the foxes' across the map
 		AddAmbient("AmbientGebTurkey", "Wild turkeys, toms and hens", "AmbientHen", 20, "geb_Turkey", "geb_Female_Turkey", 3).Add("geb_Turkey", 1, 2).Add("geb_Female_Turkey", 1, 4);
 		AddAmbient("AmbientGebPeacock", "Peacock, alone", "AmbientHen", 6, "geb_Peacock", "geb_Peacock", 1).Add("geb_Peacock", 1, 1);
@@ -409,7 +411,8 @@ class geb_GebsAnimalsFiles
 			"geb_Pandabear", "geb_Peacock", "geb_Penguin", "geb_Polarbear",
 			"geb_Rabbit", "geb_Racoon", "geb_SeaLion", "geb_SeaLionCow", "geb_Turkey", "geb_Mallard",
 			"geb_MallardHen", "geb_Whale", "geb_WaterBuffalo", "geb_RiverBuffalo", "geb_WaterBuffaloCow",
-			"geb_RiverBuffaloCow", "geb_ElephantCow", "geb_Gazelle", "geb_KingCrabLive", "geb_SnowCrabLive"
+			"geb_RiverBuffaloCow", "geb_ElephantCow", "geb_Gazelle", "geb_KingCrabLive", "geb_SnowCrabLive",
+			"geb_GiantSpider"
 		};
 		return names;
 	}
@@ -422,7 +425,7 @@ class geb_GebsAnimalsFiles
 			"geb_GiraffeMeat", "geb_KangarooMeat", "geb_PeacockMeat", "geb_PenguinMeat",
 			"geb_RabbitMeat", "geb_RacoonMeat", "geb_SeaLionMeat", "geb_TurkeyMeat", "geb_MallardMeat",
 			"geb_WhaleMeat", "geb_WhaleBlubber", "geb_WaterBuffaloMeat", "geb_GazelleMeat", "geb_KingCrabLegMeat",
-			"geb_SnowCrabLegMeat"
+			"geb_SnowCrabLegMeat", "geb_GiantSpiderMeat"
 		};
 		return names;
 	}

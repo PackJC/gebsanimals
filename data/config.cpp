@@ -14898,4 +14898,446 @@ class cfgVehicles
 		hiddenSelectionsMaterials[] = {"\gebsanimals\data\fauna\crabs\snow\snowcrab.rvmat","\gebsanimals\data\fauna\crabs\snow\snowcrab.rvmat","\gebsanimals\data\fauna\crabs\snow\snowcrab.rvmat","\gebsanimals\data\fauna\crabs\snow\snowcrab.rvmat","\gebsanimals\data\fauna\crabs\snow\snowcrab.rvmat","\gebsanimals\data\fauna\crabs\snow\snowcrab_rotten.rvmat"};
 	};
 	// ---- crabs: END ----
+	// ---- giant spider: BEGIN (tools/spider/make_config.py writes this block whole) ----
+	class geb_GiantSpider: AnimalBase
+	{
+		// Cole's spider (tools/spider): its own skeleton and clips on the wolf's graph, its own AI
+		// (data/fauna/spider/config.cpp); the venom, the silk and the feeding are its script
+		// (scripts/4_world/entities/geb_GiantSpider.c); every body face is in camo, the eyes and hair keep theirs
+		scope=2;
+		displayName="$STR_GiantSpider";
+		descriptionShort="$STR_GiantSpiderDesc";
+		model="\gebsanimals\data\fauna\spider\geb_giantspider.p3d";
+		simulation="dayzanimal";
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+		hiddenSelectionsTextures[]=
+		{
+			"\gebsanimals\data\fauna\spider\spider_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"\gebsanimals\data\fauna\spider\spider.rvmat"
+		};
+		DamageSphereAmmos[]=
+		{
+			"geb_SpiderBite"
+		};
+		aiAgentTemplate="geb_GiantSpider";
+		injuryLevels[]={1,0.5,0.2,0};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints=320;
+					healthLevels[]=
+					{
+						{
+							1,
+							{}
+						},
+						{
+							0.7,
+							{}
+						},
+						{
+							0.5,
+							{}
+						},
+						{
+							0.3,
+							{}
+						},
+						{
+							0,
+							{}
+						}
+					};
+				};
+				class Blood
+				{
+					hitpoints=5000;
+				};
+				class Shock
+				{
+					hitpoints=100;
+				};
+			};
+			class DamageZones
+			{
+				class Zone_Head
+				{
+					componentNames[]=
+					{
+						"Component01"
+					};
+					transferToZonesNames[]={};
+					transferToZonesCoefs[]={};
+					fatalInjuryCoef=0.2;
+					class Health
+					{
+						hitpoints=120;
+						transferToGlobalCoef=1;
+					};
+					class Blood: Health
+					{
+						hitpoints=0;
+					};
+					class Shock: Health
+					{
+						hitpoints=0;
+					};
+				};
+				class Zone_Chest: Zone_Head
+				{
+					componentNames[]=
+					{
+						"Component02"
+					};
+					transferToZonesNames[]={};
+					transferToZonesCoefs[]={};
+					fatalInjuryCoef=0.08;
+					class Health: Health
+					{
+						hitpoints=180;
+						transferToGlobalCoef=1;
+					};
+				};
+				class Zone_Belly: Zone_Head
+				{
+					componentNames[]=
+					{
+						"Component03",
+						"Component04"
+					};
+					transferToZonesNames[]={};
+					transferToZonesCoefs[]={};
+					fatalInjuryCoef=0.05;
+					class Health: Health
+					{
+						hitpoints=200;
+						transferToGlobalCoef=1;
+					};
+				};
+				class Zone_Legs: Zone_Head
+				{
+					componentNames[]=
+					{
+						"Component05",
+						"Component06",
+						"Component07",
+						"Component08",
+						"Component09",
+						"Component10",
+						"Component11",
+						"Component12",
+						"Component13",
+						"Component14",
+						"Component15",
+						"Component16",
+						"Component17",
+						"Component18",
+						"Component19",
+						"Component20",
+						"Component21",
+						"Component22",
+						"Component23",
+						"Component24",
+						"Component25",
+						"Component26",
+						"Component27",
+						"Component28"
+					};
+					transferToZonesNames[]={};
+					transferToZonesCoefs[]={};
+					fatalInjuryCoef=0;
+					class Health: Health
+					{
+						hitpoints=90;
+						transferToGlobalCoef=0.5;
+					};
+				};
+			};
+		};
+		class Skinning
+		{
+			class ObtainedSteaks
+			{
+				item="geb_GiantSpiderMeat";
+				count=8;
+				itemZones[]={"Zone_Chest","Zone_Belly"};
+				countByZone[]={4,4};
+				quantityMinMaxCoef[]={0.5,1};
+			};
+			class ObtainedGuts
+			{
+				item="Guts";
+				count=2;
+				quantityMinMaxCoef[]={0.5,0.80000001};
+			};
+			class ObtainedSilk
+			{
+				item="geb_SpiderSilk";
+				count=2;
+				transferToolDamageCoef=1;
+			};
+			class BloodInfectionSettings
+			{
+				class Salmonella
+				{
+					chance=0.2;
+				};
+			};
+		};
+		class enfanimsys
+		{
+			meshObject="gebsanimals\data\fauna\spider\geb_giantspider_skeleton.xob";
+			graphname="dz\animals\animations\!graph_files\Wolf\Wolf_Graph.agr";
+			defaultinstance="gebsanimals\data\fauna\spider\geb_giantspider.asi";
+			startnode="AlignToTerrain_Rot";
+			skeletonName="geb_giantspider_skeleton.xob";
+		};
+		class AnimEvents
+		{
+			class Steps
+			{
+				class Walk1
+				{
+					soundLookupTable="PawMediumWalk_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=1;
+				};
+				class Walk2
+				{
+					soundLookupTable="PawMediumWalk_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=2;
+				};
+				class Walk3
+				{
+					soundLookupTable="PawMediumWalk_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=3;
+				};
+				class Walk4
+				{
+					soundLookupTable="PawMediumWalk_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=4;
+				};
+				class Run1
+				{
+					soundLookupTable="PawMediumRun_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=5;
+				};
+				class Run2
+				{
+					soundLookupTable="PawMediumRun_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=6;
+				};
+				class Run3
+				{
+					soundLookupTable="PawMediumRun_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=7;
+				};
+				class Run4
+				{
+					soundLookupTable="PawMediumRun_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=8;
+				};
+				class Bodyfall
+				{
+					soundLookupTable="PawMediumBodyfall_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=11;
+				};
+				class Settle
+				{
+					soundLookupTable="PawMediumSettle_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=12;
+				};
+				class Jump
+				{
+					soundLookupTable="PawMediumJump_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=18;
+				};
+				class Impact
+				{
+					soundLookupTable="PawMediumImpact_LookupTable";
+					noise="WolfStepNoise";
+					effectSet[]=
+					{
+						"WolfStepEffect1",
+						"WolfStepEffect2"
+					};
+					id=19;
+				};
+			};
+			class Sounds
+			{
+				class SpiderHiss
+				{
+					soundSet="geb_GiantSpider_Hiss_SoundSet";
+					noise="WolfRoarNoise";
+					id=1;
+				};
+				class SpiderClick
+				{
+					soundSet="geb_GiantSpider_Click_SoundSet";
+					noise="WolfStepNoise";
+					id=2;
+				};
+				class SpiderChitter
+				{
+					soundSet="geb_GiantSpider_Chitter_SoundSet";
+					noise="WolfStepNoise";
+					id=3;
+				};
+				class SpiderScreech
+				{
+					soundSet="geb_GiantSpider_Screech_SoundSet";
+					noise="WolfRoarNoise";
+					id=4;
+				};
+				class SpiderHurt
+				{
+					soundSet="geb_GiantSpider_Hurt_SoundSet";
+					noise="WolfRoarNoise";
+					id=5;
+				};
+				class SpiderDeath
+				{
+					soundSet="geb_GiantSpider_Death_SoundSet";
+					noise="WolfRoarNoise";
+					id=6;
+				};
+				class SpiderSpit
+				{
+					soundSet="geb_GiantSpider_Spit_SoundSet";
+					noise="WolfRoarNoise";
+					id=7;
+				};
+				class SpiderWeb
+				{
+					soundSet="geb_GiantSpider_Web_SoundSet";
+					noise="WolfRoarNoise";
+					id=8;
+				};
+				class SpiderEat
+				{
+					soundSet="geb_GiantSpider_Eat_SoundSet";
+					noise="WolfStepNoise";
+					id=9;
+				};
+				class SpiderRattle
+				{
+					soundSet="geb_GiantSpider_Rattle_SoundSet";
+					noise="WolfRoarNoise";
+					id=10;
+				};
+			};
+			class Damages
+			{
+				class Bite
+				{
+					damage="geb_GiantSpiderBiteDamage";
+					id=1;
+				};
+				class BiteLow
+				{
+					damage="geb_GiantSpiderLowBiteDamage";
+					id=2;
+				};
+			};
+		};
+		class CommandMoveSettings
+		{
+			// graph speed levels 0-5 in m/s: wander 0.3, stalk 0.8, walk 1.6, scuttle 4, rush 8 (the clips' own
+			// speeds; tools/spider/export_anms.SPEED)
+			useSpeedMapping=1;
+			movementSpeedMapping[]={0,0.3,0.8,1.6,4,8};
+		};
+		class CommandLookAtSettings
+		{
+			lookAtFilterTimeout=0.5;
+			lookAtFilterSpeed=1.5700001;
+		};
+	};
+	class geb_GiantSpiderMeat: MackerelFilletMeat
+	{
+		// the giant spider's leg meat: pale and stringy, like crab; on vanilla's mackerel fillet (white flesh)
+		scope=2;
+		displayName="$STR_GiantSpiderMeat";
+		descriptionShort="$STR_GiantSpiderMeatDesc";
+		// the size of a hare's leg (crab-like leg meat), the vanilla cut it stands for (tools/yields)
+		varQuantityInit=250;
+		varQuantityMax=250;
+		itemSize[]={1,2};
+	};
+	// ---- giant spider: END ----
 };

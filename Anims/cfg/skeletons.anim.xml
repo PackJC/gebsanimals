@@ -290,6 +290,72 @@
 		<bone name="BackRLeg3"	 lod = "0" />
 		<bone name="BackRLegAnkle"	 lod = "0" />
 	</skeleton>
+	<skeleton name="geb_giantspider_skeleton.xob">
+		<bone name="Scene_Root"	 lod = "0" />
+		<bone name="EntityPosition"	index = "0" movement = "true" lod = "0" />
+		<bone name="Pelvis"	 lod = "0" />
+		<bone name="Abdomen1"	 lod = "0" />
+		<bone name="Abdomen2"	 lod = "0" />
+		<bone name="Neck1"	 lod = "0" />
+		<bone name="Neck2"	 lod = "0" />
+		<bone name="Head"	 lod = "0" />
+		<bone name="pin_lookat"	 lod = "1" />
+		<bone name="Tongue1"	 lod = "1" />
+		<bone name="LCheli"	 lod = "0" />
+		<bone name="LFang"	 lod = "1" />
+		<bone name="LPalp1"	 lod = "0" />
+		<bone name="LPalp2"	 lod = "0" />
+		<bone name="LPalp3"	 lod = "1" />
+		<bone name="RCheli"	 lod = "0" />
+		<bone name="RFang"	 lod = "1" />
+		<bone name="RPalp1"	 lod = "0" />
+		<bone name="RPalp2"	 lod = "0" />
+		<bone name="RPalp3"	 lod = "1" />
+		<bone name="L1Coxa"	 lod = "0" />
+		<bone name="L1Femur"	 lod = "0" />
+		<bone name="L1Tibia"	 lod = "0" />
+		<bone name="L1Meta"	 lod = "0" />
+		<bone name="L1Tarsus"	 lod = "0" />
+		<bone name="L2Coxa"	 lod = "0" />
+		<bone name="L2Femur"	 lod = "0" />
+		<bone name="L2Tibia"	 lod = "0" />
+		<bone name="L2Meta"	 lod = "0" />
+		<bone name="L2Tarsus"	 lod = "0" />
+		<bone name="L3Coxa"	 lod = "0" />
+		<bone name="L3Femur"	 lod = "0" />
+		<bone name="L3Tibia"	 lod = "0" />
+		<bone name="L3Meta"	 lod = "0" />
+		<bone name="L3Tarsus"	 lod = "0" />
+		<bone name="L4Coxa"	 lod = "0" />
+		<bone name="L4Femur"	 lod = "0" />
+		<bone name="L4Tibia"	 lod = "0" />
+		<bone name="L4Meta"	 lod = "0" />
+		<bone name="L4Tarsus"	 lod = "0" />
+		<bone name="R1Coxa"	 lod = "0" />
+		<bone name="R1Femur"	 lod = "0" />
+		<bone name="R1Tibia"	 lod = "0" />
+		<bone name="R1Meta"	 lod = "0" />
+		<bone name="R1Tarsus"	 lod = "0" />
+		<bone name="R2Coxa"	 lod = "0" />
+		<bone name="R2Femur"	 lod = "0" />
+		<bone name="R2Tibia"	 lod = "0" />
+		<bone name="R2Meta"	 lod = "0" />
+		<bone name="R2Tarsus"	 lod = "0" />
+		<bone name="R3Coxa"	 lod = "0" />
+		<bone name="R3Femur"	 lod = "0" />
+		<bone name="R3Tibia"	 lod = "0" />
+		<bone name="R3Meta"	 lod = "0" />
+		<bone name="R3Tarsus"	 lod = "0" />
+		<bone name="R4Coxa"	 lod = "0" />
+		<bone name="R4Femur"	 lod = "0" />
+		<bone name="R4Tibia"	 lod = "0" />
+		<bone name="R4Meta"	 lod = "0" />
+		<bone name="R4Tarsus"	 lod = "0" />
+		<bone name="LFLegCollarbone"	 lod = "0" />
+		<bone name="RFLegCollarbone"	 lod = "0" />
+		<bone name="LBLeg1"	 lod = "0" />
+		<bone name="RBLeg1"	 lod = "0" />
+	</skeleton>
 	<skeleton name="geb_giraffe_skeleton.xob">
 		<bone name="Scene_Root"	 lod = "0" />
 		<bone name="EntityPosition"	index = "0" movement = "true" lod = "0" />

@@ -1,0 +1,445 @@
+AnimSetInstanceSource {
+ Template "{3097480539CE7B70}DZ/animals/animations/!graph_files/Wolf/Wolf.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.attack_high" {
+   Resource "{B238048289F60899}gebsanimals/data/fauna/spider/anims/attack_high.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_high_success" {
+   Resource "{F39BD2B8BE18B864}gebsanimals/data/fauna/spider/anims/attack_high_success.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_low" {
+   Resource "{4ECDC44913490CFF}gebsanimals/data/fauna/spider/anims/attack_low.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_low_success" {
+   Resource "{3E2D803EC3744727}gebsanimals/data/fauna/spider/anims/attack_low_success.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_profi_L_jump_fail" {
+   Resource "{0A6DAD4207C1198D}gebsanimals/data/fauna/spider/anims/attack_profi_l_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_profi_L_turn" {
+   Resource "{D64AC4513AB6A99E}gebsanimals/data/fauna/spider/anims/attack_profi_l_turn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_F_jump_fail" {
+   Resource "{B35F401874C753BA}gebsanimals/data/fauna/spider/anims/attack_proxi_f_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_R_jump_fail" {
+   Resource "{9534B7BEC5B954A0}gebsanimals/data/fauna/spider/anims/attack_proxi_r_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_R_turn" {
+   Resource "{32304FE9C61017D0}gebsanimals/data/fauna/spider/anims/attack_proxi_r_turn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{83CEFC5C46540230}gebsanimals/data/fauna/spider/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{B5B62D8FCF2B6811}gebsanimals/data/fauna/spider/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_1" {
+   Resource "{BEA782919DABFBC9}gebsanimals/data/fauna/spider/anims/eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_2" {
+   Resource "{AA1928656ED1BB00}gebsanimals/data/fauna/spider/anims/eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_3" {
+   Resource "{CC08D3FCEEC98BF1}gebsanimals/data/fauna/spider/anims/eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{75CD39F51A652D63}gebsanimals/data/fauna/spider/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{A22FC417FC50C71E}gebsanimals/data/fauna/spider/anims/jump_run_h160_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.nervous_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{0DDFA9878AFA4928}gebsanimals/data/fauna/spider/anims/nervous_lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{992662490C50F9D9}gebsanimals/data/fauna/spider/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_tracking" {
+   Resource "{45FC819A8D456A82}gebsanimals/data/fauna/spider/anims/resting_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{9C968C18F27C2D17}gebsanimals/data/fauna/spider/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{BA98FC3E1721E600}gebsanimals/data/fauna/spider/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{9C968C18F27C2D17}gebsanimals/data/fauna/spider/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_4" {
+   Resource "{BA98FC3E1721E600}gebsanimals/data/fauna/spider/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_5" {
+   Resource "{49A43A15803598E5}gebsanimals/data/fauna/spider/anims/resting_idle_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{78FEAC0C5804DACF}gebsanimals/data/fauna/spider/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_opt" {
+   Resource "{BEB27AA5B043119A}gebsanimals/data/fauna/spider/anims/run_opt.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_opt_preturn" {
+   Resource "{DF26D217512D8C22}gebsanimals/data/fauna/spider/anims/run_opt_preturn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{4122DE0D451969B6}gebsanimals/data/fauna/spider/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{AC9EAD5DD367C88F}gebsanimals/data/fauna/spider/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_tracking" {
+   Resource "{C7791A8E54E9FD25}gebsanimals/data/fauna/spider/anims/stand_nervous_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_B_1" {
+   Resource "{0E66FD44DDB1BCBB}gebsanimals/data/fauna/spider/anims/stand_siege_b_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_FB" {
+   Resource "{FD39ED7DB2618B0E}gebsanimals/data/fauna/spider/anims/stand_siege_fb.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_FBFB" {
+   Resource "{535620FD8CE58959}gebsanimals/data/fauna/spider/anims/stand_siege_fbfb.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_1" {
+   Resource "{1406AA370EEB0B1D}gebsanimals/data/fauna/spider/anims/stand_siege_f_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_2" {
+   Resource "{D6CF330E8522556F}gebsanimals/data/fauna/spider/anims/stand_siege_f_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_3" {
+   Resource "{87AAF2D0325493BB}gebsanimals/data/fauna/spider/anims/stand_siege_f_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_InPlace_1" {
+   Resource "{A6DDCF75A035E3BD}gebsanimals/data/fauna/spider/anims/stand_siege_inplace_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_LR" {
+   Resource "{DFC6294448237A91}gebsanimals/data/fauna/spider/anims/stand_siege_lr.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_LRL" {
+   Resource "{9B5A1AE292C11E13}gebsanimals/data/fauna/spider/anims/stand_siege_lrl.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_RLR" {
+   Resource "{3323FC69AE6A8EF0}gebsanimals/data/fauna/spider/anims/stand_siege_rlr.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_preturn" {
+   Resource "{2284FCB29644669B}gebsanimals/data/fauna/spider/anims/stand_siege_preturn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L100" {
+   Resource "{EA042B22C808A8F1}gebsanimals/data/fauna/spider/anims/stand_siege_turn_l100.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L150" {
+   Resource "{40DD1249A586C514}gebsanimals/data/fauna/spider/anims/stand_siege_turn_l150.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L40" {
+   Resource "{2B85591E166ADCDD}gebsanimals/data/fauna/spider/anims/stand_siege_turn_l40.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R100" {
+   Resource "{8D2219AD1E761CDD}gebsanimals/data/fauna/spider/anims/stand_siege_turn_r100.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R150" {
+   Resource "{746E2979BCE1A25A}gebsanimals/data/fauna/spider/anims/stand_siege_turn_r150.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R40" {
+   Resource "{885DE95C69A371F7}gebsanimals/data/fauna/spider/anims/stand_siege_turn_r40.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_resting" {
+   Resource "{FB07CF63D3A1A226}gebsanimals/data/fauna/spider/anims/stand_tracking_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_stand_nervous" {
+   Resource "{E4E484771A2FE52E}gebsanimals/data/fauna/spider/anims/stand_tracking_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_walk_tracking_F" {
+   Resource "{B8FCF0171A304141}gebsanimals/data/fauna/spider/anims/stand_tracking_2_walk_tracking_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_1" {
+   Resource "{B5C96F2FC78E1752}gebsanimals/data/fauna/spider/anims/stand_tracking_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_2" {
+   Resource "{553A8D5625BAFF3A}gebsanimals/data/fauna/spider/anims/stand_tracking_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_3" {
+   Resource "{571C325A7CF7339A}gebsanimals/data/fauna/spider/anims/stand_tracking_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{49B6A345A5C9E331}gebsanimals/data/fauna/spider/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{9D9A62B23663E809}gebsanimals/data/fauna/spider/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{B77B3B2660C31A37}gebsanimals/data/fauna/spider/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt" {
+   Resource "{1FB59800C101B82C}gebsanimals/data/fauna/spider/anims/walk_opt.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{B5212C9C984E0868}gebsanimals/data/fauna/spider/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking" {
+   Resource "{3DEBC3CF53B66D66}gebsanimals/data/fauna/spider/anims/walk_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_2_stand_nervous" {
+   Resource "{BCCF2FF991559CC7}gebsanimals/data/fauna/spider/anims/walk_tracking_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_2_stand_tracking" {
+   Resource "{892C6C99E9367C2A}gebsanimals/data/fauna/spider/anims/walk_tracking_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_lookat" {
+   Resource "{22E829A41626A1E0}gebsanimals/data/fauna/spider/anims/walk_tracking_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_lookat_2_stand_nervous" {
+   Resource "{CCBAF29BFEEA4128}gebsanimals/data/fauna/spider/anims/walk_tracking_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_F" {
+   Resource "{19743926E274F895}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_L" {
+   Resource "{7655E4D9DF3E8045}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_R" {
+   Resource "{ABE4E853D2492F94}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_F" {
+   Resource "{19743926E274F895}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_L" {
+   Resource "{7655E4D9DF3E8045}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_R" {
+   Resource "{ABE4E853D2492F94}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_F" {
+   Resource "{52C950AD227C22E3}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_L" {
+   Resource "{52D980C60988D80C}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_R" {
+   Resource "{E202E9A8DD22241F}gebsanimals/data/fauna/spider/anims/hits_hitsrun_hit_pelvis_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_F" {
+   Resource "{BDD15CEB69BC2B21}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_L" {
+   Resource "{C1845257C4C2F8A0}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_R" {
+   Resource "{EF9D5DB6711B9F99}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_F" {
+   Resource "{8E584A369D752520}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_head_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_L" {
+   Resource "{2B7902EA5739B7C6}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_head_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_R" {
+   Resource "{DA2AB66FCD057247}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_head_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_F" {
+   Resource "{763D47F61C956CE8}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_L" {
+   Resource "{4D6A1D08082E43B8}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_R" {
+   Resource "{5F046EF47421F8D5}gebsanimals/data/fauna/spider/anims/hits_hitsstand_hit_pelvis_r.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_F" {
+   Resource "{2EA2C1151EA336C6}gebsanimals/data/fauna/spider/anims/startturns_stand_siege_2_run_opt_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_L144" {
+   Resource "{3C0AA5D6804914AE}gebsanimals/data/fauna/spider/anims/startturns_stand_siege_2_run_opt_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_L72" {
+   Resource "{ABADDEED0FA1DB6F}gebsanimals/data/fauna/spider/anims/startturns_stand_siege_2_run_opt_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_R144" {
+   Resource "{7338C9137283BBDE}gebsanimals/data/fauna/spider/anims/startturns_stand_siege_2_run_opt_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_R72" {
+   Resource "{481C581CD7730770}gebsanimals/data/fauna/spider/anims/startturns_stand_siege_2_run_opt_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_F" {
+   Resource "{885DB08B4288DA96}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_L144" {
+   Resource "{0489CBBCFB5832D6}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_L72" {
+   Resource "{B41640A70A7A8A1C}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_R144" {
+   Resource "{1FEBA1D88593608C}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_R72" {
+   Resource "{BA5D2F54C786CAD0}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_F" {
+   Resource "{334E781257883431}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_walk_opt_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_L144" {
+   Resource "{0489CBBCFB5832D6}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_L72" {
+   Resource "{B41640A70A7A8A1C}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_R144" {
+   Resource "{1FEBA1D88593608C}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_R72" {
+   Resource "{BA5D2F54C786CAD0}gebsanimals/data/fauna/spider/anims/startturns_stand_tracking_2_trot_med_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_F" {
+   Resource "{472EAC3B80EC5F19}gebsanimals/data/fauna/spider/anims/stopturns_run_opt_2_stand_siege_stop_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_L144" {
+   Resource "{ECCF2E93CC078E6D}gebsanimals/data/fauna/spider/anims/stopturns_run_opt_2_stand_siege_stop_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_L72" {
+   Resource "{C3AF13851903A33C}gebsanimals/data/fauna/spider/anims/stopturns_run_opt_2_stand_siege_stop_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_R144" {
+   Resource "{582B2C99669BC223}gebsanimals/data/fauna/spider/anims/stopturns_run_opt_2_stand_siege_stop_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_R72" {
+   Resource "{DA4A598B975D94CD}gebsanimals/data/fauna/spider/anims/stopturns_run_opt_2_stand_siege_stop_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_F" {
+   Resource "{0E9B359CB2A33AC1}gebsanimals/data/fauna/spider/anims/stopturns_walk_slow_2_stand_tracking_stop_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_L144" {
+   Resource "{F298F6E4060301DC}gebsanimals/data/fauna/spider/anims/stopturns_walk_slow_2_stand_tracking_stop_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_L72" {
+   Resource "{1DC2CAC1F6B6D539}gebsanimals/data/fauna/spider/anims/stopturns_walk_slow_2_stand_tracking_stop_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_R144" {
+   Resource "{986811AC80155538}gebsanimals/data/fauna/spider/anims/stopturns_walk_slow_2_stand_tracking_stop_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_R72" {
+   Resource "{F53BAB5A82143829}gebsanimals/data/fauna/spider/anims/stopturns_walk_slow_2_stand_tracking_stop_r72.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Run_turn.TurnInMove_L144" {
+   Resource "{0185D636E29ED37E}gebsanimals/data/fauna/spider/anims/turninmove_run_turn_turninmove_l144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Run_turn.TurnInMove_R144" {
+   Resource "{149A4F83B9CED85F}gebsanimals/data/fauna/spider/anims/turninmove_run_turn_turninmove_r144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Trot_turn.TurnInMove_L144" {
+   Resource "{921D017AE923D8AB}gebsanimals/data/fauna/spider/anims/turninmove_trot_turn_turninmove_l144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Trot_turn.TurnInMove_R144" {
+   Resource "{1127D9A10DFF57B5}gebsanimals/data/fauna/spider/anims/turninmove_trot_turn_turninmove_r144.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_F" {
+   Resource "{1059A29FC38BADB2}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_L" {
+   Resource "{BEFE62EBE2064426}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_R" {
+   Resource "{C5C8DE71DE66AA86}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_F" {
+   Resource "{4E02B48A9D1F260A}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_L" {
+   Resource "{55C7A043160903D5}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_R" {
+   Resource "{583C86A15E1E8F91}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_F" {
+   Resource "{4E02B48A9D1F260A}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_L" {
+   Resource "{55C7A043160903D5}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_R" {
+   Resource "{583C86A15E1E8F91}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_F" {
+   Resource "{4E02B48A9D1F260A}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_L" {
+   Resource "{55C7A043160903D5}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_R" {
+   Resource "{583C86A15E1E8F91}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_F" {
+   Resource "{1059A29FC38BADB2}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_L" {
+   Resource "{BEFE62EBE2064426}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_R" {
+   Resource "{C5C8DE71DE66AA86}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_F" {
+   Resource "{6FD7CDDEE63D57B8}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_L" {
+   Resource "{6CC37255BA14C3D9}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_R" {
+   Resource "{279CAEEDBD11F321}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_pelvis_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_F" {
+   Resource "{8BD414F41AEE722B}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_L" {
+   Resource "{D47B812BC13225FE}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_R" {
+   Resource "{93AE50D638DD4289}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_F" {
+   Resource "{4E02B48A9D1F260A}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_L" {
+   Resource "{55C7A043160903D5}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_R" {
+   Resource "{583C86A15E1E8F91}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_F" {
+   Resource "{4E02B48A9D1F260A}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_L" {
+   Resource "{55C7A043160903D5}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_R" {
+   Resource "{583C86A15E1E8F91}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_F" {
+   Resource "{4E02B48A9D1F260A}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_L" {
+   Resource "{55C7A043160903D5}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_R" {
+   Resource "{583C86A15E1E8F91}gebsanimals/data/fauna/spider/anims/deaths_death_run_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_F" {
+   Resource "{8BD414F41AEE722B}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_L" {
+   Resource "{D47B812BC13225FE}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_R" {
+   Resource "{93AE50D638DD4289}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_F" {
+   Resource "{8BD414F41AEE722B}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_L" {
+   Resource "{D47B812BC13225FE}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_R" {
+   Resource "{93AE50D638DD4289}gebsanimals/data/fauna/spider/anims/deaths_death_stand_death_chest_r.anm"
+  }
+ }
+}

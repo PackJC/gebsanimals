@@ -10,6 +10,7 @@ geb_Chimp
 geb_Rabbit
 geb_Penguin
 geb_Pandabear
+geb_GiantSpider
 geb_Giraffe
 geb_Whale
 geb_Mallard
@@ -33,6 +34,7 @@ geb_CheetahMeat
 geb_ChimpMeat
 geb_ElephantMeat
 geb_GazelleMeat
+geb_GiantSpiderMeat
 geb_GiraffeMeat
 geb_KangarooMeat
 geb_KingCrabLegMeat
@@ -65,6 +67,7 @@ geb_WaterBuffaloPelt
 geb_ElephantTusk
 geb_RacoonTail
 geb_RiverBuffaloHorn
+geb_SpiderSilk
 geb_WaterBuffaloHorn
 geb_Headdress_BlackBear
 geb_Headdress_Panda

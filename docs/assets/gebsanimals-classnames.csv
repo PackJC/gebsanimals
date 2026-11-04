@@ -11,6 +11,7 @@ geb_Chimp,Animal,Chimpanzee
 geb_Rabbit,Animal,Cottontail Rabbit
 geb_Penguin,Animal,Emperor Penguin
 geb_Pandabear,Animal,Giant Panda
+geb_GiantSpider,Animal,Giant Spider
 geb_Giraffe,Animal,Giraffe
 geb_Whale,Animal,Humpback Whale
 geb_Mallard,Animal,Mallard
@@ -34,6 +35,7 @@ geb_CheetahMeat,Meat,Cheetah Meat
 geb_ChimpMeat,Meat,Chimpanzee Meat
 geb_ElephantMeat,Meat,Elephant Meat
 geb_GazelleMeat,Meat,Gazelle Meat
+geb_GiantSpiderMeat,Meat,Giant Spider Meat
 geb_GiraffeMeat,Meat,Giraffe Meat
 geb_KangarooMeat,Meat,Kangaroo Meat
 geb_KingCrabLegMeat,Meat,King Crab Legs
@@ -66,6 +68,7 @@ geb_WaterBuffaloPelt,Pelt,Water Buffalo Hide
 geb_ElephantTusk,Resource,Elephant Tusk
 geb_RacoonTail,Resource,Raccoon Tail
 geb_RiverBuffaloHorn,Resource,River Buffalo Horn
+geb_SpiderSilk,Resource,Spider Silk
 geb_WaterBuffaloHorn,Resource,Water Buffalo Horn
 geb_Headdress_BlackBear,Clothing,Black Bear Headdress
 geb_Headdress_Panda,Clothing,Giant Panda Headdress
