@@ -1,0 +1,415 @@
+AnimSetInstanceSource {
+ Template "{E38A912167E878BF}DZ/animals/animations/!graph_files/Herbivores/Herbivores_AnimTemplate.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Deaths.death_run.death_F" {
+   Resource "{2BDFF8CBBF42F122}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_L" {
+   Resource "{F77672ED3A9E30E7}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_R" {
+   Resource "{356FB5B5D143B2C5}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_F" {
+   Resource "{644F2B9830E01717}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_L" {
+   Resource "{21519AC17D0CFFD6}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_R" {
+   Resource "{2904CC0C688751A3}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_F" {
+   Resource "{EB404AB758C204F0}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_L" {
+   Resource "{39F7365CB61E9B08}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_R" {
+   Resource "{912053875B3B9D7B}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_stand_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_F" {
+   Resource "{644F2B9830E01717}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_L" {
+   Resource "{21519AC17D0CFFD6}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_R" {
+   Resource "{2904CC0C688751A3}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.!_T_pose" {
+   Resource "{D20C7B8C73487313}gebsanimals/data/fauna/waterbuffalo/anims/__t_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{21519AC17D0CFFD6}gebsanimals/data/fauna/waterbuffalo/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_stand" {
+   Resource "{C3825CE93D5BAC25}gebsanimals/data/fauna/waterbuffalo/anims/death_stand.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{61968CF85F447988}gebsanimals/data/fauna/waterbuffalo/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{61968CF85F447988}gebsanimals/data/fauna/waterbuffalo/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L800" {
+   Resource "{64A9C6B408EE4FA8}gebsanimals/data/fauna/waterbuffalo/anims/jump_walk_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{3880F9F952A66F80}gebsanimals/data/fauna/waterbuffalo/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{1F84B047473FC72C}gebsanimals/data/fauna/waterbuffalo/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_grazing" {
+   Resource "{37798AF372AF399E}gebsanimals/data/fauna/waterbuffalo/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_nervous" {
+   Resource "{04CD1EB26FB7EC2C}gebsanimals/data/fauna/waterbuffalo/anims/resting_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{6DE4754CA5764CB7}gebsanimals/data/fauna/waterbuffalo/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{BCCA505145FBFF6E}gebsanimals/data/fauna/waterbuffalo/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{A5CE674ED34F858C}gebsanimals/data/fauna/waterbuffalo/anims/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{C5BD6C0ADD1EC8D6}gebsanimals/data/fauna/waterbuffalo/anims/resting_lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{4D44D5F361EB2DE5}gebsanimals/data/fauna/waterbuffalo/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{F28C02FB537B66C9}gebsanimals/data/fauna/waterbuffalo/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_1" {
+   Resource "{8B9A5DE71FE49A62}gebsanimals/data/fauna/waterbuffalo/anims/secondary_action_stand_nervous_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_2" {
+   Resource "{397C5AA46C6F64AA}gebsanimals/data/fauna/waterbuffalo/anims/secondary_action_stand_nervous_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_3" {
+   Resource "{D2D901AC7AD8C662}gebsanimals/data/fauna/waterbuffalo/anims/secondary_action_stand_nervous_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_4" {
+   Resource "{738D2816C28B331A}gebsanimals/data/fauna/waterbuffalo/anims/secondary_action_stand_nervous_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_5" {
+   Resource "{D2889EE09BF6DF96}gebsanimals/data/fauna/waterbuffalo/anims/secondary_action_stand_nervous_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing" {
+   Resource "{4EF658CABBD02540}gebsanimals/data/fauna/waterbuffalo/anims/stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_resting" {
+   Resource "{3D38E0959B0ED2CC}gebsanimals/data/fauna/waterbuffalo/anims/stand_grazing_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous" {
+   Resource "{89AC6D2A4AFA4BE9}gebsanimals/data/fauna/waterbuffalo/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous_slow" {
+   Resource "{AC8BC4767F83CD01}gebsanimals/data/fauna/waterbuffalo/anims/stand_grazing_2_stand_nervous_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_1" {
+   Resource "{FD6DE019E3F1F690}gebsanimals/data/fauna/waterbuffalo/anims/stand_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_2" {
+   Resource "{4636768A3C76AD06}gebsanimals/data/fauna/waterbuffalo/anims/stand_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_3" {
+   Resource "{DEC88027F10CFE17}gebsanimals/data/fauna/waterbuffalo/anims/stand_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{C3E81E44FA366F3A}gebsanimals/data/fauna/waterbuffalo/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_resting" {
+   Resource "{13B765CFB78A245C}gebsanimals/data/fauna/waterbuffalo/anims/stand_nervous_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_grazing" {
+   Resource "{A82E67ADBC74B47E}gebsanimals/data/fauna/waterbuffalo/anims/stand_nervous_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_1" {
+   Resource "{821CB9C4C387B1C1}gebsanimals/data/fauna/waterbuffalo/anims/stand_nervous_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_2" {
+   Resource "{36B59C180EC199C0}gebsanimals/data/fauna/waterbuffalo/anims/stand_nervous_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_3" {
+   Resource "{6DDFF2F3501F2A47}gebsanimals/data/fauna/waterbuffalo/anims/stand_nervous_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{172C0C3BAD6290EA}gebsanimals/data/fauna/waterbuffalo/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{084C0428E6AAEF40}gebsanimals/data/fauna/waterbuffalo/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_L144" {
+   Resource "{CCDD5F4F5B80CAAD}gebsanimals/data/fauna/waterbuffalo/anims/turn_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_R144" {
+   Resource "{52D9DDC628A26D81}gebsanimals/data/fauna/waterbuffalo/anims/turn_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{9FF186B9C4FA4453}gebsanimals/data/fauna/waterbuffalo/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_lookat" {
+   Resource "{C1EEFA4228FEE273}gebsanimals/data/fauna/waterbuffalo/anims/walk_fast_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing" {
+   Resource "{8527C9D8B84CC392}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_1" {
+   Resource "{244AAA5E447EC0A6}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_2" {
+   Resource "{60D5D2FD001C2E69}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_3" {
+   Resource "{EF15A2CA5C53A2C1}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat" {
+   Resource "{A3CA99B4D6778D2E}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat_2_stand_nervous" {
+   Resource "{8BCF2750A3602D89}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144" {
+   Resource "{17DB61EA60AEFBFB}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144_lookat" {
+   Resource "{8989F612A10FB63D}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72" {
+   Resource "{1178813910BA68CE}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_turn_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72_lookat" {
+   Resource "{350BCD1624AAD7A1}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_turn_l72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144" {
+   Resource "{42E31F7079910F6B}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144_lookat" {
+   Resource "{834F0D7DC669A501}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_turn_r144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72" {
+   Resource "{DF1B390CDB76E295}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_turn_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72_lookat" {
+   Resource "{C7B21D41D5E0FC20}gebsanimals/data/fauna/waterbuffalo/anims/walk_grazing_turn_r72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_lookat_ADD_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{D02D4C7E827915A1}gebsanimals/data/fauna/waterbuffalo/anims/walk_lookat_add_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt_lookat" {
+   Resource "{EB684745EE028181}gebsanimals/data/fauna/waterbuffalo/anims/walk_opt_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_optimal" {
+   Resource "{FD923ED494BAB694}gebsanimals/data/fauna/waterbuffalo/anims/walk_optimal.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{34C99510616570E0}gebsanimals/data/fauna/waterbuffalo/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_lookat" {
+   Resource "{FACC032860C7F7EF}gebsanimals/data/fauna/waterbuffalo/anims/walk_slow_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_L" {
+   Resource "{4B26E976C1EF4415}gebsanimals/data/fauna/waterbuffalo/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_R" {
+   Resource "{4B5C35BDD488FE38}gebsanimals/data/fauna/waterbuffalo/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_L" {
+   Resource "{4B26E976C1EF4415}gebsanimals/data/fauna/waterbuffalo/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_R" {
+   Resource "{4B5C35BDD488FE38}gebsanimals/data/fauna/waterbuffalo/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_L" {
+   Resource "{4B26E976C1EF4415}gebsanimals/data/fauna/waterbuffalo/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_R" {
+   Resource "{4B5C35BDD488FE38}gebsanimals/data/fauna/waterbuffalo/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_1" {
+   Resource "{426898E709F714CE}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_resting_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_2" {
+   Resource "{34253429858891AE}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_resting_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_3" {
+   Resource "{47AEC69475E6BA12}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_resting_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_4" {
+   Resource "{C472261057431CB8}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_resting_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_5" {
+   Resource "{650BAF56A8950E41}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_resting_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_1" {
+   Resource "{30834BB2BD6E12C4}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_2" {
+   Resource "{BAC6565CF5127C2E}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_3" {
+   Resource "{93A9DFD3D3EADB58}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_4" {
+   Resource "{AE2B23335A009EF0}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_5" {
+   Resource "{33782F648B2070D4}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_1" {
+   Resource "{30834BB2BD6E12C4}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_2" {
+   Resource "{BAC6565CF5127C2E}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_3" {
+   Resource "{93A9DFD3D3EADB58}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_4" {
+   Resource "{AE2B23335A009EF0}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_5" {
+   Resource "{33782F648B2070D4}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_1" {
+   Resource "{89A4354124BB7300}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_2" {
+   Resource "{A2A427AE25E87245}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_3" {
+   Resource "{19AD4A36B1DB996E}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_4" {
+   Resource "{BD6413CBFC7E3EB2}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_5" {
+   Resource "{7FFB863FC52D8FA6}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_1" {
+   Resource "{7EE68F6128D96143}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_2" {
+   Resource "{7C2774B9594FA169}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_3" {
+   Resource "{CB469AC274DC3B72}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_4" {
+   Resource "{81CA6F937FDC38D0}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_5" {
+   Resource "{128A6879734A6A06}gebsanimals/data/fauna/waterbuffalo/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_F" {
+   Resource "{9A83286869F127D2}gebsanimals/data/fauna/waterbuffalo/anims/startturns_resting_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L144" {
+   Resource "{BA337C3C2FDA1A41}gebsanimals/data/fauna/waterbuffalo/anims/startturns_resting_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L72" {
+   Resource "{B6020B1EE6A9FA90}gebsanimals/data/fauna/waterbuffalo/anims/startturns_resting_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R144" {
+   Resource "{89461E411CC84606}gebsanimals/data/fauna/waterbuffalo/anims/startturns_resting_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R72" {
+   Resource "{EEA6C097BEFE78BF}gebsanimals/data/fauna/waterbuffalo/anims/startturns_resting_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_F" {
+   Resource "{3D8A93E11BA66860}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_grazing_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L144" {
+   Resource "{231F338D23616D03}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_grazing_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L72" {
+   Resource "{1951081A4BFA3660}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_grazing_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R144" {
+   Resource "{943185A889B8D355}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_grazing_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R72" {
+   Resource "{FE14A367F5D6725C}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_grazing_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_F" {
+   Resource "{C7ECF924942FFBBF}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L144" {
+   Resource "{610EA9502E042FA7}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L72" {
+   Resource "{55809CFCB887B05D}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R144" {
+   Resource "{9E88E1497C919308}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R72" {
+   Resource "{8A35CF20E6A7A38E}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_F" {
+   Resource "{D361E42DEE38E37B}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L144" {
+   Resource "{F2E63075DCE4CD58}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L72" {
+   Resource "{7A2BADCD3B417053}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R144" {
+   Resource "{1E32777720155A3B}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R72" {
+   Resource "{D27FF8AFFF839EA6}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_F" {
+   Resource "{ED8F133C4F87CB40}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_lookat_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L144" {
+   Resource "{C92141E6F9D402C6}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_lookat_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L72" {
+   Resource "{03429DDFB9F69A6B}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_lookat_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R144" {
+   Resource "{2AEB33C2D432974B}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_lookat_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R72" {
+   Resource "{B0148FE876AE113A}gebsanimals/data/fauna/waterbuffalo/anims/startturns_stand_nervous_2_walk_lookat_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_F" {
+   Resource "{A4ABFF557542A80A}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_2_stand_grazing_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_L72" {
+   Resource "{021B966C84BF993C}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_2_stand_grazing_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_R72" {
+   Resource "{826EE3F7F872E141}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_2_stand_grazing_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_F" {
+   Resource "{5074D69D0740A0D8}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_L72" {
+   Resource "{E391B618E5F5F9A2}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_R72" {
+   Resource "{B78A43D80CC06FE0}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_2_stand_nervous_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_F" {
+   Resource "{EACDE9EC21E5A4CE}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_L72" {
+   Resource "{E6AB56C59DD5633C}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_R72" {
+   Resource "{34258C39F42A0FCE}gebsanimals/data/fauna/waterbuffalo/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_r72.anm"
+  }
+ }
+}

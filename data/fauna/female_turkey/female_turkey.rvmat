@@ -2,8 +2,8 @@ ambient[]={1,1,1,1};
 diffuse[]={1,1,1,1};
 forcedDiffuse[]={0,0,0,0};
 emmisive[]={0,0,0,1};
-specular[]={0.55,0.52,0.48,1};
-specularPower=60;
+specular[]={0.45,0.42,0.38,1};
+specularPower=45;
 PixelShaderID="Super";
 VertexShaderID="Super";
 class Stage1

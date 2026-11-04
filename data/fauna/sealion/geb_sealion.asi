@@ -1,0 +1,415 @@
+AnimSetInstanceSource {
+ Template "{E38A912167E878BF}DZ/animals/animations/!graph_files/Herbivores/Herbivores_AnimTemplate.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Deaths.death_run.death_F" {
+   Resource "{762210CED8E9E41A}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_L" {
+   Resource "{C49C5776A4C2B40C}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_R" {
+   Resource "{91484D993C170ADD}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_F" {
+   Resource "{0296949E427F54C2}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_L" {
+   Resource "{AFED1E6FE0C1EBD1}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_R" {
+   Resource "{38656F2716F54CB2}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_F" {
+   Resource "{3554C1A8437FE154}gebsanimals/data/fauna/sealion/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_L" {
+   Resource "{29EE6FDECC7DF5BB}gebsanimals/data/fauna/sealion/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_R" {
+   Resource "{0CD9497F0B172C67}gebsanimals/data/fauna/sealion/anims/deaths_death_stand_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_F" {
+   Resource "{0296949E427F54C2}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_L" {
+   Resource "{AFED1E6FE0C1EBD1}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_R" {
+   Resource "{38656F2716F54CB2}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.!_T_pose" {
+   Resource "{D1792A81BAE92A56}gebsanimals/data/fauna/sealion/anims/__t_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{AFED1E6FE0C1EBD1}gebsanimals/data/fauna/sealion/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_stand" {
+   Resource "{2E38405C9080C70A}gebsanimals/data/fauna/sealion/anims/death_stand.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{42980BD593B9D68C}gebsanimals/data/fauna/sealion/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{42980BD593B9D68C}gebsanimals/data/fauna/sealion/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L800" {
+   Resource "{A24E34A3074C2666}gebsanimals/data/fauna/sealion/anims/jump_walk_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{500108824A9C2C72}gebsanimals/data/fauna/sealion/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{35B9B8E060FA907B}gebsanimals/data/fauna/sealion/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_grazing" {
+   Resource "{7136007D617603D9}gebsanimals/data/fauna/sealion/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_nervous" {
+   Resource "{EDCFF2CC3D151E87}gebsanimals/data/fauna/sealion/anims/resting_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{ECD364915E2C17AD}gebsanimals/data/fauna/sealion/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{AD39AB1A99AEF7F9}gebsanimals/data/fauna/sealion/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{C1826C70214894D6}gebsanimals/data/fauna/sealion/anims/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{02355F891035DC95}gebsanimals/data/fauna/sealion/anims/resting_lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{CE8A068F183BD3AA}gebsanimals/data/fauna/sealion/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{4C34AE66DB4C0802}gebsanimals/data/fauna/sealion/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_1" {
+   Resource "{A34EBC95F4F19705}gebsanimals/data/fauna/sealion/anims/secondary_action_stand_nervous_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_2" {
+   Resource "{B08A2947CF092D44}gebsanimals/data/fauna/sealion/anims/secondary_action_stand_nervous_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_3" {
+   Resource "{0C46F57D49A5C7EB}gebsanimals/data/fauna/sealion/anims/secondary_action_stand_nervous_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_4" {
+   Resource "{30E9692B3E7D261E}gebsanimals/data/fauna/sealion/anims/secondary_action_stand_nervous_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_5" {
+   Resource "{F3D4643770B87A82}gebsanimals/data/fauna/sealion/anims/secondary_action_stand_nervous_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing" {
+   Resource "{C5829956E73D9CAF}gebsanimals/data/fauna/sealion/anims/stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_resting" {
+   Resource "{0C7D97E3C4A9EE21}gebsanimals/data/fauna/sealion/anims/stand_grazing_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous" {
+   Resource "{11BC64190DDF6667}gebsanimals/data/fauna/sealion/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous_slow" {
+   Resource "{0E8389138B460255}gebsanimals/data/fauna/sealion/anims/stand_grazing_2_stand_nervous_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_1" {
+   Resource "{46A5C8559B564C9C}gebsanimals/data/fauna/sealion/anims/stand_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_2" {
+   Resource "{0CAC5BB7A0DEDD8B}gebsanimals/data/fauna/sealion/anims/stand_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_3" {
+   Resource "{402261C9F7A066AA}gebsanimals/data/fauna/sealion/anims/stand_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{67B7BA81347FCA23}gebsanimals/data/fauna/sealion/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_resting" {
+   Resource "{FD84EB83FA7BEF19}gebsanimals/data/fauna/sealion/anims/stand_nervous_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_grazing" {
+   Resource "{45E17FE4178A160E}gebsanimals/data/fauna/sealion/anims/stand_nervous_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_1" {
+   Resource "{6F31D8468E089CCA}gebsanimals/data/fauna/sealion/anims/stand_nervous_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_2" {
+   Resource "{AC1C79060800EE22}gebsanimals/data/fauna/sealion/anims/stand_nervous_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_3" {
+   Resource "{DD8D2BFCE1274A81}gebsanimals/data/fauna/sealion/anims/stand_nervous_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{4F880C37A3898223}gebsanimals/data/fauna/sealion/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{F9D094567641A97E}gebsanimals/data/fauna/sealion/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_L144" {
+   Resource "{2ECD3CE6E8E3059A}gebsanimals/data/fauna/sealion/anims/turn_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_R144" {
+   Resource "{FB37F57FC91BD77D}gebsanimals/data/fauna/sealion/anims/turn_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{9AEA63B1051EB2CE}gebsanimals/data/fauna/sealion/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_lookat" {
+   Resource "{B8B47A7495A35CF0}gebsanimals/data/fauna/sealion/anims/walk_fast_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing" {
+   Resource "{4028A0616DD4C898}gebsanimals/data/fauna/sealion/anims/walk_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_1" {
+   Resource "{6E268726BDC29F3F}gebsanimals/data/fauna/sealion/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_2" {
+   Resource "{B11246087F262C72}gebsanimals/data/fauna/sealion/anims/walk_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_3" {
+   Resource "{958DE0AB353159CC}gebsanimals/data/fauna/sealion/anims/walk_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat" {
+   Resource "{7C73E3AC1570C573}gebsanimals/data/fauna/sealion/anims/walk_grazing_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat_2_stand_nervous" {
+   Resource "{A0901A484B932239}gebsanimals/data/fauna/sealion/anims/walk_grazing_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144" {
+   Resource "{94A0DAD4B9C4932C}gebsanimals/data/fauna/sealion/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144_lookat" {
+   Resource "{BF04327878C00B4C}gebsanimals/data/fauna/sealion/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72" {
+   Resource "{07ECF156CE23CA3B}gebsanimals/data/fauna/sealion/anims/walk_grazing_turn_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72_lookat" {
+   Resource "{7956850DD61F5E8C}gebsanimals/data/fauna/sealion/anims/walk_grazing_turn_l72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144" {
+   Resource "{FBFA9FAD7A9682FF}gebsanimals/data/fauna/sealion/anims/walk_grazing_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144_lookat" {
+   Resource "{841DB9E197A0C034}gebsanimals/data/fauna/sealion/anims/walk_grazing_turn_r144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72" {
+   Resource "{FFEA07435C49796E}gebsanimals/data/fauna/sealion/anims/walk_grazing_turn_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72_lookat" {
+   Resource "{DBE370CDB13301F3}gebsanimals/data/fauna/sealion/anims/walk_grazing_turn_r72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_lookat_ADD_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{A4C1FCCF4EBF9E85}gebsanimals/data/fauna/sealion/anims/walk_lookat_add_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt_lookat" {
+   Resource "{13DDAE55B4AB1E64}gebsanimals/data/fauna/sealion/anims/walk_opt_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_optimal" {
+   Resource "{5E71E446F99088D2}gebsanimals/data/fauna/sealion/anims/walk_optimal.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{514EBCE1EF68CCB7}gebsanimals/data/fauna/sealion/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_lookat" {
+   Resource "{67C3F015FE8ADAB9}gebsanimals/data/fauna/sealion/anims/walk_slow_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_L" {
+   Resource "{A78E84BC04D11883}gebsanimals/data/fauna/sealion/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_R" {
+   Resource "{E5CF8EE6B898C35C}gebsanimals/data/fauna/sealion/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_L" {
+   Resource "{A78E84BC04D11883}gebsanimals/data/fauna/sealion/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_R" {
+   Resource "{E5CF8EE6B898C35C}gebsanimals/data/fauna/sealion/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_L" {
+   Resource "{A78E84BC04D11883}gebsanimals/data/fauna/sealion/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_R" {
+   Resource "{E5CF8EE6B898C35C}gebsanimals/data/fauna/sealion/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_1" {
+   Resource "{86F627FCA0508332}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_resting_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_2" {
+   Resource "{17E0E92994604B73}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_resting_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_3" {
+   Resource "{CA92633A17F30565}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_resting_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_4" {
+   Resource "{AD5576EDDBAF5CE3}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_resting_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_5" {
+   Resource "{A81CFCED37FAD9FB}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_resting_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_1" {
+   Resource "{CB946C0A9FA7BDA8}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_2" {
+   Resource "{A81928F1332D6961}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_3" {
+   Resource "{14EA6959686DD7E2}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_4" {
+   Resource "{6B7C804288BBD807}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_5" {
+   Resource "{5A818B7C5040C459}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_1" {
+   Resource "{CB946C0A9FA7BDA8}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_2" {
+   Resource "{A81928F1332D6961}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_3" {
+   Resource "{14EA6959686DD7E2}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_4" {
+   Resource "{6B7C804288BBD807}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_5" {
+   Resource "{5A818B7C5040C459}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_1" {
+   Resource "{19DF32E59E666F10}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_2" {
+   Resource "{B8CAAD3FD0ED21C0}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_3" {
+   Resource "{DB46770857A2BF0D}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_4" {
+   Resource "{3DCCB41982421CBB}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_5" {
+   Resource "{465E8171BF573D7A}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_1" {
+   Resource "{0BE63B0FAE80D009}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_2" {
+   Resource "{FCDF9F66EE0A2265}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_3" {
+   Resource "{502E52C69329DE84}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_4" {
+   Resource "{3001695B2665A548}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_5" {
+   Resource "{B2B8F86D05FC0572}gebsanimals/data/fauna/sealion/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_F" {
+   Resource "{9D57DAB42C4B69F3}gebsanimals/data/fauna/sealion/anims/startturns_resting_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L144" {
+   Resource "{505B1F9C47938D76}gebsanimals/data/fauna/sealion/anims/startturns_resting_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L72" {
+   Resource "{BB05E59FD8CEAD75}gebsanimals/data/fauna/sealion/anims/startturns_resting_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R144" {
+   Resource "{F047BEE1B06E773E}gebsanimals/data/fauna/sealion/anims/startturns_resting_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R72" {
+   Resource "{70DFDE6AA6EB8B13}gebsanimals/data/fauna/sealion/anims/startturns_resting_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_F" {
+   Resource "{167DC2757E20D22E}gebsanimals/data/fauna/sealion/anims/startturns_stand_grazing_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L144" {
+   Resource "{D160BE4B57E5FDD3}gebsanimals/data/fauna/sealion/anims/startturns_stand_grazing_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L72" {
+   Resource "{EEB9FD2640D7C3F9}gebsanimals/data/fauna/sealion/anims/startturns_stand_grazing_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R144" {
+   Resource "{A10FBD89E666913A}gebsanimals/data/fauna/sealion/anims/startturns_stand_grazing_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R72" {
+   Resource "{D41F4DA09DB9893B}gebsanimals/data/fauna/sealion/anims/startturns_stand_grazing_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_F" {
+   Resource "{F6A03302B63B1208}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L144" {
+   Resource "{86D06BD8D81FA6F7}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L72" {
+   Resource "{E8EE20F84F478217}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R144" {
+   Resource "{6E8AF647EA392F2A}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R72" {
+   Resource "{83FD2C938D2D91A2}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_F" {
+   Resource "{57284E71227589F7}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L144" {
+   Resource "{79416B0CD93503F9}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L72" {
+   Resource "{DD9274B549633C69}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R144" {
+   Resource "{70CECBE156E6BE41}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R72" {
+   Resource "{9BFD921A72B682DB}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_F" {
+   Resource "{01A4B5877547C5B9}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_lookat_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L144" {
+   Resource "{65D9438A925D2881}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_lookat_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L72" {
+   Resource "{36884538DF11BB60}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_lookat_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R144" {
+   Resource "{8BB34E248F58505F}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_lookat_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R72" {
+   Resource "{D68256DBE84F0BBF}gebsanimals/data/fauna/sealion/anims/startturns_stand_nervous_2_walk_lookat_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_F" {
+   Resource "{4F8FF91D1E5B6565}gebsanimals/data/fauna/sealion/anims/stopturns_2_stand_grazing_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_L72" {
+   Resource "{1938A50742E509CB}gebsanimals/data/fauna/sealion/anims/stopturns_2_stand_grazing_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_R72" {
+   Resource "{F7A91CA0BF353982}gebsanimals/data/fauna/sealion/anims/stopturns_2_stand_grazing_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_F" {
+   Resource "{4154FFF605886765}gebsanimals/data/fauna/sealion/anims/stopturns_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_L72" {
+   Resource "{1F89DADB4F0A39ED}gebsanimals/data/fauna/sealion/anims/stopturns_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_R72" {
+   Resource "{FCCE858040BE4D21}gebsanimals/data/fauna/sealion/anims/stopturns_2_stand_nervous_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_F" {
+   Resource "{AE6A201CFEEEFDD6}gebsanimals/data/fauna/sealion/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_L72" {
+   Resource "{8F6D49441ADAEDE1}gebsanimals/data/fauna/sealion/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_R72" {
+   Resource "{8C5D8BC21AFE2389}gebsanimals/data/fauna/sealion/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_r72.anm"
+  }
+ }
+}

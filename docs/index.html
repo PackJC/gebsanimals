@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <title>Geb's Animals</title>
-  <meta name="description" content="Geb's Animals for DayZ: 15 new animals with their own meat, pelts and trophies, and a complete server setup guide.">
+  <meta name="description" content="Geb's Animals for DayZ: 18 new animals with their own meat, pelts and trophies, and a complete server setup guide.">
   <meta property="og:title" content="Geb's Animals for DayZ">
   <meta property="og:description" content="Fifteen new animals for DayZ servers, from rabbits and turkeys to bears, camels and elephants.">
   <meta property="og:url" content="https://packjc.github.io/gebsanimals/">
@@ -66,7 +66,7 @@
       <div class="stat reveal"><b data-stat="animals">15</b><span>animals to hunt</span></div>
       <div class="stat reveal"><b data-stat="mammals">10</b><span>mammals</span></div>
       <div class="stat reveal"><b data-stat="birds">4</b><span>birds</span></div>
-      <div class="stat reveal"><b data-stat="classes">37</b><span>classnames</span></div>
+      <div class="stat reveal"><b data-stat="classes">38</b><span>classnames</span></div>
     </section>
 
     <section class="band" id="wildlife">
@@ -74,7 +74,7 @@
         <header class="head reveal">
           <p class="eyebrow">Wildlife</p>
           <h2>From rabbits to elephants.</h2>
-          <p class="sub">Every animal has its own model and its own harvest: meat, hides, fat, a raccoon's tail or an elephant's tusks. You choose which ones live on your map.</p>
+          <p class="sub">Every animal has its own look, moves and behaves like the real one, and has its own harvest: meat, hides or feathers, fat, a raccoon's tail, an elephant's tusks or a bear's head. The giraffe and elephant stand at full size: the giraffe about 4.8&nbsp;m tall, the elephant 3.2&nbsp;m at the shoulder. You choose which ones live on your map.</p>
         </header>
         <div class="seg reveal" role="group" aria-label="Filter animals" id="animal-filter"></div>
         <div class="grid cards" id="animal-grid"></div>
@@ -86,7 +86,7 @@
         <header class="head reveal">
           <p class="eyebrow">For server owners</p>
           <h2>Set up in minutes.</h2>
-          <p class="sub">Nothing replaces vanilla. Animals spawn through Central Economy events, so you add only the species you want, where you want them.</p>
+          <p class="sub">Nothing replaces vanilla. Each animal joins the vanilla event of the animal it's built on, so it uses that animal's territories on any map.</p>
         </header>
         <ol class="steps">
           <li class="reveal">
@@ -99,45 +99,45 @@
           <li class="reveal">
             <span class="num">2</span>
             <div>
-              <h3>Add an animal event</h3>
-              <p>Animals don't go in <code>types.xml</code>. Copy one of your map's vanilla animal events in <code>db/events.xml</code>, give it a new name, and swap in a <code>geb_</code> animal. Start with one species and tune the numbers.</p>
-              <div class="code"><button class="copy" data-copy="event-code">Copy</button><pre><code id="event-code">&lt;event name="AnimalGebRacoon"&gt;
-    &lt;nominal&gt;8&lt;/nominal&gt;
-    &lt;min&gt;4&lt;/min&gt;
-    &lt;max&gt;12&lt;/max&gt;
-    &lt;lifetime&gt;180&lt;/lifetime&gt;
-    &lt;restock&gt;0&lt;/restock&gt;
-    &lt;saferadius&gt;200&lt;/saferadius&gt;
-    &lt;distanceradius&gt;50&lt;/distanceradius&gt;
-    &lt;cleanupradius&gt;200&lt;/cleanupradius&gt;
-    &lt;flags deletable="0" init_random="0" remove_damaged="1"/&gt;
-    &lt;position&gt;fixed&lt;/position&gt;
-    &lt;limit&gt;child&lt;/limit&gt;
-    &lt;active&gt;1&lt;/active&gt;
-    &lt;children&gt;
-        &lt;child lootmax="0" lootmin="0" max="4" min="1" type="geb_Racoon"/&gt;
-    &lt;/children&gt;
-&lt;/event&gt;</code></pre></div>
+              <h3>Start the server once</h3>
+              <p>The mod writes <code>gebsanimals-types.xml</code>, <code>gebsanimals-events-children.xml</code> and <code>gebsanimals-cfgeconomycore.xml</code> into <code>$profile:Gebs/mpmissions/</code>, beside Gebsfish's. Each is stamped with the mod's version and only rewritten when that version changes, so your edits stay put until then; delete a file to have it written again.</p>
             </div>
           </li>
           <li class="reveal">
             <span class="num">3</span>
             <div>
-              <h3>Give it territory</h3>
-              <p>In <code>cfgeventspawns.xml</code>, add a matching block inside <code>&lt;eventposdef&gt;</code>. Each <code>&lt;pos&gt;</code> is a possible territory centre; use safe spots from your own map.</p>
-              <div class="code"><button class="copy" data-copy="spawn-code">Copy</button><pre><code id="spawn-code">&lt;event name="AnimalGebRacoon"&gt;
-    &lt;zone smin="0" smax="0" dmin="40" dmax="80" r="100"/&gt;
-    &lt;!-- Replace these with coordinates for your map. --&gt;
-    &lt;pos x="7500.0" z="7500.0" a="0.0"/&gt;
-    &lt;pos x="8000.0" z="7200.0" a="0.0"/&gt;
-&lt;/event&gt;</code></pre></div>
+              <h3>Register the types</h3>
+              <p>Copy <code>gebsanimals-types.xml</code> into <code>mpmissions/&lt;your mission&gt;/gebsanimals/</code> and paste this block inside <code>&lt;economycore&gt;</code> in <code>cfgeconomycore.xml</code>.</p>
+              <div class="code"><button class="copy" data-copy="ce-code">Copy</button><pre><code id="ce-code">&lt;ce folder="gebsanimals"&gt;
+    &lt;file name="gebsanimals-types.xml" type="types" /&gt;
+&lt;/ce&gt;</code></pre></div>
             </div>
           </li>
           <li class="reveal">
             <span class="num">4</span>
             <div>
+              <h3>Add the animals to the vanilla events</h3>
+              <p>Merge the <code>&lt;child&gt;</code> lines from <code>gebsanimals-events-children.xml</code> into the matching vanilla events in <code>db/events.xml</code>: the bears and the chimp (its AI is built on the bear's) into <code>AnimalBear</code>, camels, giraffes, kangaroos and gazelles into <code>AnimalDeer</code>, the elephant bull and cow, the bison, the water buffalo and the sea lions into <code>AnimalCow</code>, the cheetah into <code>AnimalWolf</code>, turkeys, peacocks and penguins into <code>AmbientHen</code>, rabbits into <code>AmbientHare</code> and raccoons into <code>AmbientFox</code>. Leave out any you don't want. For example:</p>
+              <div class="code"><button class="copy" data-copy="event-code">Copy</button><pre><code id="event-code">&lt;!-- in db/events.xml, inside &lt;event name="AnimalBear"&gt; ... &lt;children&gt; --&gt;
+&lt;child lootmax="0" lootmin="0" max="1" min="0" type="geb_Blackbear"/&gt;
+&lt;child lootmax="0" lootmin="0" max="1" min="0" type="geb_Polarbear"/&gt;
+&lt;child lootmax="0" lootmin="0" max="1" min="0" type="geb_Pandabear"/&gt;</code></pre></div>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="num">5</span>
+            <div>
+              <h3>Set the ducks, whales and crabs</h3>
+              <p>The mallards, the humpback whales and the crabs need no event lines: the mod puts small flocks on ponds and rivers, whales offshore (now and then one stranded on a beach) and crabs on the beaches near players by itself. All three are on by default. To switch one off or change how many there are, edit <code>$profile:Gebs/gebsanimals-settings.json</code>, which the first start writes, and restart. <code>MallardsEnabled</code>, <code>WhalesEnabled</code> and <code>CrabsEnabled</code> switch each kind on or off. <code>MallardsMaxOnServer</code>, <code>WhalesMaxSwimming</code> and <code>CrabsMaxOnServer</code> cap them on the server, and each <code>...MaxNearPlayer</code> caps them around each player. <code>WhalesMaxStranded</code> caps the stranded whales (0 for none), and each <code>...CheckSeconds</code> is how often the mod looks to add more. The file explains each one. For example, no whales and half the crabs:</p>
+              <div class="code"><button class="copy" data-copy="settings-code">Copy</button><pre><code id="settings-code">"WhalesEnabled": false,
+"CrabsMaxOnServer": 12,</code></pre></div>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="num">6</span>
+            <div>
               <h3>Test it</h3>
-              <p>Stop the server before editing and keep backups. Validate the XML, restart, and read the RPT and script logs. Add species one at a time: too many animal events can crowd out vanilla wildlife. Values that suit Chernarus may not suit Sakhal, Livonia or a custom map.</p>
+              <p>Stop the server before editing and keep backups. Validate the XML, restart, and read the RPT and script logs. Add species a few at a time: too many can crowd out vanilla wildlife. Values that suit Chernarus may not suit Sakhal, Livonia or a custom map.</p>
             </div>
           </li>
         </ol>
@@ -149,7 +149,7 @@
         <header class="head reveal">
           <p class="eyebrow">Reference</p>
           <h2>Every classname.</h2>
-          <p class="sub">All <b data-stat="classes">37</b> public classes, for spawning, trader lists and loot tables. Click a name to copy it.</p>
+          <p class="sub">All <b data-stat="classes">38</b> public classes, for spawning, trader lists and loot tables. Click a name to copy it.</p>
         </header>
         <div class="tools reveal">
           <label class="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg><input id="class-search" type="search" placeholder="Search classnames" autocomplete="off" aria-label="Search classnames"></label>
@@ -164,11 +164,13 @@
       <div class="wrap narrow">
         <header class="head reveal"><p class="eyebrow">Help</p><h2>Questions.</h2></header>
         <div class="faq reveal">
-          <details><summary>Does this replace vanilla animals?</summary><p>No. Custom events sit alongside vanilla wildlife, and your mission files decide which ones are active.</p></details>
-          <details><summary>I can spawn an animal by hand, but none appear naturally. Why?</summary><p>A working classname proves the mod is loaded. Natural populations also need matching entries in <code>events.xml</code> and <code>cfgeventspawns.xml</code>.</p></details>
-          <details><summary>Vanilla animals stopped spawning. What happened?</summary><p>Check the server log for malformed XML, then look at the combined nominal, min and max of every animal event. Start with one custom event and add more gradually.</p></details>
-          <details><summary>What can I make from what I hunt?</summary><p>Gut an animal for its meat, pelt and bones, as with vanilla game. Prepare a turkey with a knife, saw, machete, hatchet or other blade. Combine a raccoon pelt with a raccoon tail to craft a coonskin cap.</p></details>
-          <details><summary>Where did the mushrooms and garden crops go?</summary><p>This mod used to be Geb's Flora &amp; Fauna. It is now three mods, so servers can pick what they want: <a href="https://packjc.github.io/gebsplants/">Geb's Plants</a> has the garden crops and wild ginseng, and <a href="https://packjc.github.io/gebsmushrooms/">Geb's Mushrooms</a> has the 63 fungi. The classnames haven't changed. If your server used the old mod, load all three to keep the plants and mushrooms that players already have.</p></details>
+          <details><summary>Does this replace vanilla animals?</summary><p>No. Each animal joins the vanilla event of the animal it's built on, alongside it, and you choose which ones go in.</p></details>
+          <details><summary>I can spawn an animal by hand, but none appear naturally. Why?</summary><p>A working classname proves the mod is loaded. Natural populations also need the types registered and the animal's <code>&lt;child&gt;</code> line in its vanilla event, both from the files the mod writes to <code>$profile:Gebs/mpmissions/</code>.</p></details>
+          <details><summary>How do I turn off the whales, ducks or crabs?</summary><p>They spawn by themselves rather than through an event, so set <code>WhalesEnabled</code>, <code>MallardsEnabled</code> or <code>CrabsEnabled</code> to <code>false</code> in <code>$profile:Gebs/gebsanimals-settings.json</code> and restart. The same file sets how many of each there can be. The mod writes it on the first start and only rewrites it when it updates, keeping your values.</p></details>
+          <details><summary>Vanilla animals stopped spawning. What happened?</summary><p>Check the server log for malformed XML, then the vanilla events you added animals to: their min and max now cover the Geb's animals too. Add species a few at a time.</p></details>
+          <details><summary>What can I make from what I hunt?</summary><p>Skin an animal with a knife, as in vanilla: you get its meat, its pelt (feathers from the birds), guts, bones and often lard, plus a raccoon's tail, an elephant's tusks or a bear's head to wear as a headdress, in amounts that follow the animal's size. Combine a raccoon pelt with a raccoon tail to craft a coonskin cap.</p></details>
+          <details><summary>Where did the mushrooms and garden crops go?</summary><p>This mod used to be Geb's Flora &amp; Fauna. It is now three mods, so servers can pick what they want: <a href="https://packjc.github.io/gebsplants/">Geb's Plants</a> has the garden crops and wild ginseng, and <a href="https://packjc.github.io/gebsmushrooms/">Geb's Mushrooms</a> has the 69 fungi. The classnames haven't changed. If your server used the old mod, load all three to keep the plants and mushrooms that players already have.</p></details>
+          <details><summary>What's new in 2.0?</summary><p>In 2.0.1 most animals were rebuilt to look, move and behave like the real ones: their own skeletons and animations, AI tuned to each species, real recordings of their calls, realistic names and harvests, and mallards that swim and fly. In 2.0 the panda bear joined the bears, and the giraffe and elephant are full size. Every animal is re-rigged to the vanilla skeleton it moves with; the camel, both turkeys and the penguin have new models and the chimpanzee has fur. Skinning gives what each animal should, the silent animals have calls, the missing hit zones are in place, and the server writes ready-made types and event files. The <a href="https://github.com/PackJC/gebsanimals/blob/master/CHANGELOG.md">changelog</a> has the full list.</p></details>
           <details><summary>Does every player need the mod?</summary><p>Yes. It supplies the models, textures, sounds, scripts and item names.</p></details>
           <details><summary>Can I put it in a server pack?</summary><p>No. Use the Workshop item, and a Steam Collection for your server's required mods.</p></details>
         </div>
@@ -182,7 +184,7 @@
         <span class="brand"><span class="glyph" aria-hidden="true"></span><span>Geb's Animals</span></span>
         <nav aria-label="Elsewhere"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2764114664">Steam Workshop</a><a href="https://github.com/PackJC/gebsanimals">GitHub</a><a href="https://discord.gg/G8uSGZ8yyf">Discord</a></nav>
       </div>
-      <nav class="family" aria-label="More mods by Geb"><span>More by Geb:</span><a href="https://packjc.github.io/gebsanimals/" aria-current="page">Geb's Animals</a><a href="https://packjc.github.io/gebsplants/">Geb's Plants</a><a href="https://packjc.github.io/gebsmushrooms/">Geb's Mushrooms</a><a href="https://packjc.github.io/gebsfish/">Gebsfish</a></nav>
+      <nav class="family" aria-label="More mods by Geb"><span>More by Geb:</span><a href="https://packjc.github.io/gebsfish/">Gebsfish</a><a href="https://packjc.github.io/gebsanimals/" aria-current="page">Geb's Animals</a><a href="https://packjc.github.io/gebsplants/">Geb's Plants</a><a href="https://packjc.github.io/gebsmushrooms/">Geb's Mushrooms</a><a href="https://packjc.github.io/alieninvasion/">Alien Invasion</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800">Thanksgiving</a><a href="https://github.com/PackJC/greatsmokymountains">Great Smoky Mountains</a></nav>
       <p>A DayZ community mod by Geb / Cole. DayZ and Bohemia Interactive are trademarks of Bohemia Interactive. This project is not affiliated with or endorsed by Bohemia Interactive.</p>
     </div>
   </footer>

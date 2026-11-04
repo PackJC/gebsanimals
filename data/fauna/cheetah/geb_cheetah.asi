@@ -1,0 +1,445 @@
+AnimSetInstanceSource {
+ Template "{3097480539CE7B70}DZ/animals/animations/!graph_files/Wolf/Wolf.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.attack_high" {
+   Resource "{8FD6A53F452C7F64}gebsanimals/data/fauna/cheetah/anims/attack_high.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_high_success" {
+   Resource "{971E3EA8FA99CBCB}gebsanimals/data/fauna/cheetah/anims/attack_high_success.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_low" {
+   Resource "{FCCA17028293C827}gebsanimals/data/fauna/cheetah/anims/attack_low.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_low_success" {
+   Resource "{0D9544B8D7449A06}gebsanimals/data/fauna/cheetah/anims/attack_low_success.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_profi_L_jump_fail" {
+   Resource "{27BD5F4BD865AB95}gebsanimals/data/fauna/cheetah/anims/attack_profi_l_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_profi_L_turn" {
+   Resource "{BE9166E506ED56FE}gebsanimals/data/fauna/cheetah/anims/attack_profi_l_turn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_F_jump_fail" {
+   Resource "{424D4E83D6620BF2}gebsanimals/data/fauna/cheetah/anims/attack_proxi_f_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_R_jump_fail" {
+   Resource "{D8D9835927B2AEE7}gebsanimals/data/fauna/cheetah/anims/attack_proxi_r_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_R_turn" {
+   Resource "{6945DACE80487D00}gebsanimals/data/fauna/cheetah/anims/attack_proxi_r_turn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{4E5DC9875FD13931}gebsanimals/data/fauna/cheetah/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{FAC3CD060251A9AE}gebsanimals/data/fauna/cheetah/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_1" {
+   Resource "{A02B96B4C4436E6C}gebsanimals/data/fauna/cheetah/anims/eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_2" {
+   Resource "{D6318328494E0ECF}gebsanimals/data/fauna/cheetah/anims/eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_3" {
+   Resource "{6C6E5B49E8A0EBF8}gebsanimals/data/fauna/cheetah/anims/eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{1AB700FB0E6B41D5}gebsanimals/data/fauna/cheetah/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{10C3AEC2083FD80E}gebsanimals/data/fauna/cheetah/anims/jump_run_h160_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.nervous_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{26F26D920D4E8ACB}gebsanimals/data/fauna/cheetah/anims/nervous_lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{FA2F3FC6B9A2BEA5}gebsanimals/data/fauna/cheetah/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_tracking" {
+   Resource "{B509960029BD2556}gebsanimals/data/fauna/cheetah/anims/resting_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{7FCA7DBA785016E9}gebsanimals/data/fauna/cheetah/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{C4BFDD85A22E293F}gebsanimals/data/fauna/cheetah/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{B4BF228FFD856A17}gebsanimals/data/fauna/cheetah/anims/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_4" {
+   Resource "{EFE4D32EE6F00BD6}gebsanimals/data/fauna/cheetah/anims/resting_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_5" {
+   Resource "{776813B9E346A256}gebsanimals/data/fauna/cheetah/anims/resting_idle_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{E21308793A5697AD}gebsanimals/data/fauna/cheetah/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_opt" {
+   Resource "{3415A86D95145290}gebsanimals/data/fauna/cheetah/anims/run_opt.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_opt_preturn" {
+   Resource "{DF8D26BBB4C6D5DE}gebsanimals/data/fauna/cheetah/anims/run_opt_preturn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{1DCFEFD0411D12A6}gebsanimals/data/fauna/cheetah/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{1323C5C9690BBAAD}gebsanimals/data/fauna/cheetah/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_tracking" {
+   Resource "{3F907B91825E1360}gebsanimals/data/fauna/cheetah/anims/stand_nervous_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_B_1" {
+   Resource "{A62A1E90F58F4518}gebsanimals/data/fauna/cheetah/anims/stand_siege_b_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_FB" {
+   Resource "{185BDDFAA1013BE8}gebsanimals/data/fauna/cheetah/anims/stand_siege_fb.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_FBFB" {
+   Resource "{DBB0314690C64C26}gebsanimals/data/fauna/cheetah/anims/stand_siege_fbfb.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_1" {
+   Resource "{ED71C7B2A56B67A5}gebsanimals/data/fauna/cheetah/anims/stand_siege_f_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_2" {
+   Resource "{CC3BD8CF0200A61E}gebsanimals/data/fauna/cheetah/anims/stand_siege_f_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_3" {
+   Resource "{1BDAFD045FE8F4AD}gebsanimals/data/fauna/cheetah/anims/stand_siege_f_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_InPlace_1" {
+   Resource "{E63FC8A0E3F1F828}gebsanimals/data/fauna/cheetah/anims/stand_siege_inplace_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_LR" {
+   Resource "{74CF199256FE0AFA}gebsanimals/data/fauna/cheetah/anims/stand_siege_lr.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_LRL" {
+   Resource "{44C5A064350786BC}gebsanimals/data/fauna/cheetah/anims/stand_siege_lrl.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_RLR" {
+   Resource "{E8FAAB8B0ABA90FF}gebsanimals/data/fauna/cheetah/anims/stand_siege_rlr.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_preturn" {
+   Resource "{E9333534BD6D1D29}gebsanimals/data/fauna/cheetah/anims/stand_siege_preturn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L100" {
+   Resource "{847F4C29E6E882AA}gebsanimals/data/fauna/cheetah/anims/stand_siege_turn_l100.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L150" {
+   Resource "{684783CA75178655}gebsanimals/data/fauna/cheetah/anims/stand_siege_turn_l150.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L40" {
+   Resource "{4C52BB003872BC4E}gebsanimals/data/fauna/cheetah/anims/stand_siege_turn_l40.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R100" {
+   Resource "{1DF06EDF202E1E49}gebsanimals/data/fauna/cheetah/anims/stand_siege_turn_r100.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R150" {
+   Resource "{6024025AFA423A88}gebsanimals/data/fauna/cheetah/anims/stand_siege_turn_r150.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R40" {
+   Resource "{138FC3B40C7EE5B6}gebsanimals/data/fauna/cheetah/anims/stand_siege_turn_r40.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_resting" {
+   Resource "{C63D66BAA75837D1}gebsanimals/data/fauna/cheetah/anims/stand_tracking_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_stand_nervous" {
+   Resource "{76A2458DD06A22FA}gebsanimals/data/fauna/cheetah/anims/stand_tracking_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_walk_tracking_F" {
+   Resource "{4ACE6B44765F8A93}gebsanimals/data/fauna/cheetah/anims/stand_tracking_2_walk_tracking_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_1" {
+   Resource "{5DA67142DFE55611}gebsanimals/data/fauna/cheetah/anims/stand_tracking_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_2" {
+   Resource "{E8637BAA31244CD4}gebsanimals/data/fauna/cheetah/anims/stand_tracking_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_3" {
+   Resource "{C95C368DAD88059A}gebsanimals/data/fauna/cheetah/anims/stand_tracking_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{821F81A32D8862CE}gebsanimals/data/fauna/cheetah/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{883BFC16A1444BFA}gebsanimals/data/fauna/cheetah/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{41F96F200ED3D0F1}gebsanimals/data/fauna/cheetah/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt" {
+   Resource "{96F662DD24BEB104}gebsanimals/data/fauna/cheetah/anims/walk_opt.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{69535226B2C57EA3}gebsanimals/data/fauna/cheetah/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking" {
+   Resource "{88D18DD441729986}gebsanimals/data/fauna/cheetah/anims/walk_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_2_stand_nervous" {
+   Resource "{3A5688ECE2B3D201}gebsanimals/data/fauna/cheetah/anims/walk_tracking_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_2_stand_tracking" {
+   Resource "{37BF41A3019C269E}gebsanimals/data/fauna/cheetah/anims/walk_tracking_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_lookat" {
+   Resource "{F4B3372B39AFB999}gebsanimals/data/fauna/cheetah/anims/walk_tracking_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_lookat_2_stand_nervous" {
+   Resource "{FBFB7346BBD409D4}gebsanimals/data/fauna/cheetah/anims/walk_tracking_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_F" {
+   Resource "{ACDD46A5C1144702}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_L" {
+   Resource "{1EB2759F7857438A}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_R" {
+   Resource "{B0160E77B5F2FAAA}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_F" {
+   Resource "{ACDD46A5C1144702}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_L" {
+   Resource "{1EB2759F7857438A}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_R" {
+   Resource "{B0160E77B5F2FAAA}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_F" {
+   Resource "{6B08CA2630FA056D}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_L" {
+   Resource "{21AEE260E6C4E459}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_R" {
+   Resource "{ADDC9508A13AB626}gebsanimals/data/fauna/cheetah/anims/hits_hitsrun_hit_pelvis_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_F" {
+   Resource "{9ADF534BE8662BB1}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_L" {
+   Resource "{7C0E89B2E703272B}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_R" {
+   Resource "{A9943AE500BC813D}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_F" {
+   Resource "{E71B5E92A30D7114}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_head_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_L" {
+   Resource "{83DFD4E047A84A1E}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_head_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_R" {
+   Resource "{0DA9E63E403B4F78}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_head_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_F" {
+   Resource "{04CB482E59412F4F}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_L" {
+   Resource "{F374334333E7FC12}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_R" {
+   Resource "{650310616FAA6496}gebsanimals/data/fauna/cheetah/anims/hits_hitsstand_hit_pelvis_r.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_F" {
+   Resource "{3781D3F523CA1FAA}gebsanimals/data/fauna/cheetah/anims/startturns_stand_siege_2_run_opt_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_L144" {
+   Resource "{FB963EA69F9A2531}gebsanimals/data/fauna/cheetah/anims/startturns_stand_siege_2_run_opt_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_L72" {
+   Resource "{6E65338E6F381AC0}gebsanimals/data/fauna/cheetah/anims/startturns_stand_siege_2_run_opt_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_R144" {
+   Resource "{3617BF7932AD1849}gebsanimals/data/fauna/cheetah/anims/startturns_stand_siege_2_run_opt_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_R72" {
+   Resource "{6704932A71BBAB92}gebsanimals/data/fauna/cheetah/anims/startturns_stand_siege_2_run_opt_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_F" {
+   Resource "{13FB7B52EDF772DD}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_L144" {
+   Resource "{29830AABBDFAFFEA}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_L72" {
+   Resource "{6AD2CE0E09520090}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_R144" {
+   Resource "{8E6E2225DD4B654A}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_R72" {
+   Resource "{5669FF3959D0A68C}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_F" {
+   Resource "{BFD4E77D1E724B79}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_walk_opt_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_L144" {
+   Resource "{29830AABBDFAFFEA}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_L72" {
+   Resource "{6AD2CE0E09520090}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_R144" {
+   Resource "{8E6E2225DD4B654A}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_R72" {
+   Resource "{5669FF3959D0A68C}gebsanimals/data/fauna/cheetah/anims/startturns_stand_tracking_2_trot_med_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_F" {
+   Resource "{222BC6C1F4A08506}gebsanimals/data/fauna/cheetah/anims/stopturns_run_opt_2_stand_siege_stop_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_L144" {
+   Resource "{CF294E2E971CD8D0}gebsanimals/data/fauna/cheetah/anims/stopturns_run_opt_2_stand_siege_stop_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_L72" {
+   Resource "{5BE9A5538DA7DB79}gebsanimals/data/fauna/cheetah/anims/stopturns_run_opt_2_stand_siege_stop_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_R144" {
+   Resource "{9F783F0120CED1BF}gebsanimals/data/fauna/cheetah/anims/stopturns_run_opt_2_stand_siege_stop_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_R72" {
+   Resource "{F80A4B839F223E82}gebsanimals/data/fauna/cheetah/anims/stopturns_run_opt_2_stand_siege_stop_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_F" {
+   Resource "{9678E868711EB7F6}gebsanimals/data/fauna/cheetah/anims/stopturns_walk_slow_2_stand_tracking_stop_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_L144" {
+   Resource "{265DD39A4D6F433A}gebsanimals/data/fauna/cheetah/anims/stopturns_walk_slow_2_stand_tracking_stop_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_L72" {
+   Resource "{0539A64C0CC5CD9C}gebsanimals/data/fauna/cheetah/anims/stopturns_walk_slow_2_stand_tracking_stop_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_R144" {
+   Resource "{15A3D4B4D4760BCE}gebsanimals/data/fauna/cheetah/anims/stopturns_walk_slow_2_stand_tracking_stop_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_R72" {
+   Resource "{1F4FBF222F04AE6D}gebsanimals/data/fauna/cheetah/anims/stopturns_walk_slow_2_stand_tracking_stop_r72.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Run_turn.TurnInMove_L144" {
+   Resource "{2367D088DA2D105E}gebsanimals/data/fauna/cheetah/anims/turninmove_run_turn_turninmove_l144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Run_turn.TurnInMove_R144" {
+   Resource "{F48668BBEDD25076}gebsanimals/data/fauna/cheetah/anims/turninmove_run_turn_turninmove_r144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Trot_turn.TurnInMove_L144" {
+   Resource "{5F4EC23DB4E4ED41}gebsanimals/data/fauna/cheetah/anims/turninmove_trot_turn_turninmove_l144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Trot_turn.TurnInMove_R144" {
+   Resource "{0E3347F2CB81AC90}gebsanimals/data/fauna/cheetah/anims/turninmove_trot_turn_turninmove_r144.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_F" {
+   Resource "{D8BAAD2AA31B89B9}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_L" {
+   Resource "{F347FE410A42B530}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_R" {
+   Resource "{69339F3E07C5BE0F}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_F" {
+   Resource "{BEA57BF6A4A37ABF}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_L" {
+   Resource "{2C035D1D00B18A6B}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_R" {
+   Resource "{385592F6D6A23E8E}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_F" {
+   Resource "{BEA57BF6A4A37ABF}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_L" {
+   Resource "{2C035D1D00B18A6B}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_R" {
+   Resource "{385592F6D6A23E8E}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_F" {
+   Resource "{A9E89E35A8C4DF92}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_L" {
+   Resource "{F8E48F723EE3BE76}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_R" {
+   Resource "{229E1D6D6D77E3A3}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_end_pelvis_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_F" {
+   Resource "{D8BAAD2AA31B89B9}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_L" {
+   Resource "{F347FE410A42B530}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_R" {
+   Resource "{69339F3E07C5BE0F}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_F" {
+   Resource "{1F04535C0EB83FE9}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_L" {
+   Resource "{74E74FB54E4481A3}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_R" {
+   Resource "{FDF2047ED3C29B8D}gebsanimals/data/fauna/cheetah/anims/deaths_death_run_death_pelvis_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_F" {
+   Resource "{E005A06BFD0A92CA}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_L" {
+   Resource "{BC0817EEB8ACCFDF}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_R" {
+   Resource "{9F1CCC09515915C6}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_F" {
+   Resource "{906A5434ECACE1D5}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_chest_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_L" {
+   Resource "{04DBBDDFB7437750}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_chest_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_R" {
+   Resource "{27662DC9F4DEF283}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_chest_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_F" {
+   Resource "{DF7975B110F33312}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_head_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_L" {
+   Resource "{7D4BA4A1C5D1245E}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_head_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_R" {
+   Resource "{F785997D755A7492}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_head_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_F" {
+   Resource "{06F3B25492B54A25}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_L" {
+   Resource "{38E5BABF45FC11FD}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_R" {
+   Resource "{538947B91607AC5C}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_end_pelvis_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_F" {
+   Resource "{4C634B800ECBE638}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_head_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_L" {
+   Resource "{DC6A7BE19E20061E}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_head_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_R" {
+   Resource "{32EFD20B87EC6F0E}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_head_r.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_F" {
+   Resource "{C92465875BD86780}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_pelvis_f.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_L" {
+   Resource "{4563B07C44654AC4}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_pelvis_l.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_R" {
+   Resource "{EAECC621742512FC}gebsanimals/data/fauna/cheetah/anims/deaths_death_stand_death_pelvis_r.anm"
+  }
+ }
+}

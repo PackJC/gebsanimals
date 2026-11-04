@@ -1,0 +1,334 @@
+AnimSetInstanceSource {
+ Template "{E38A912167E878BF}DZ/animals/animations/!graph_files/Herbivores/Herbivores_AnimTemplate.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Deaths.death_run.death_F" {
+   Resource "{8F9B7A7452163588}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_L" {
+   Resource "{014BAA0A35A8994C}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_R" {
+   Resource "{8305FB285884F8BB}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_F" {
+   Resource "{C73F71829F5288C2}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_L" {
+   Resource "{654A22072DB648A7}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_R" {
+   Resource "{FCDD17F08D7A5214}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_F" {
+   Resource "{79AC374DD855B038}gebsanimals/data/fauna/kangaroo/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_L" {
+   Resource "{DB32C95E72F61828}gebsanimals/data/fauna/kangaroo/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_R" {
+   Resource "{2B1B5D03E9639C89}gebsanimals/data/fauna/kangaroo/anims/deaths_death_stand_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_F" {
+   Resource "{C73F71829F5288C2}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_L" {
+   Resource "{654A22072DB648A7}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_R" {
+   Resource "{FCDD17F08D7A5214}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{654A22072DB648A7}gebsanimals/data/fauna/kangaroo/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_stand" {
+   Resource "{DB32C95E72F61828}gebsanimals/data/fauna/kangaroo/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{AFA56FD41E34D536}gebsanimals/data/fauna/kangaroo/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{C1332E9AFD897DA5}gebsanimals/data/fauna/kangaroo/anims/jump_run_h160_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L800" {
+   Resource "{3D57EB4481529D64}gebsanimals/data/fauna/kangaroo/anims/jump_walk_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{D0A605E8872FF936}gebsanimals/data/fauna/kangaroo/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{9BDE323D3A667CF3}gebsanimals/data/fauna/kangaroo/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_grazing" {
+   Resource "{0C782BBB946E7EED}gebsanimals/data/fauna/kangaroo/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_nervous" {
+   Resource "{8002ECE49FDEC2AB}gebsanimals/data/fauna/kangaroo/anims/resting_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{8B6CB59CF0264E4D}gebsanimals/data/fauna/kangaroo/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{74E9226794A4C4C7}gebsanimals/data/fauna/kangaroo/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{CB10998DC69A307F}gebsanimals/data/fauna/kangaroo/anims/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{15226A201756891E}gebsanimals/data/fauna/kangaroo/anims/resting_lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{484B2BF669768667}gebsanimals/data/fauna/kangaroo/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{069C58853F23D5B2}gebsanimals/data/fauna/kangaroo/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_1" {
+   Resource "{E23F7EE57E037A43}gebsanimals/data/fauna/kangaroo/anims/secondary_action_stand_nervous_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_2" {
+   Resource "{D441490AF858940B}gebsanimals/data/fauna/kangaroo/anims/secondary_action_stand_nervous_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_3" {
+   Resource "{C92E7A5F78C0A1E6}gebsanimals/data/fauna/kangaroo/anims/secondary_action_stand_nervous_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_4" {
+   Resource "{4AD6E7E464C06BE4}gebsanimals/data/fauna/kangaroo/anims/secondary_action_stand_nervous_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_5" {
+   Resource "{301990F4B06A9B67}gebsanimals/data/fauna/kangaroo/anims/secondary_action_stand_nervous_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing" {
+   Resource "{31731C154361B6A3}gebsanimals/data/fauna/kangaroo/anims/stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_resting" {
+   Resource "{EF903EDC027B6768}gebsanimals/data/fauna/kangaroo/anims/stand_grazing_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous" {
+   Resource "{2CBC384A2C9695C2}gebsanimals/data/fauna/kangaroo/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous_slow" {
+   Resource "{C6B2A6AB9D6C45DA}gebsanimals/data/fauna/kangaroo/anims/stand_grazing_2_stand_nervous_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_1" {
+   Resource "{E7B81645A895BB24}gebsanimals/data/fauna/kangaroo/anims/stand_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_2" {
+   Resource "{7B488CF2EEBEC564}gebsanimals/data/fauna/kangaroo/anims/stand_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_3" {
+   Resource "{BB6F4A192EF982CD}gebsanimals/data/fauna/kangaroo/anims/stand_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{50569B129CE876E4}gebsanimals/data/fauna/kangaroo/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_resting" {
+   Resource "{188E5AC6EF992D9E}gebsanimals/data/fauna/kangaroo/anims/stand_nervous_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_grazing" {
+   Resource "{3EF2C1396DB2DB15}gebsanimals/data/fauna/kangaroo/anims/stand_nervous_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_1" {
+   Resource "{8B379F4628D37273}gebsanimals/data/fauna/kangaroo/anims/stand_nervous_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_2" {
+   Resource "{B8516BD42ACFB5BB}gebsanimals/data/fauna/kangaroo/anims/stand_nervous_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_3" {
+   Resource "{1DE377336853DCBD}gebsanimals/data/fauna/kangaroo/anims/stand_nervous_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{44EC915CEB4C848A}gebsanimals/data/fauna/kangaroo/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{6AE9725EDC55B333}gebsanimals/data/fauna/kangaroo/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_L144" {
+   Resource "{F1D0F18C7224C409}gebsanimals/data/fauna/kangaroo/anims/turn_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_R144" {
+   Resource "{3748B2FD8BBE1581}gebsanimals/data/fauna/kangaroo/anims/turn_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{CBCC01CF57676911}gebsanimals/data/fauna/kangaroo/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_lookat" {
+   Resource "{DFA02F73C972E8B8}gebsanimals/data/fauna/kangaroo/anims/walk_fast_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing" {
+   Resource "{D138D0DD924ADA77}gebsanimals/data/fauna/kangaroo/anims/walk_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_1" {
+   Resource "{95EB26F3924FA331}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_2" {
+   Resource "{C6103C9D8F894C91}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_3" {
+   Resource "{B18A654AF7F3F5EB}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat" {
+   Resource "{24084179E004AAD1}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat_2_stand_nervous" {
+   Resource "{EC0601A7EB94C0BB}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144" {
+   Resource "{7997485BA4D89346}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144_lookat" {
+   Resource "{E49112385EBAD4EA}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72" {
+   Resource "{BCCE6F7D135D0560}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_turn_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72_lookat" {
+   Resource "{97E5129FC9FDFD6A}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_turn_l72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144" {
+   Resource "{4A2834B53920FFD8}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144_lookat" {
+   Resource "{7A9C2C918B8B55C0}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_turn_r144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72" {
+   Resource "{9BAA4694709559A1}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_turn_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72_lookat" {
+   Resource "{CE7FD722EB735335}gebsanimals/data/fauna/kangaroo/anims/walk_grazing_turn_r72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt_lookat" {
+   Resource "{7C301554462F6418}gebsanimals/data/fauna/kangaroo/anims/walk_opt_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_optimal" {
+   Resource "{8DCC15C3034A6199}gebsanimals/data/fauna/kangaroo/anims/walk_optimal.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{1A9ABFE6E8947985}gebsanimals/data/fauna/kangaroo/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_lookat" {
+   Resource "{C0645717CB097210}gebsanimals/data/fauna/kangaroo/anims/walk_slow_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_L" {
+   Resource "{859D003E0ACD3F8A}gebsanimals/data/fauna/kangaroo/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_R" {
+   Resource "{EFE7F75D31183E53}gebsanimals/data/fauna/kangaroo/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_L" {
+   Resource "{859D003E0ACD3F8A}gebsanimals/data/fauna/kangaroo/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_R" {
+   Resource "{EFE7F75D31183E53}gebsanimals/data/fauna/kangaroo/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_L" {
+   Resource "{859D003E0ACD3F8A}gebsanimals/data/fauna/kangaroo/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_R" {
+   Resource "{EFE7F75D31183E53}gebsanimals/data/fauna/kangaroo/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_F" {
+   Resource "{108B314B0807503A}gebsanimals/data/fauna/kangaroo/anims/startturns_resting_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L144" {
+   Resource "{8F6BD4FD0640D83A}gebsanimals/data/fauna/kangaroo/anims/startturns_resting_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L72" {
+   Resource "{0D3DFA61B5F8E7B1}gebsanimals/data/fauna/kangaroo/anims/startturns_resting_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R144" {
+   Resource "{92EE9334D189DEA0}gebsanimals/data/fauna/kangaroo/anims/startturns_resting_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R72" {
+   Resource "{7D6A0EAB0A2D8D98}gebsanimals/data/fauna/kangaroo/anims/startturns_resting_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_F" {
+   Resource "{75BB625FEEF12CC7}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_grazing_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L144" {
+   Resource "{1FC9FC3109C948E9}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_grazing_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L72" {
+   Resource "{8A08A82DB1715319}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_grazing_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R144" {
+   Resource "{B06AA76431268F9F}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_grazing_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R72" {
+   Resource "{8A4D878FDCEB24AA}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_grazing_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_F" {
+   Resource "{4B9E084E1F625720}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L144" {
+   Resource "{7ADFBAEC9FD39A83}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L72" {
+   Resource "{BA38CBB1A9F6F181}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R144" {
+   Resource "{78AEAC94A9FF16CA}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R72" {
+   Resource "{760CBEEB079D3BB5}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_F" {
+   Resource "{AC6A6E434B17FEB2}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L144" {
+   Resource "{0448DD0122FE4FB1}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L72" {
+   Resource "{F41970C897180E67}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R144" {
+   Resource "{3B0118D8FB906B2B}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R72" {
+   Resource "{30D46BF42AD8BAC4}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_F" {
+   Resource "{390A3E143039F1FE}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_lookat_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L144" {
+   Resource "{51ED789462CE2C1F}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_lookat_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L72" {
+   Resource "{A41C14B0FA765D86}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_lookat_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R144" {
+   Resource "{2F3598F21E800BB1}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_lookat_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R72" {
+   Resource "{6B1C36B82DC7CC01}gebsanimals/data/fauna/kangaroo/anims/startturns_stand_nervous_2_walk_lookat_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_F" {
+   Resource "{1F19CDC6566E2219}gebsanimals/data/fauna/kangaroo/anims/stopturns_2_stand_grazing_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_L72" {
+   Resource "{0184964FC472E52F}gebsanimals/data/fauna/kangaroo/anims/stopturns_2_stand_grazing_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_R72" {
+   Resource "{F19A75A452DD2E3B}gebsanimals/data/fauna/kangaroo/anims/stopturns_2_stand_grazing_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_F" {
+   Resource "{A496BF0EC0859C13}gebsanimals/data/fauna/kangaroo/anims/stopturns_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_L72" {
+   Resource "{A3E7E55E5EF25EB9}gebsanimals/data/fauna/kangaroo/anims/stopturns_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_R72" {
+   Resource "{7AE18481C67D4BE2}gebsanimals/data/fauna/kangaroo/anims/stopturns_2_stand_nervous_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_F" {
+   Resource "{F5FDBC42415E0AE9}gebsanimals/data/fauna/kangaroo/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_L72" {
+   Resource "{87711703D8C76854}gebsanimals/data/fauna/kangaroo/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_R72" {
+   Resource "{CF7E43C44BED8F02}gebsanimals/data/fauna/kangaroo/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_r72.anm"
+  }
+ }
+}

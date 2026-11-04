@@ -1,0 +1,106 @@
+AnimSetInstanceSource {
+ Template "{9968FEA53DB3D19E}DZ/animals/animations/!graph_files/AmbientLife/AmbientLife.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{DEA7B9C49EA89A43}gebsanimals/data/fauna/crabs/king/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{07E5B38EE18954BF}gebsanimals/data/fauna/crabs/king/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L350" {
+   Resource "{68D14757D36926C8}gebsanimals/data/fauna/crabs/king/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L350" {
+   Resource "{68D14757D36926C8}gebsanimals/data/fauna/crabs/king/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L350" {
+   Resource "{A2B28759330967C4}gebsanimals/data/fauna/crabs/king/anims/jump_walk_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run" {
+   Resource "{A9703D3F3AC0E5D4}gebsanimals/data/fauna/crabs/king/anims/run.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_escape" {
+   Resource "{3F3803F4D8F59961}gebsanimals/data/fauna/crabs/king/anims/run_escape.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_L144" {
+   Resource "{FEB9E4B83F29C4DC}gebsanimals/data/fauna/crabs/king/anims/run_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_R144" {
+   Resource "{5D907C8C62645AE4}gebsanimals/data/fauna/crabs/king/anims/run_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating" {
+   Resource "{1285F3F72A0D3F81}gebsanimals/data/fauna/crabs/king/anims/stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_2_stand_nervous" {
+   Resource "{6F0256F5151D66D1}gebsanimals/data/fauna/crabs/king/anims/stand_eating_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_1" {
+   Resource "{AC1E155C9CC483A6}gebsanimals/data/fauna/crabs/king/anims/stand_eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_2" {
+   Resource "{110D5E2CC1B1BBE7}gebsanimals/data/fauna/crabs/king/anims/stand_eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_3" {
+   Resource "{05F03C3C87796A39}gebsanimals/data/fauna/crabs/king/anims/stand_eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_4" {
+   Resource "{1EC42A6320EDE83A}gebsanimals/data/fauna/crabs/king/anims/stand_eating_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{ED9F2E7EE73C56C9}gebsanimals/data/fauna/crabs/king/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_eating" {
+   Resource "{C3C2656D9571826A}gebsanimals/data/fauna/crabs/king/anims/stand_nervous_2_stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle" {
+   Resource "{3F5E2DE13F670834}gebsanimals/data/fauna/crabs/king/anims/stand_nervous_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_left" {
+   Resource "{829D087F3966A416}gebsanimals/data/fauna/crabs/king/anims/stand_nervous_left.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_right" {
+   Resource "{12DE0DDC205180C6}gebsanimals/data/fauna/crabs/king/anims/stand_nervous_right.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_F" {
+   Resource "{FAA09B170B2FF32C}gebsanimals/data/fauna/crabs/king/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L144" {
+   Resource "{67C38E97598B7C02}gebsanimals/data/fauna/crabs/king/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L72" {
+   Resource "{33EB094CCB2E56F6}gebsanimals/data/fauna/crabs/king/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R144" {
+   Resource "{54F95505EDA50D3F}gebsanimals/data/fauna/crabs/king/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R72" {
+   Resource "{3E5C439C7E53E46F}gebsanimals/data/fauna/crabs/king/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_F" {
+   Resource "{FAA09B170B2FF32C}gebsanimals/data/fauna/crabs/king/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L144" {
+   Resource "{67C38E97598B7C02}gebsanimals/data/fauna/crabs/king/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L72" {
+   Resource "{33EB094CCB2E56F6}gebsanimals/data/fauna/crabs/king/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R144" {
+   Resource "{54F95505EDA50D3F}gebsanimals/data/fauna/crabs/king/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R72" {
+   Resource "{3E5C439C7E53E46F}gebsanimals/data/fauna/crabs/king/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk" {
+   Resource "{2288DA869F932DD9}gebsanimals/data/fauna/crabs/king/anims/walk.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating" {
+   Resource "{C1F7331026832537}gebsanimals/data/fauna/crabs/king/anims/walk_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating_idle_1" {
+   Resource "{790B6ED60B204AB0}gebsanimals/data/fauna/crabs/king/anims/walk_eating_idle_1.anm"
+  }
+ }
+}

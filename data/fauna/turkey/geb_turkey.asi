@@ -1,0 +1,106 @@
+AnimSetInstanceSource {
+ Template "{9968FEA53DB3D19E}DZ/animals/animations/!graph_files/AmbientLife/AmbientLife.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{37388102BB654ED8}gebsanimals/data/fauna/turkey/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{7A7467575318E98B}gebsanimals/data/fauna/turkey/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L350" {
+   Resource "{992C5E4D1CB5C584}gebsanimals/data/fauna/turkey/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L350" {
+   Resource "{96B944EDA3E98A1C}gebsanimals/data/fauna/turkey/anims/jump_run_h160_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L350" {
+   Resource "{EB306EE50276AB14}gebsanimals/data/fauna/turkey/anims/jump_walk_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run" {
+   Resource "{923B87FE091951A9}gebsanimals/data/fauna/turkey/anims/run.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_escape" {
+   Resource "{AF7E160B78CF69E8}gebsanimals/data/fauna/turkey/anims/run_escape.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_L144" {
+   Resource "{F83CE7F219187834}gebsanimals/data/fauna/turkey/anims/run_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_R144" {
+   Resource "{35A8661CD3954809}gebsanimals/data/fauna/turkey/anims/run_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating" {
+   Resource "{34C8AD91CA72E5B8}gebsanimals/data/fauna/turkey/anims/stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_2_stand_nervous" {
+   Resource "{44E4D8061F0B8B4C}gebsanimals/data/fauna/turkey/anims/stand_eating_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_1" {
+   Resource "{99422D9AE02F8201}gebsanimals/data/fauna/turkey/anims/stand_eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_2" {
+   Resource "{2C072EEB97F13CC0}gebsanimals/data/fauna/turkey/anims/stand_eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_3" {
+   Resource "{A744BB0783AE897C}gebsanimals/data/fauna/turkey/anims/stand_eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_4" {
+   Resource "{69E9B4C8F139E5D6}gebsanimals/data/fauna/turkey/anims/stand_eating_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{116B54A233085A70}gebsanimals/data/fauna/turkey/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_eating" {
+   Resource "{61250205517F5B67}gebsanimals/data/fauna/turkey/anims/stand_nervous_2_stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle" {
+   Resource "{71BC1232A3D8A0BE}gebsanimals/data/fauna/turkey/anims/stand_nervous_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_left" {
+   Resource "{16FD5337270E3054}gebsanimals/data/fauna/turkey/anims/stand_nervous_left.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_right" {
+   Resource "{B014A30A5096D6C2}gebsanimals/data/fauna/turkey/anims/stand_nervous_right.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_F" {
+   Resource "{A24B0FF5B1F86A5F}gebsanimals/data/fauna/turkey/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L144" {
+   Resource "{732F550EBEF54E01}gebsanimals/data/fauna/turkey/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L72" {
+   Resource "{FDC568E511F41014}gebsanimals/data/fauna/turkey/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R144" {
+   Resource "{54BABE7EDE0C2DB2}gebsanimals/data/fauna/turkey/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R72" {
+   Resource "{666B1943F5382478}gebsanimals/data/fauna/turkey/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_F" {
+   Resource "{A24B0FF5B1F86A5F}gebsanimals/data/fauna/turkey/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L144" {
+   Resource "{732F550EBEF54E01}gebsanimals/data/fauna/turkey/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L72" {
+   Resource "{FDC568E511F41014}gebsanimals/data/fauna/turkey/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R144" {
+   Resource "{54BABE7EDE0C2DB2}gebsanimals/data/fauna/turkey/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R72" {
+   Resource "{666B1943F5382478}gebsanimals/data/fauna/turkey/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk" {
+   Resource "{BAD100B37FBC70E6}gebsanimals/data/fauna/turkey/anims/walk.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating" {
+   Resource "{23D2FD1023C5CC1E}gebsanimals/data/fauna/turkey/anims/walk_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating_idle_1" {
+   Resource "{1A33C25A249605CA}gebsanimals/data/fauna/turkey/anims/walk_eating_idle_1.anm"
+  }
+ }
+}

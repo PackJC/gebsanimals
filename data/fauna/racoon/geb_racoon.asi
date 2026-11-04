@@ -1,0 +1,106 @@
+AnimSetInstanceSource {
+ Template "{9968FEA53DB3D19E}DZ/animals/animations/!graph_files/AmbientLife/AmbientLife.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{9BC5EB35DFB195C6}gebsanimals/data/fauna/racoon/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{5791D132D1AC2DD6}gebsanimals/data/fauna/racoon/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L350" {
+   Resource "{0475393874EFBEAF}gebsanimals/data/fauna/racoon/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L350" {
+   Resource "{CA81CCF550FC9C0C}gebsanimals/data/fauna/racoon/anims/jump_run_h160_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L350" {
+   Resource "{8B33113FF7DA606E}gebsanimals/data/fauna/racoon/anims/jump_walk_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run" {
+   Resource "{8AEB70B5B342D687}gebsanimals/data/fauna/racoon/anims/run.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_escape" {
+   Resource "{7D2904BB4EF69E0C}gebsanimals/data/fauna/racoon/anims/run_escape.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_L144" {
+   Resource "{EA51FCBB446FF24E}gebsanimals/data/fauna/racoon/anims/run_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_R144" {
+   Resource "{D34CB80CEEA73AD7}gebsanimals/data/fauna/racoon/anims/run_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating" {
+   Resource "{1389E7B15981594A}gebsanimals/data/fauna/racoon/anims/stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_2_stand_nervous" {
+   Resource "{64F99F1C537D04DE}gebsanimals/data/fauna/racoon/anims/stand_eating_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_1" {
+   Resource "{A3C494B065E2BF34}gebsanimals/data/fauna/racoon/anims/stand_eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_2" {
+   Resource "{0BC110F6EF5AA2B9}gebsanimals/data/fauna/racoon/anims/stand_eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_3" {
+   Resource "{95088D692352E9DF}gebsanimals/data/fauna/racoon/anims/stand_eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_4" {
+   Resource "{BB83125DD813C612}gebsanimals/data/fauna/racoon/anims/stand_eating_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{43452C3EBD96D29C}gebsanimals/data/fauna/racoon/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_eating" {
+   Resource "{E4DB68103AEB85EB}gebsanimals/data/fauna/racoon/anims/stand_nervous_2_stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle" {
+   Resource "{E74085DF31117CE1}gebsanimals/data/fauna/racoon/anims/stand_nervous_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_left" {
+   Resource "{AD3559F593592147}gebsanimals/data/fauna/racoon/anims/stand_nervous_left.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_right" {
+   Resource "{91951835E22634F1}gebsanimals/data/fauna/racoon/anims/stand_nervous_right.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_F" {
+   Resource "{53FDB1BAFD45CBBF}gebsanimals/data/fauna/racoon/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L144" {
+   Resource "{BBEC8687155EC6B3}gebsanimals/data/fauna/racoon/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L72" {
+   Resource "{86C276C2437D65B5}gebsanimals/data/fauna/racoon/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R144" {
+   Resource "{21C193280223F1DB}gebsanimals/data/fauna/racoon/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R72" {
+   Resource "{31AE430B95145396}gebsanimals/data/fauna/racoon/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_F" {
+   Resource "{835613C9D2BA72B7}gebsanimals/data/fauna/racoon/anims/start_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L144" {
+   Resource "{1E7195D19F45EB20}gebsanimals/data/fauna/racoon/anims/start_walk_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L72" {
+   Resource "{A189F49F19C17E1B}gebsanimals/data/fauna/racoon/anims/start_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R144" {
+   Resource "{AAC7374C5E2C33C1}gebsanimals/data/fauna/racoon/anims/start_walk_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R72" {
+   Resource "{AA280EC98274415A}gebsanimals/data/fauna/racoon/anims/start_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk" {
+   Resource "{4E3D9E51FD3C6588}gebsanimals/data/fauna/racoon/anims/walk.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating" {
+   Resource "{71111BCE4D7B176B}gebsanimals/data/fauna/racoon/anims/walk_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating_idle_1" {
+   Resource "{5112DD69D6CA01E3}gebsanimals/data/fauna/racoon/anims/walk_eating_idle_1.anm"
+  }
+ }
+}

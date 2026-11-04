@@ -1,0 +1,106 @@
+AnimSetInstanceSource {
+ Template "{9968FEA53DB3D19E}DZ/animals/animations/!graph_files/AmbientLife/AmbientLife.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{1A3728357B71AADE}gebsanimals/data/fauna/mallard/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{5855C1AD1502BACE}gebsanimals/data/fauna/mallard/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L350" {
+   Resource "{26B8569E7BAECEB2}gebsanimals/data/fauna/mallard/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L350" {
+   Resource "{26B8569E7BAECEB2}gebsanimals/data/fauna/mallard/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L350" {
+   Resource "{0C32C3A5AEB8022A}gebsanimals/data/fauna/mallard/anims/jump_walk_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run" {
+   Resource "{AC7D22A5E2E326E0}gebsanimals/data/fauna/mallard/anims/run.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_escape" {
+   Resource "{B2CD2F1905027A20}gebsanimals/data/fauna/mallard/anims/run_escape.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_L144" {
+   Resource "{41D28298D2A380D9}gebsanimals/data/fauna/mallard/anims/run_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_R144" {
+   Resource "{3916EED2CABA6274}gebsanimals/data/fauna/mallard/anims/run_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating" {
+   Resource "{0A5ABE1DF424FE62}gebsanimals/data/fauna/mallard/anims/stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_2_stand_nervous" {
+   Resource "{80A018F63D2A5622}gebsanimals/data/fauna/mallard/anims/stand_eating_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_1" {
+   Resource "{DA346C1BFE9063F0}gebsanimals/data/fauna/mallard/anims/stand_eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_2" {
+   Resource "{AFFE9D11C4A75B08}gebsanimals/data/fauna/mallard/anims/stand_eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_3" {
+   Resource "{0DF961AB4979CC86}gebsanimals/data/fauna/mallard/anims/stand_eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_4" {
+   Resource "{F242EAEFE73F9310}gebsanimals/data/fauna/mallard/anims/stand_eating_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{B0DDF3439C8FB71E}gebsanimals/data/fauna/mallard/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_eating" {
+   Resource "{A5A4A74FE124CF58}gebsanimals/data/fauna/mallard/anims/stand_nervous_2_stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle" {
+   Resource "{669574B52770CC14}gebsanimals/data/fauna/mallard/anims/stand_nervous_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_left" {
+   Resource "{E8442855CD32E227}gebsanimals/data/fauna/mallard/anims/stand_nervous_left.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_right" {
+   Resource "{B967C4CEC09679AC}gebsanimals/data/fauna/mallard/anims/stand_nervous_right.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_F" {
+   Resource "{66B955F2103C2992}gebsanimals/data/fauna/mallard/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L144" {
+   Resource "{D526D65D80060E46}gebsanimals/data/fauna/mallard/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L72" {
+   Resource "{D0CCC0DC3EC4A525}gebsanimals/data/fauna/mallard/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R144" {
+   Resource "{808D88DFDCC5EFDC}gebsanimals/data/fauna/mallard/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R72" {
+   Resource "{0A6BFB6B8ED26CBF}gebsanimals/data/fauna/mallard/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_F" {
+   Resource "{64EE65447C2C6122}gebsanimals/data/fauna/mallard/anims/start_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L144" {
+   Resource "{D23252B70CC9D869}gebsanimals/data/fauna/mallard/anims/start_walk_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L72" {
+   Resource "{BEDCCA51DA0A410C}gebsanimals/data/fauna/mallard/anims/start_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R144" {
+   Resource "{65B512264272F22C}gebsanimals/data/fauna/mallard/anims/start_walk_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R72" {
+   Resource "{D196C263E61D12B2}gebsanimals/data/fauna/mallard/anims/start_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk" {
+   Resource "{607D01AA207EF946}gebsanimals/data/fauna/mallard/anims/walk.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating" {
+   Resource "{7F5B2C810F1780DC}gebsanimals/data/fauna/mallard/anims/walk_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating_idle_1" {
+   Resource "{59CC1DE9861A3CA0}gebsanimals/data/fauna/mallard/anims/walk_eating_idle_1.anm"
+  }
+ }
+}

@@ -1,0 +1,85 @@
+EffectDef {
+ Emitors {
+  EmitorDef drops {
+   ShapeType Box
+   ShapeSize 2 0.05 0.15
+   ConeAngle 0 0 6
+   MaxNum 400
+   BirthRate 180
+   BirthRateRND 0
+   Offset 0 0 0
+   Material "{EBEAC23EEA40E9CC}Graphics/Particles/materials/enviroment/boat_drops_1_geyser.emat"
+   SizeMultiplier 0.5
+   SizeRND 0.25
+   RandomRotDir 1
+   RotMultiplier 20
+   VelAngle 0
+   RandomAngle 1
+   Sort 1
+   Velocity 0.4
+   VelocityRND 0.3
+   AirResistance 0.2
+   GravityMultiply 1
+   Wind 1
+   AnimOnce 0
+   AnimFPS 10
+   LifetimeByAnim 0
+   RandomFrame 1
+   LifeTime 1.3
+   LifeTimeRND 0.2
+   Alpha {
+    0 0 0.1 0.8 0.8 0.6 1 0
+   }
+   Size {
+    0 0.6 1 1
+   }
+   EffectTime 2.6
+   Repeat 0
+   BRateMast {
+    0 1 0.8 1 1 0
+   }
+  }
+  EmitorDef veil {
+   ShapeType Box
+   ShapeSize 2 0.05 0.1
+   ConeAngle 0 0 4
+   MaxNum 40
+   BirthRate 14
+   BirthRateRND 0
+   Offset 0 0 0
+   Material "{D29B53088A5A3911}Graphics/Particles/materials/smoke/smoke_dust_01_W.emat"
+   SizeMultiplier 0.8
+   SizeRND 0.3
+   RandomRotDir 1
+   RotMultiplier 20
+   VelAngle 0
+   RandomAngle 1
+   Sort 0
+   Velocity 0.3
+   VelocityRND 0.2
+   AirResistance 1
+   GravityMultiply 0.6
+   Wind 1
+   AnimOnce 0
+   AnimFPS 10
+   LifetimeByAnim 0
+   RandomFrame 1
+   LifeTime 1.6
+   LifeTimeRND 0.3
+   Color {
+    0 0.92 0.94 0.96 1 0.9 0.92 0.95
+   }
+   Alpha {
+    0 0 0.2 0.25 1 0
+   }
+   Size {
+    0 0.5 1 1
+   }
+   EffectTime 2.6
+   Repeat 0
+   BRateMast {
+    0 1 0.8 1 1 0
+   }
+  }
+ }
+}

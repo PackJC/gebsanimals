@@ -6,6 +6,7 @@ specular[]={0.177,0.177,0.18,1};
 specularPower=65;
 PixelShaderID="Super";
 VertexShaderID="Super";
+renderFlags[]={"AlphaTest32"};
 class Stage1
 {
 	texture="dz\animals_bliss\ursus_arctos\data\furry_nohq.paa";

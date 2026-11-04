@@ -1,0 +1,415 @@
+AnimSetInstanceSource {
+ Template "{E38A912167E878BF}DZ/animals/animations/!graph_files/Herbivores/Herbivores_AnimTemplate.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Deaths.death_run.death_F" {
+   Resource "{4942D7D55855FF9D}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_L" {
+   Resource "{CEF5678A71C77815}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_R" {
+   Resource "{5B6246B5FC48E82A}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_F" {
+   Resource "{C546517994C66021}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_L" {
+   Resource "{F30B89CD97DD4A78}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_R" {
+   Resource "{8A3099B989AD77A8}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_F" {
+   Resource "{2E7222F1A32381B3}gebsanimals/data/fauna/bison/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_L" {
+   Resource "{2C916C112E249FC9}gebsanimals/data/fauna/bison/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_R" {
+   Resource "{88F961136855B70F}gebsanimals/data/fauna/bison/anims/deaths_death_stand_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_F" {
+   Resource "{C546517994C66021}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_L" {
+   Resource "{F30B89CD97DD4A78}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_R" {
+   Resource "{8A3099B989AD77A8}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.!_T_pose" {
+   Resource "{C69D90F828B78941}gebsanimals/data/fauna/bison/anims/__t_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{F30B89CD97DD4A78}gebsanimals/data/fauna/bison/anims/deaths_death_run_death_end_l.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_stand" {
+   Resource "{3980A90B849D5DF2}gebsanimals/data/fauna/bison/anims/death_stand.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{156851D491462C27}gebsanimals/data/fauna/bison/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{156851D491462C27}gebsanimals/data/fauna/bison/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L800" {
+   Resource "{5360357C63064C79}gebsanimals/data/fauna/bison/anims/jump_walk_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{945E6313BD2CA881}gebsanimals/data/fauna/bison/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{D72579557F5690BD}gebsanimals/data/fauna/bison/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_grazing" {
+   Resource "{EBC588B8EC1523E4}gebsanimals/data/fauna/bison/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_nervous" {
+   Resource "{193F9C16BAB0AA03}gebsanimals/data/fauna/bison/anims/resting_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{34D480556447DF9D}gebsanimals/data/fauna/bison/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{CE04B16079AE0B95}gebsanimals/data/fauna/bison/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{E2136930450E4266}gebsanimals/data/fauna/bison/anims/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{CF8927832974ADFB}gebsanimals/data/fauna/bison/anims/resting_lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{6435C11EFC3DAC63}gebsanimals/data/fauna/bison/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{E02A6A93856589C3}gebsanimals/data/fauna/bison/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_1" {
+   Resource "{008DA091DAA3C0B8}gebsanimals/data/fauna/bison/anims/secondary_action_stand_nervous_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_2" {
+   Resource "{26DA35005476E02F}gebsanimals/data/fauna/bison/anims/secondary_action_stand_nervous_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_3" {
+   Resource "{289EB0D9338C4540}gebsanimals/data/fauna/bison/anims/secondary_action_stand_nervous_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_4" {
+   Resource "{24AE0638F915A47D}gebsanimals/data/fauna/bison/anims/secondary_action_stand_nervous_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_5" {
+   Resource "{638514F071BB9FD4}gebsanimals/data/fauna/bison/anims/secondary_action_stand_nervous_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing" {
+   Resource "{DE28A4F8988323DB}gebsanimals/data/fauna/bison/anims/stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_resting" {
+   Resource "{A21D668FDFFAE361}gebsanimals/data/fauna/bison/anims/stand_grazing_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous" {
+   Resource "{FF120D65A2F71E9A}gebsanimals/data/fauna/bison/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous_slow" {
+   Resource "{1B595D312D0F7C0B}gebsanimals/data/fauna/bison/anims/stand_grazing_2_stand_nervous_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_1" {
+   Resource "{3A1DC1B433103EC2}gebsanimals/data/fauna/bison/anims/stand_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_2" {
+   Resource "{DA541E9AF4015BDF}gebsanimals/data/fauna/bison/anims/stand_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_3" {
+   Resource "{A791F4ED70F1F0FC}gebsanimals/data/fauna/bison/anims/stand_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{BD4229082D1ED3B5}gebsanimals/data/fauna/bison/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_resting" {
+   Resource "{C46C0C09E213B7AF}gebsanimals/data/fauna/bison/anims/stand_nervous_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_grazing" {
+   Resource "{55C76FE0F3501898}gebsanimals/data/fauna/bison/anims/stand_nervous_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_1" {
+   Resource "{B98360EF486BCF8A}gebsanimals/data/fauna/bison/anims/stand_nervous_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_2" {
+   Resource "{6411BE6D4968C544}gebsanimals/data/fauna/bison/anims/stand_nervous_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_3" {
+   Resource "{6BC6CA2B9AD2B117}gebsanimals/data/fauna/bison/anims/stand_nervous_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{B082DB7923432F26}gebsanimals/data/fauna/bison/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{3E54A5B606B33000}gebsanimals/data/fauna/bison/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_L144" {
+   Resource "{6CC75E9673900FD6}gebsanimals/data/fauna/bison/anims/turn_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_R144" {
+   Resource "{065968CCAB2059A1}gebsanimals/data/fauna/bison/anims/turn_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{5FB2AD8001AFEB86}gebsanimals/data/fauna/bison/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_lookat" {
+   Resource "{BC7FF57FABB16120}gebsanimals/data/fauna/bison/anims/walk_fast_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing" {
+   Resource "{12EC44DFDEF4799A}gebsanimals/data/fauna/bison/anims/walk_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_1" {
+   Resource "{EE6D0F8ACDA18B4B}gebsanimals/data/fauna/bison/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_2" {
+   Resource "{E4F562DBDFCFD1CD}gebsanimals/data/fauna/bison/anims/walk_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_3" {
+   Resource "{D09E7963A9D163D7}gebsanimals/data/fauna/bison/anims/walk_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat" {
+   Resource "{C50F97A8FBB97057}gebsanimals/data/fauna/bison/anims/walk_grazing_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat_2_stand_nervous" {
+   Resource "{587FB2225B75A136}gebsanimals/data/fauna/bison/anims/walk_grazing_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144" {
+   Resource "{596898769B2D532E}gebsanimals/data/fauna/bison/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144_lookat" {
+   Resource "{EBF6C780F16395EB}gebsanimals/data/fauna/bison/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72" {
+   Resource "{10EE49DD932D0118}gebsanimals/data/fauna/bison/anims/walk_grazing_turn_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72_lookat" {
+   Resource "{F2A5BEFBBD83052B}gebsanimals/data/fauna/bison/anims/walk_grazing_turn_l72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144" {
+   Resource "{DCDA35BDEE81C60E}gebsanimals/data/fauna/bison/anims/walk_grazing_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144_lookat" {
+   Resource "{5F30E0B56C50EC46}gebsanimals/data/fauna/bison/anims/walk_grazing_turn_r144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72" {
+   Resource "{9301B9BB9CD550E9}gebsanimals/data/fauna/bison/anims/walk_grazing_turn_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72_lookat" {
+   Resource "{5EEE04D659AB52B4}gebsanimals/data/fauna/bison/anims/walk_grazing_turn_r72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_lookat_ADD_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{A82F27B8CF22DCBA}gebsanimals/data/fauna/bison/anims/walk_lookat_add_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt_lookat" {
+   Resource "{8E44ACC8C49D3D44}gebsanimals/data/fauna/bison/anims/walk_opt_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_optimal" {
+   Resource "{382ACC9E6E89B6DD}gebsanimals/data/fauna/bison/anims/walk_optimal.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{1E3C318DAB22D75C}gebsanimals/data/fauna/bison/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_lookat" {
+   Resource "{AF326BCFD636CE3B}gebsanimals/data/fauna/bison/anims/walk_slow_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_L" {
+   Resource "{D0F1AF1E9C3A9F3E}gebsanimals/data/fauna/bison/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_R" {
+   Resource "{D63AD033CBEFB8D3}gebsanimals/data/fauna/bison/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_L" {
+   Resource "{D0F1AF1E9C3A9F3E}gebsanimals/data/fauna/bison/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_R" {
+   Resource "{D63AD033CBEFB8D3}gebsanimals/data/fauna/bison/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_L" {
+   Resource "{D0F1AF1E9C3A9F3E}gebsanimals/data/fauna/bison/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_R" {
+   Resource "{D63AD033CBEFB8D3}gebsanimals/data/fauna/bison/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_1" {
+   Resource "{A43A09BB148702D8}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_resting_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_2" {
+   Resource "{EFEF40DA81A975A7}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_resting_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_3" {
+   Resource "{76BAA9A4304DCEA3}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_resting_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_4" {
+   Resource "{D3FB0A1C044EBF43}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_resting_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_5" {
+   Resource "{01A06B61B8300058}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_resting_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_1" {
+   Resource "{86529E407E8AB87D}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_2" {
+   Resource "{AE2A48DAFE205EDE}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_3" {
+   Resource "{90F2CE7867B09762}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_4" {
+   Resource "{6C239B6A4AE03B3D}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_5" {
+   Resource "{875885A843824267}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_1" {
+   Resource "{86529E407E8AB87D}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_2" {
+   Resource "{AE2A48DAFE205EDE}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_3" {
+   Resource "{90F2CE7867B09762}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_4" {
+   Resource "{6C239B6A4AE03B3D}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_5" {
+   Resource "{875885A843824267}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_1" {
+   Resource "{22726EA0D4D19009}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_2" {
+   Resource "{BDFC7E420DA0EBEA}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_3" {
+   Resource "{AF15C5C958DCCF22}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_4" {
+   Resource "{03D0D4119B1EE315}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_5" {
+   Resource "{8514609DB478A473}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_1" {
+   Resource "{ABB7FC7541DA25D2}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_2" {
+   Resource "{FAD2EAF92CACCCB5}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_3" {
+   Resource "{72A454F22F3A6278}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_4" {
+   Resource "{D6C19316019D8FB5}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_5" {
+   Resource "{1E546CB9D5EEBA42}gebsanimals/data/fauna/bison/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_F" {
+   Resource "{E3344939C6851669}gebsanimals/data/fauna/bison/anims/startturns_resting_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L144" {
+   Resource "{16C35DF6EB677AB1}gebsanimals/data/fauna/bison/anims/startturns_resting_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L72" {
+   Resource "{FE0EDC8C0447EC1B}gebsanimals/data/fauna/bison/anims/startturns_resting_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R144" {
+   Resource "{ADC86A903355D4F5}gebsanimals/data/fauna/bison/anims/startturns_resting_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R72" {
+   Resource "{DD9E797B00C7AB28}gebsanimals/data/fauna/bison/anims/startturns_resting_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_F" {
+   Resource "{8A9095D54A184633}gebsanimals/data/fauna/bison/anims/startturns_stand_grazing_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L144" {
+   Resource "{3EFAE115C2D5F2F9}gebsanimals/data/fauna/bison/anims/startturns_stand_grazing_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L72" {
+   Resource "{3B9BF1460717EB75}gebsanimals/data/fauna/bison/anims/startturns_stand_grazing_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R144" {
+   Resource "{9E62648FFD2B92FC}gebsanimals/data/fauna/bison/anims/startturns_stand_grazing_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R72" {
+   Resource "{815D0F83726809EC}gebsanimals/data/fauna/bison/anims/startturns_stand_grazing_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_F" {
+   Resource "{34577B251C72CA19}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L144" {
+   Resource "{D0C09A74170B59DE}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L72" {
+   Resource "{E15973656F04942E}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R144" {
+   Resource "{EABF6820A7A6E4B9}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R72" {
+   Resource "{1482CCA2CAE68A07}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_F" {
+   Resource "{BC78A2DA3A73BA60}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L144" {
+   Resource "{C0717735BC978DB0}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L72" {
+   Resource "{6A5C9879BA856AD3}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R144" {
+   Resource "{9F44DB82B4362F8C}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R72" {
+   Resource "{688C8245CA35F75F}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_F" {
+   Resource "{028BDA42716EBF61}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_lookat_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L144" {
+   Resource "{52607CE0BC3C280D}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_lookat_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L72" {
+   Resource "{CCB61721D2CA63D3}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_lookat_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R144" {
+   Resource "{F1E4F79D50114E9D}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_lookat_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R72" {
+   Resource "{D5DDC95C2EC85F9A}gebsanimals/data/fauna/bison/anims/startturns_stand_nervous_2_walk_lookat_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_F" {
+   Resource "{2F0745EA1EFD6D23}gebsanimals/data/fauna/bison/anims/stopturns_2_stand_grazing_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_L72" {
+   Resource "{479E4C15E2CD202B}gebsanimals/data/fauna/bison/anims/stopturns_2_stand_grazing_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_R72" {
+   Resource "{993615078976C0FE}gebsanimals/data/fauna/bison/anims/stopturns_2_stand_grazing_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_F" {
+   Resource "{08522BECDF37B8FA}gebsanimals/data/fauna/bison/anims/stopturns_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_L72" {
+   Resource "{681C2EE3D260BA8C}gebsanimals/data/fauna/bison/anims/stopturns_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_R72" {
+   Resource "{6A5230BA37033B1E}gebsanimals/data/fauna/bison/anims/stopturns_2_stand_nervous_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_F" {
+   Resource "{CC1FCF248C531E2D}gebsanimals/data/fauna/bison/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_L72" {
+   Resource "{3583CCEA496F28DF}gebsanimals/data/fauna/bison/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_R72" {
+   Resource "{8D34F8BB0F1A8B00}gebsanimals/data/fauna/bison/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_r72.anm"
+  }
+ }
+}

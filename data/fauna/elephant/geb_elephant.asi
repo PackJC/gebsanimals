@@ -1,0 +1,415 @@
+AnimSetInstanceSource {
+ Template "{E38A912167E878BF}DZ/animals/animations/!graph_files/Herbivores/Herbivores_AnimTemplate.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Deaths.death_run.death_F" {
+   Resource "{D1F50941CE2E345A}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_L" {
+   Resource "{ACA2B1B4DDBA2C44}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_R" {
+   Resource "{C21C7F4F79B0613F}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_F" {
+   Resource "{4926971EF84368D7}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_L" {
+   Resource "{4926971EF84368D7}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_R" {
+   Resource "{1761B3693AE28BD4}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_F" {
+   Resource "{D2054F9F3A443E93}gebsanimals/data/fauna/elephant/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_L" {
+   Resource "{56C121DD3D7BFD8B}gebsanimals/data/fauna/elephant/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_R" {
+   Resource "{6B0CDF14FC5C1AC7}gebsanimals/data/fauna/elephant/anims/deaths_death_stand_death_r.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_F" {
+   Resource "{4926971EF84368D7}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_L" {
+   Resource "{4926971EF84368D7}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_R" {
+   Resource "{1761B3693AE28BD4}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_end_r.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.!_T_pose" {
+   Resource "{CC397C6B5C8D152F}gebsanimals/data/fauna/elephant/anims/__t_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{4926971EF84368D7}gebsanimals/data/fauna/elephant/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_stand" {
+   Resource "{D474B9AB303EF47B}gebsanimals/data/fauna/elephant/anims/death_stand.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{A8D44778571E11D9}gebsanimals/data/fauna/elephant/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{A8D44778571E11D9}gebsanimals/data/fauna/elephant/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L800" {
+   Resource "{A98F40F790986FC9}gebsanimals/data/fauna/elephant/anims/jump_walk_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{0265BF20678CC254}gebsanimals/data/fauna/elephant/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{E8F7ACAD2F56A238}gebsanimals/data/fauna/elephant/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_grazing" {
+   Resource "{0BE7B2FD852FD72F}gebsanimals/data/fauna/elephant/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_nervous" {
+   Resource "{A2A84D6751D92B0A}gebsanimals/data/fauna/elephant/anims/resting_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{429FA40CA889F83C}gebsanimals/data/fauna/elephant/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{122B8E3650B15275}gebsanimals/data/fauna/elephant/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{24717F0F44299D2A}gebsanimals/data/fauna/elephant/anims/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{EAB1E9E7A9FD1FC1}gebsanimals/data/fauna/elephant/anims/resting_lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{184AEF6401AFA99A}gebsanimals/data/fauna/elephant/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{E3CF832E42DE85D9}gebsanimals/data/fauna/elephant/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_1" {
+   Resource "{660AEF08C9F3FFB8}gebsanimals/data/fauna/elephant/anims/secondary_action_stand_nervous_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_2" {
+   Resource "{CE1D10EA047F1A31}gebsanimals/data/fauna/elephant/anims/secondary_action_stand_nervous_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_3" {
+   Resource "{D4B44BE9A3F2DB88}gebsanimals/data/fauna/elephant/anims/secondary_action_stand_nervous_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_4" {
+   Resource "{35F63A2F9CCE924E}gebsanimals/data/fauna/elephant/anims/secondary_action_stand_nervous_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_5" {
+   Resource "{E6C16FB54B271877}gebsanimals/data/fauna/elephant/anims/secondary_action_stand_nervous_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing" {
+   Resource "{D22DDBA32F89DC4E}gebsanimals/data/fauna/elephant/anims/stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_resting" {
+   Resource "{40CD23156483620C}gebsanimals/data/fauna/elephant/anims/stand_grazing_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous" {
+   Resource "{E5B94EA9FBE8973B}gebsanimals/data/fauna/elephant/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous_slow" {
+   Resource "{E5B94EA9FBE8973B}gebsanimals/data/fauna/elephant/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_1" {
+   Resource "{52357E8B43D52B7F}gebsanimals/data/fauna/elephant/anims/stand_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_2" {
+   Resource "{05F3C08469409107}gebsanimals/data/fauna/elephant/anims/stand_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_3" {
+   Resource "{6684845B606BAEA8}gebsanimals/data/fauna/elephant/anims/stand_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{1BA43796BCAF47B3}gebsanimals/data/fauna/elephant/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_resting" {
+   Resource "{893570F2A5C3D337}gebsanimals/data/fauna/elephant/anims/stand_nervous_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_grazing" {
+   Resource "{58E52957589CA163}gebsanimals/data/fauna/elephant/anims/stand_nervous_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_1" {
+   Resource "{E2FFAC8BE8487F0E}gebsanimals/data/fauna/elephant/anims/stand_nervous_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_2" {
+   Resource "{F175318E666B9DC3}gebsanimals/data/fauna/elephant/anims/stand_nervous_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_3" {
+   Resource "{93AB0B97C29ACC78}gebsanimals/data/fauna/elephant/anims/stand_nervous_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{6517FF23B18935C9}gebsanimals/data/fauna/elephant/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{AAF1D8F58E309DC9}gebsanimals/data/fauna/elephant/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_L144" {
+   Resource "{C09BC579388F0597}gebsanimals/data/fauna/elephant/anims/turn_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_R144" {
+   Resource "{560E1A3AE1CFA7B7}gebsanimals/data/fauna/elephant/anims/turn_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{DF29FC76BC72E288}gebsanimals/data/fauna/elephant/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_lookat" {
+   Resource "{3C37D4F80EF10976}gebsanimals/data/fauna/elephant/anims/walk_fast_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing" {
+   Resource "{A63664119110241C}gebsanimals/data/fauna/elephant/anims/walk_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_1" {
+   Resource "{79D036E4C60CA559}gebsanimals/data/fauna/elephant/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_2" {
+   Resource "{F023AAC6BC77427C}gebsanimals/data/fauna/elephant/anims/walk_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_3" {
+   Resource "{D5206F7525128CD8}gebsanimals/data/fauna/elephant/anims/walk_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat" {
+   Resource "{718D6CB80D23CB25}gebsanimals/data/fauna/elephant/anims/walk_grazing_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat_2_stand_nervous" {
+   Resource "{2DEDE616A6B01C21}gebsanimals/data/fauna/elephant/anims/walk_grazing_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144" {
+   Resource "{98BED5CCDBE88BB1}gebsanimals/data/fauna/elephant/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144_lookat" {
+   Resource "{925FB33DA8617715}gebsanimals/data/fauna/elephant/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72" {
+   Resource "{9B0239A9BF1E9BA4}gebsanimals/data/fauna/elephant/anims/walk_grazing_turn_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72_lookat" {
+   Resource "{9352E37A3BDB2A41}gebsanimals/data/fauna/elephant/anims/walk_grazing_turn_l72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144" {
+   Resource "{6AEF55F5C927A601}gebsanimals/data/fauna/elephant/anims/walk_grazing_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144_lookat" {
+   Resource "{81BF79E06B027F5C}gebsanimals/data/fauna/elephant/anims/walk_grazing_turn_r144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72" {
+   Resource "{0D2BE949B10F133E}gebsanimals/data/fauna/elephant/anims/walk_grazing_turn_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72_lookat" {
+   Resource "{7183A46315C87A7A}gebsanimals/data/fauna/elephant/anims/walk_grazing_turn_r72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_lookat_ADD_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{713D9E3598515DDE}gebsanimals/data/fauna/elephant/anims/walk_lookat_add_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt_lookat" {
+   Resource "{A888B3932FD932ED}gebsanimals/data/fauna/elephant/anims/walk_opt_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_optimal" {
+   Resource "{A0EC8BC9BF83D48F}gebsanimals/data/fauna/elephant/anims/walk_optimal.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{B415F8E336FEE1D2}gebsanimals/data/fauna/elephant/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_lookat" {
+   Resource "{4923D552F185027A}gebsanimals/data/fauna/elephant/anims/walk_slow_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_L" {
+   Resource "{148813E2BFB337A5}gebsanimals/data/fauna/elephant/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_R" {
+   Resource "{2E306CF570A0206C}gebsanimals/data/fauna/elephant/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_L" {
+   Resource "{148813E2BFB337A5}gebsanimals/data/fauna/elephant/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_R" {
+   Resource "{2E306CF570A0206C}gebsanimals/data/fauna/elephant/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_L" {
+   Resource "{148813E2BFB337A5}gebsanimals/data/fauna/elephant/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_R" {
+   Resource "{2E306CF570A0206C}gebsanimals/data/fauna/elephant/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_1" {
+   Resource "{2CEE65910D8D2552}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_resting_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_2" {
+   Resource "{0AF3C5E2C50F714B}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_resting_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_3" {
+   Resource "{5355C3C630C99C7D}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_resting_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_4" {
+   Resource "{1E81B82B5E132D08}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_resting_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_5" {
+   Resource "{AF4777DE1ADAE9B4}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_resting_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_1" {
+   Resource "{896AFBC481A1BF1E}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_2" {
+   Resource "{44CD51C50655D1E1}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_3" {
+   Resource "{5E1342A9731A3395}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_4" {
+   Resource "{9F94A21DE12E97EF}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_5" {
+   Resource "{3F7F27661C60D6A8}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_1" {
+   Resource "{896AFBC481A1BF1E}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_2" {
+   Resource "{44CD51C50655D1E1}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_3" {
+   Resource "{5E1342A9731A3395}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_4" {
+   Resource "{9F94A21DE12E97EF}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_5" {
+   Resource "{3F7F27661C60D6A8}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_1" {
+   Resource "{C21E099B12EF1255}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_2" {
+   Resource "{02CA4207E7545C3A}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_3" {
+   Resource "{5CAE09E8C182CF79}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_4" {
+   Resource "{67B734A59FC8C5A2}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_5" {
+   Resource "{B774EB475320FDB1}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_1" {
+   Resource "{48A5D5B20A3D5F75}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_2" {
+   Resource "{0C789187E8D6962B}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_3" {
+   Resource "{61595DA7CE6DBA54}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_4" {
+   Resource "{80441B8342FCB076}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_5" {
+   Resource "{615E4A6CEA31A882}gebsanimals/data/fauna/elephant/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_F" {
+   Resource "{E37D1FA4F02E4668}gebsanimals/data/fauna/elephant/anims/startturns_resting_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L144" {
+   Resource "{7045CF9455FF98ED}gebsanimals/data/fauna/elephant/anims/startturns_resting_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L72" {
+   Resource "{5C4724588223CCD3}gebsanimals/data/fauna/elephant/anims/startturns_resting_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R144" {
+   Resource "{A4F2A675AABF8EDF}gebsanimals/data/fauna/elephant/anims/startturns_resting_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R72" {
+   Resource "{0FDFED2C23BBCA01}gebsanimals/data/fauna/elephant/anims/startturns_resting_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_F" {
+   Resource "{FE3CBBF97A3050EF}gebsanimals/data/fauna/elephant/anims/startturns_stand_grazing_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L144" {
+   Resource "{33F09B7D7728B6C0}gebsanimals/data/fauna/elephant/anims/startturns_stand_grazing_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L72" {
+   Resource "{0CED3D9A03A6845D}gebsanimals/data/fauna/elephant/anims/startturns_stand_grazing_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R144" {
+   Resource "{F6966CBF53EDDE82}gebsanimals/data/fauna/elephant/anims/startturns_stand_grazing_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R72" {
+   Resource "{8C15A8A27F8DE010}gebsanimals/data/fauna/elephant/anims/startturns_stand_grazing_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_F" {
+   Resource "{5F718F8B2E0411E9}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L144" {
+   Resource "{6CAEC79399528288}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L72" {
+   Resource "{1DED9675DA4F3C26}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R144" {
+   Resource "{490D0CD68D7B1F7C}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R72" {
+   Resource "{0107869256563FB9}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_F" {
+   Resource "{E90F9926D3154000}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L144" {
+   Resource "{FD6EC38D04FFF9FF}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L72" {
+   Resource "{94FD55B1BFCDD5DD}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R144" {
+   Resource "{C360E9EFE983FA79}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R72" {
+   Resource "{8D740462EA9D6C8D}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_F" {
+   Resource "{048A94351A0E65B1}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_lookat_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L144" {
+   Resource "{5EED9E5D92978055}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_lookat_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L72" {
+   Resource "{C342E65078CA4288}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_lookat_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R144" {
+   Resource "{EF82FF117C82E86F}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_lookat_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R72" {
+   Resource "{F0B12AFF078E1CAC}gebsanimals/data/fauna/elephant/anims/startturns_stand_nervous_2_walk_lookat_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_F" {
+   Resource "{0D832FBC2EEBB556}gebsanimals/data/fauna/elephant/anims/stopturns_2_stand_grazing_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_L72" {
+   Resource "{8C8534F2B01C5265}gebsanimals/data/fauna/elephant/anims/stopturns_2_stand_grazing_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_R72" {
+   Resource "{11E06447070D0D64}gebsanimals/data/fauna/elephant/anims/stopturns_2_stand_grazing_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_F" {
+   Resource "{4C66C61E791B7E01}gebsanimals/data/fauna/elephant/anims/stopturns_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_L72" {
+   Resource "{F81F23C71B4EABEB}gebsanimals/data/fauna/elephant/anims/stopturns_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_R72" {
+   Resource "{02A92E9D0E010697}gebsanimals/data/fauna/elephant/anims/stopturns_2_stand_nervous_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_F" {
+   Resource "{20CB619369130C53}gebsanimals/data/fauna/elephant/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_L72" {
+   Resource "{A1E252FFDB508C52}gebsanimals/data/fauna/elephant/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_R72" {
+   Resource "{12A1191A5119776A}gebsanimals/data/fauna/elephant/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_r72.anm"
+  }
+ }
+}

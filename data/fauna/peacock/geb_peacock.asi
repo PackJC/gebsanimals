@@ -1,0 +1,106 @@
+AnimSetInstanceSource {
+ Template "{9968FEA53DB3D19E}DZ/animals/animations/!graph_files/AmbientLife/AmbientLife.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{341FB6ED817C6DA6}gebsanimals/data/fauna/peacock/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{4C34D38C6B02D8C7}gebsanimals/data/fauna/peacock/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L350" {
+   Resource "{6584FE7491B8C0D9}gebsanimals/data/fauna/peacock/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L350" {
+   Resource "{35F36827FC9C5FC7}gebsanimals/data/fauna/peacock/anims/jump_run_h160_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L350" {
+   Resource "{016B77B385F8800F}gebsanimals/data/fauna/peacock/anims/jump_walk_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run" {
+   Resource "{5431B4EAD7B66D77}gebsanimals/data/fauna/peacock/anims/run.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_escape" {
+   Resource "{02A4851ACE9DAFE1}gebsanimals/data/fauna/peacock/anims/run_escape.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_L144" {
+   Resource "{BF38C5F95DE3F0A7}gebsanimals/data/fauna/peacock/anims/run_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_R144" {
+   Resource "{7721789230DA2500}gebsanimals/data/fauna/peacock/anims/run_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating" {
+   Resource "{5EA03425E96E3B35}gebsanimals/data/fauna/peacock/anims/stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_2_stand_nervous" {
+   Resource "{827A97D0A84812DE}gebsanimals/data/fauna/peacock/anims/stand_eating_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_1" {
+   Resource "{158739F1072965DC}gebsanimals/data/fauna/peacock/anims/stand_eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_2" {
+   Resource "{000B45EAD52E3411}gebsanimals/data/fauna/peacock/anims/stand_eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_3" {
+   Resource "{BD4CB62407E4EB8C}gebsanimals/data/fauna/peacock/anims/stand_eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_4" {
+   Resource "{E75294004C187485}gebsanimals/data/fauna/peacock/anims/stand_eating_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{C26FF1756B645AA8}gebsanimals/data/fauna/peacock/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_eating" {
+   Resource "{45E7A9319877437A}gebsanimals/data/fauna/peacock/anims/stand_nervous_2_stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle" {
+   Resource "{EBC6847B3432A924}gebsanimals/data/fauna/peacock/anims/stand_nervous_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_left" {
+   Resource "{AD1765B56DA7F6C9}gebsanimals/data/fauna/peacock/anims/stand_nervous_left.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_right" {
+   Resource "{2D827B3F6A711540}gebsanimals/data/fauna/peacock/anims/stand_nervous_right.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_F" {
+   Resource "{6C25E05A09C893D3}gebsanimals/data/fauna/peacock/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L144" {
+   Resource "{5900B246AC8DD0B8}gebsanimals/data/fauna/peacock/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L72" {
+   Resource "{1192A6B3CECF4526}gebsanimals/data/fauna/peacock/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R144" {
+   Resource "{B7877F3A9D1649A5}gebsanimals/data/fauna/peacock/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R72" {
+   Resource "{2D0379DF444F16E5}gebsanimals/data/fauna/peacock/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_F" {
+   Resource "{595A9E15E87C1982}gebsanimals/data/fauna/peacock/anims/start_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L144" {
+   Resource "{A2A6AC9FCF067C58}gebsanimals/data/fauna/peacock/anims/start_walk_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L72" {
+   Resource "{6868A662F3AD8854}gebsanimals/data/fauna/peacock/anims/start_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R144" {
+   Resource "{67F27F387B49FDE5}gebsanimals/data/fauna/peacock/anims/start_walk_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R72" {
+   Resource "{39C7A6867726F99E}gebsanimals/data/fauna/peacock/anims/start_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk" {
+   Resource "{5B2290F4821FF74D}gebsanimals/data/fauna/peacock/anims/walk.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating" {
+   Resource "{6FEF5BD6203BAEC6}gebsanimals/data/fauna/peacock/anims/walk_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating_idle_1" {
+   Resource "{C1528F07A3A3CF01}gebsanimals/data/fauna/peacock/anims/walk_eating_idle_1.anm"
+  }
+ }
+}

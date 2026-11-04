@@ -1,0 +1,445 @@
+AnimSetInstanceSource {
+ Template "{3097480539CE7B70}DZ/animals/animations/!graph_files/Wolf/Wolf.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.attack_high" {
+   Resource "{4C6F8D0FD73C5A99}DZ/animals/animations/wolf_skeleton/attack_high.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_high_success" {
+   Resource "{E4C0E37CF5C0D62D}DZ/animals/animations/wolf_skeleton/success_test.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_low" {
+   Resource "{C439A0C4F5F314C1}DZ/animals/animations/wolf_skeleton/attack_low.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_low_success" {
+   Resource "{253BED2246400D97}DZ/animals/animations/wolf_skeleton/attack_low_success.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_profi_L_jump_fail" {
+   Resource "{143005393A5256D8}DZ/animals/animations/wolf_skeleton/attack_proxi_L_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_profi_L_turn" {
+   Resource "{9D3DCA30C24173A2}DZ/animals/animations/wolf_skeleton/attack_proxi_L_turn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_F_jump_fail" {
+   Resource "{BC469ACD0E860113}DZ/animals/animations/wolf_skeleton/attack_proxi_F_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_R_jump_fail" {
+   Resource "{AE5B44CECEC49816}DZ/animals/animations/wolf_skeleton/attack_proxi_R_jump_fail.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.attack_proxi_R_turn" {
+   Resource "{9EBD42814D480832}DZ/animals/animations/wolf_skeleton/attack_proxi_R_turn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{F8FA4685CB1ECBB2}DZ/animals/animations/wolf_skeleton/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{2ECA2114E64283E8}DZ/animals/animations/wolf_skeleton/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_1" {
+   Resource "{F803A4E87B1133E1}DZ/animals/animations/wolf_skeleton/eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_2" {
+   Resource "{611D1D7166F60271}DZ/animals/animations/wolf_skeleton/eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.eating_idle_3" {
+   Resource "{161775F99254ED01}DZ/animals/animations/wolf_skeleton/eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{72EC404291F9961E}DZ/animals/animations/wolf_skeleton/jump_run_H110_L800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{FEE84D3D492695D4}DZ/animals/animations/wolf_skeleton/jump_run_H160_L800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.nervous_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{6648348EB81CED73}DZ/animals/animations/wolf_skeleton/nervous_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{69BC724AD349F9C7}DZ/animals/animations/wolf_skeleton/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_tracking" {
+   Resource "{7DFF887AC297AFD4}DZ/animals/animations/wolf_skeleton/resting_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{6718815853E550D7}DZ/animals/animations/wolf_skeleton/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{FE0638C14E026147}DZ/animals/animations/wolf_skeleton/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{890C5049BAA08E37}DZ/animals/animations/wolf_skeleton/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_4" {
+   Resource "{8ECBAA18DC2634F4}DZ/animals/animations/wolf_skeleton/resting_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_5" {
+   Resource "{F9C1C2902884DB84}DZ/animals/animations/wolf_skeleton/resting_idle_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{2FC3319164D92EE6}DZ/animals/animations/wolf_skeleton/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_opt" {
+   Resource "{4D238CD8D693B6B4}DZ/animals/animations/wolf_skeleton/run_opt.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_opt_preturn" {
+   Resource "{8D3EFA1B39A41FD0}DZ/animals/animations/wolf_skeleton/run_opt_preturn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{839C8AE2745C7E1F}DZ/animals/animations/wolf_skeleton/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{224DD212601A4A52}gebsanimals/data/fauna/animtest/anims/geb_wolf_howl_direct.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_tracking" {
+   Resource "{B619783C1136228C}DZ/animals/animations/wolf_skeleton/stand_nervous_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_B_1" {
+   Resource "{176A5AE4CD9B5FC6}DZ/animals/animations/wolf_skeleton/stand_siege_B_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_FB" {
+   Resource "{D60EBBD8F18C4C15}DZ/animals/animations/wolf_skeleton/stand_siege_FB.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_FBFB" {
+   Resource "{9D35A6B597C170CA}DZ/animals/animations/wolf_skeleton/stand_siege_FBFB.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_1" {
+   Resource "{CF493AAFE2FC0843}DZ/animals/animations/wolf_skeleton/stand_siege_F_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_2" {
+   Resource "{56578336FF1B39D3}DZ/animals/animations/wolf_skeleton/stand_siege_F_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_F_3" {
+   Resource "{215DEBBE0BB9D6A3}DZ/animals/animations/wolf_skeleton/stand_siege_F_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_InPlace_1" {
+   Resource "{224DD212601A4A52}gebsanimals/data/fauna/animtest/anims/geb_wolf_howl_direct.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_LR" {
+   Resource "{AC0A614C67191ECE}DZ/animals/animations/wolf_skeleton/stand_siege_LR.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_LRL" {
+   Resource "{D7203052B41EAFAC}DZ/animals/animations/wolf_skeleton/stand_siege_LRL.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_RLR" {
+   Resource "{A93BF1BDCB44E036}DZ/animals/animations/wolf_skeleton/stand_siege_RLR.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_preturn" {
+   Resource "{C39FF92FF88F4122}DZ/animals/animations/wolf_skeleton/stand_siege_preturn.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L100" {
+   Resource "{F2675BFBC257E846}DZ/animals/animations/wolf_skeleton/stand_siege_turn_L100.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L150" {
+   Resource "{115F203F02C17A57}DZ/animals/animations/wolf_skeleton/stand_siege_turn_L150.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_L40" {
+   Resource "{0E124C8055F66088}DZ/animals/animations/wolf_skeleton/stand_siege_turn_L40.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R100" {
+   Resource "{4840AF328E40FF69}DZ/animals/animations/wolf_skeleton/stand_siege_turn_R100.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R150" {
+   Resource "{AB78D4F64ED66D78}DZ/animals/animations/wolf_skeleton/stand_siege_turn_R150.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_siege_turn_R40" {
+   Resource "{4E726E7689501BBE}DZ/animals/animations/wolf_skeleton/stand_siege_turn_R40.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_resting" {
+   Resource "{DCD2AB43204A6DC8}DZ/animals/animations/wolf_skeleton/stand_tracking_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_stand_nervous" {
+   Resource "{33790F90FE68711B}DZ/animals/animations/wolf_skeleton/stand_tracking_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_2_walk_tracking_F" {
+   Resource "{D2295455E90115C8}DZ/animals/animations/wolf_skeleton/stand_tracking_2_walk_tracking_F.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_1" {
+   Resource "{224DD212601A4A52}gebsanimals/data/fauna/animtest/anims/geb_wolf_howl_direct.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_2" {
+   Resource "{224DD212601A4A52}gebsanimals/data/fauna/animtest/anims/geb_wolf_howl_direct.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_tracking_idle_3" {
+   Resource "{224DD212601A4A52}gebsanimals/data/fauna/animtest/anims/geb_wolf_howl_direct.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{FF193DCD5A72C7FD}DZ/animals/animations/wolf_skeleton/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{534686BE4AF79704}DZ/animals/animations/wolf_skeleton/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{0936A9585610E152}DZ/animals/animations/wolf_skeleton/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt" {
+   Resource "{6A4721F59974C0C7}DZ/animals/animations/wolf_skeleton/walk_opt.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{A569122B4695B1AB}DZ/animals/animations/wolf_skeleton/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking" {
+   Resource "{F829E22A695860C8}DZ/animals/animations/wolf_skeleton/walk_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_2_stand_nervous" {
+   Resource "{04FB713AA19EE94C}DZ/animals/animations/wolf_skeleton/walk_tracking_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_2_stand_tracking" {
+   Resource "{F4B8E98F1D12006F}DZ/animals/animations/wolf_skeleton/walk_tracking_2_stand_tracking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_lookat" {
+   Resource "{2B8E4C0E91F8B074}DZ/animals/animations/wolf_skeleton/walk_tracking_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_tracking_lookat_2_stand_nervous" {
+   Resource "{42A16DC8D743868C}DZ/animals/animations/wolf_skeleton/walk_tracking_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_F" {
+   Resource "{72B99CB615B28596}DZ/animals/animations/wolf_skeleton/hit_run_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_L" {
+   Resource "{E3EF2BDCA3DE7B43}DZ/animals/animations/wolf_skeleton/hit_run_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_chest_R" {
+   Resource "{12E41388D0814EAF}DZ/animals/animations/wolf_skeleton/hit_run_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_F" {
+   Resource "{72B99CB615B28596}DZ/animals/animations/wolf_skeleton/hit_run_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_L" {
+   Resource "{E3EF2BDCA3DE7B43}DZ/animals/animations/wolf_skeleton/hit_run_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_head_R" {
+   Resource "{12E41388D0814EAF}DZ/animals/animations/wolf_skeleton/hit_run_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_F" {
+   Resource "{C6C46D263F0A44E9}DZ/animals/animations/wolf_skeleton/hit_run_pelvis_F.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_L" {
+   Resource "{5792DA4C8966BA3C}DZ/animals/animations/wolf_skeleton/hit_run_pelvis_L.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsRun.hit_pelvis_R" {
+   Resource "{A699E218FA398FD0}DZ/animals/animations/wolf_skeleton/hit_run_pelvis_R.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_F" {
+   Resource "{7CDAB4084843D426}DZ/animals/animations/wolf_skeleton/hit_stand_siege_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_L" {
+   Resource "{ED8C0362FE2F2AF3}DZ/animals/animations/wolf_skeleton/hit_stand_siege_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_chest_R" {
+   Resource "{1C873B368D701F1F}DZ/animals/animations/wolf_skeleton/hit_stand_siege_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_F" {
+   Resource "{02C7231EA0AF3C87}DZ/animals/animations/wolf_skeleton/hit_stand_siege_head_F.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_L" {
+   Resource "{9391947416C3C252}DZ/animals/animations/wolf_skeleton/hit_stand_siege_head_L.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_head_R" {
+   Resource "{629AAC20659CF7BE}DZ/animals/animations/wolf_skeleton/hit_stand_siege_head_R.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_F" {
+   Resource "{FB58BA638F48ACAE}DZ/animals/animations/wolf_skeleton/hit_stand_siege_pelvis_F.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_L" {
+   Resource "{6A0E0D093924527B}DZ/animals/animations/wolf_skeleton/hit_stand_siege_pelvis_L.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.HitsStand.hit_pelvis_R" {
+   Resource "{9B05355D4A7B6797}DZ/animals/animations/wolf_skeleton/hit_stand_siege_pelvis_R.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_F" {
+   Resource "{BF791C784A98EC71}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_F.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_L144" {
+   Resource "{EF28EBF2B18BF79F}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_L144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_L72" {
+   Resource "{AE1C2F65616B278C}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_L72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_R144" {
+   Resource "{550F1F3BFD9CE0B0}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_R144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_siege_2_run_opt.Start_R72" {
+   Resource "{EE7C0D93BDCD5CBA}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_R72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_F" {
+   Resource "{11BB03E1D798DF4C}DZ/animals/animations/wolf_skeleton/stand_tracking_2_trot_med_F.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_L144" {
+   Resource "{EF28EBF2B18BF79F}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_L144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_L72" {
+   Resource "{AE1C2F65616B278C}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_L72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_R144" {
+   Resource "{550F1F3BFD9CE0B0}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_R144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_trot_med.Start_R72" {
+   Resource "{EE7C0D93BDCD5CBA}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_R72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_F" {
+   Resource "{65BA1FE21DD6D1E9}DZ/animals/animations/wolf_skeleton/stand_tracking_2_walk_opt_F.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_L144" {
+   Resource "{EF28EBF2B18BF79F}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_L144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_L72" {
+   Resource "{AE1C2F65616B278C}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_L72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_R144" {
+   Resource "{550F1F3BFD9CE0B0}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_R144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_tracking_2_walk_opt.Start_R72" {
+   Resource "{EE7C0D93BDCD5CBA}DZ/animals/animations/wolf_skeleton/stand_siege_2_run_opt_R72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_F" {
+   Resource "{140A18B239F7B40E}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_F.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_L144" {
+   Resource "{33B1656FBE5C00F7}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_L144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_L72" {
+   Resource "{E0440780F1CF8F02}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_L72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_R144" {
+   Resource "{899691A6F24B17D8}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_R144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.run_opt_2_stand_siege.Stop_R72" {
+   Resource "{A02425762D69F434}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_R72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_F" {
+   Resource "{1149CE2D55296666}DZ/animals/animations/wolf_skeleton/walk_slow_2_stand_tracking_F.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_L144" {
+   Resource "{33B1656FBE5C00F7}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_L144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_L72" {
+   Resource "{E0440780F1CF8F02}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_L72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_R144" {
+   Resource "{899691A6F24B17D8}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_R144.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_slow_2_stand_tracking.Stop_R72" {
+   Resource "{A02425762D69F434}DZ/animals/animations/wolf_skeleton/run_opt_2_stand_siege_R72.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Run_turn.TurnInMove_L144" {
+   Resource "{0E689EBED39D20E2}DZ/animals/animations/wolf_skeleton/run_opt_turn_L144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Run_turn.TurnInMove_R144" {
+   Resource "{B44F6A779F8A37CD}DZ/animals/animations/wolf_skeleton/run_opt_turn_R144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Trot_turn.TurnInMove_L144" {
+   Resource "{1D9508433019BF52}DZ/animals/animations/wolf_skeleton/trot_turn_L144.anm"
+  }
+  AnimSetInstanceSource_Line "TurnInMove.Trot_turn.TurnInMove_R144" {
+   Resource "{A7B2FC8A7C0EA87D}DZ/animals/animations/wolf_skeleton/trot_turn_R144.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_F" {
+   Resource "{CDF7264EBE278AD1}DZ/animals/animations/wolf_skeleton/death_run_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_L" {
+   Resource "{5CA19124084B7404}DZ/animals/animations/wolf_skeleton/death_run_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_chest_R" {
+   Resource "{ADAAA9707B1441E8}DZ/animals/animations/wolf_skeleton/death_run_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_F" {
+   Resource "{F475DCDBA66B6784}DZ/animals/animations/wolf_skeleton/death_end_run_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_L" {
+   Resource "{65236BB110079951}DZ/animals/animations/wolf_skeleton/death_end_run_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_chest_R" {
+   Resource "{942853E56358ACBD}DZ/animals/animations/wolf_skeleton/death_end_run_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_F" {
+   Resource "{F475DCDBA66B6784}DZ/animals/animations/wolf_skeleton/death_end_run_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_L" {
+   Resource "{65236BB110079951}DZ/animals/animations/wolf_skeleton/death_end_run_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_head_R" {
+   Resource "{942853E56358ACBD}DZ/animals/animations/wolf_skeleton/death_end_run_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_F" {
+   Resource "{30AC40C7C64CA3DD}DZ/animals/animations/wolf_skeleton/death_end_run_pelvis_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_L" {
+   Resource "{A1FAF7AD70205D08}DZ/animals/animations/wolf_skeleton/death_end_run_pelvis_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_end_pelvis_R" {
+   Resource "{50F1CFF9037F68E4}DZ/animals/animations/wolf_skeleton/death_end_run_pelvis_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_F" {
+   Resource "{CDF7264EBE278AD1}DZ/animals/animations/wolf_skeleton/death_run_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_L" {
+   Resource "{5CA19124084B7404}DZ/animals/animations/wolf_skeleton/death_run_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_head_R" {
+   Resource "{ADAAA9707B1441E8}DZ/animals/animations/wolf_skeleton/death_run_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_F" {
+   Resource "{C88771BE8EEC97C1}DZ/animals/animations/wolf_skeleton/death_run_pelvis_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_L" {
+   Resource "{59D1C6D438806914}DZ/animals/animations/wolf_skeleton/death_run_pelvis_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_run.death_pelvis_R" {
+   Resource "{A8DAFE804BDF5CF8}DZ/animals/animations/wolf_skeleton/death_run_pelvis_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_F" {
+   Resource "{EFE3B0EFEAC1A759}DZ/animals/animations/wolf_skeleton/death_stand_siege_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_L" {
+   Resource "{7EB507855CAD598C}DZ/animals/animations/wolf_skeleton/death_stand_siege_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_chest_R" {
+   Resource "{8FBE3FD12FF26C60}DZ/animals/animations/wolf_skeleton/death_stand_siege_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_F" {
+   Resource "{C13814762EC73AE8}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_chest_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_L" {
+   Resource "{506EA31C98ABC43D}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_chest_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_chest_R" {
+   Resource "{A1659B48EBF4F1D1}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_chest_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_F" {
+   Resource "{EF03E1E3D0C40834}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_head_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_L" {
+   Resource "{7E55568966A8F6E1}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_head_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_head_R" {
+   Resource "{8F5E6EDD15F7C30D}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_head_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_F" {
+   Resource "{DCE0E3E17C9B9BA0}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_pelvis_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_L" {
+   Resource "{4DB6548BCAF76575}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_pelvis_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_end_pelvis_R" {
+   Resource "{BCBD6CDFB9A85099}DZ/animals/animations/wolf_skeleton/death_end_stand_siege_pelvis_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_F" {
+   Resource "{7EFF0D3B9D44376E}DZ/animals/animations/wolf_skeleton/death_stand_siege_head_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_L" {
+   Resource "{EFA9BA512B28C9BB}DZ/animals/animations/wolf_skeleton/death_stand_siege_head_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_head_R" {
+   Resource "{1EA282055877FC57}DZ/animals/animations/wolf_skeleton/death_stand_siege_head_R.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_F" {
+   Resource "{958AE2C21AD67939}DZ/animals/animations/wolf_skeleton/death_stand_siege_pelvis_F.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_L" {
+   Resource "{04DC55A8ACBA87EC}DZ/animals/animations/wolf_skeleton/death_stand_siege_pelvis_L.anm"
+  }
+  AnimSetInstanceSource_Line "deaths.death_stand.death_pelvis_R" {
+   Resource "{F5D76DFCDFE5B200}DZ/animals/animations/wolf_skeleton/death_stand_siege_pelvis_R.anm"
+  }
+ }
+}

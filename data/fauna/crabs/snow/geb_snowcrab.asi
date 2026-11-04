@@ -1,0 +1,106 @@
+AnimSetInstanceSource {
+ Template "{9968FEA53DB3D19E}DZ/animals/animations/!graph_files/AmbientLife/AmbientLife.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{A28A06332BD9E8FF}gebsanimals/data/fauna/crabs/snow/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{DF7C073F01FA868F}gebsanimals/data/fauna/crabs/snow/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L350" {
+   Resource "{15994840B406E730}gebsanimals/data/fauna/crabs/snow/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L350" {
+   Resource "{15994840B406E730}gebsanimals/data/fauna/crabs/snow/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L350" {
+   Resource "{C7AC98C551337C26}gebsanimals/data/fauna/crabs/snow/anims/jump_walk_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run" {
+   Resource "{61ED3F53D4B76674}gebsanimals/data/fauna/crabs/snow/anims/run.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_escape" {
+   Resource "{948E640AFF65C732}gebsanimals/data/fauna/crabs/snow/anims/run_escape.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_L144" {
+   Resource "{75954A6400CCF8FD}gebsanimals/data/fauna/crabs/snow/anims/run_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_R144" {
+   Resource "{44768E5D81A174DE}gebsanimals/data/fauna/crabs/snow/anims/run_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating" {
+   Resource "{A966EC42B31DF994}gebsanimals/data/fauna/crabs/snow/anims/stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_2_stand_nervous" {
+   Resource "{4249B2D4E59C2C39}gebsanimals/data/fauna/crabs/snow/anims/stand_eating_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_1" {
+   Resource "{00FCF17B9CBB93F4}gebsanimals/data/fauna/crabs/snow/anims/stand_eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_2" {
+   Resource "{BB5CD6BDA9E4A0E0}gebsanimals/data/fauna/crabs/snow/anims/stand_eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_3" {
+   Resource "{8C7A99D581B8F365}gebsanimals/data/fauna/crabs/snow/anims/stand_eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_4" {
+   Resource "{9BC06E8E6C3FB13B}gebsanimals/data/fauna/crabs/snow/anims/stand_eating_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{60E876B215A0307F}gebsanimals/data/fauna/crabs/snow/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_eating" {
+   Resource "{DCD950B90CB0F31E}gebsanimals/data/fauna/crabs/snow/anims/stand_nervous_2_stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle" {
+   Resource "{D74DFB33ED5494E1}gebsanimals/data/fauna/crabs/snow/anims/stand_nervous_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_left" {
+   Resource "{0C9EAD0B15E2BE88}gebsanimals/data/fauna/crabs/snow/anims/stand_nervous_left.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_right" {
+   Resource "{2ABB8062357B5B28}gebsanimals/data/fauna/crabs/snow/anims/stand_nervous_right.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_F" {
+   Resource "{06AC730F6BF193CA}gebsanimals/data/fauna/crabs/snow/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L144" {
+   Resource "{5A94A80A54E318AB}gebsanimals/data/fauna/crabs/snow/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L72" {
+   Resource "{38B90F7BC2621FE7}gebsanimals/data/fauna/crabs/snow/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R144" {
+   Resource "{8369B9C178936222}gebsanimals/data/fauna/crabs/snow/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R72" {
+   Resource "{AEE95E97C70DF585}gebsanimals/data/fauna/crabs/snow/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_F" {
+   Resource "{06AC730F6BF193CA}gebsanimals/data/fauna/crabs/snow/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L144" {
+   Resource "{5A94A80A54E318AB}gebsanimals/data/fauna/crabs/snow/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L72" {
+   Resource "{38B90F7BC2621FE7}gebsanimals/data/fauna/crabs/snow/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R144" {
+   Resource "{8369B9C178936222}gebsanimals/data/fauna/crabs/snow/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R72" {
+   Resource "{AEE95E97C70DF585}gebsanimals/data/fauna/crabs/snow/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk" {
+   Resource "{44851A6F314D1FBC}gebsanimals/data/fauna/crabs/snow/anims/walk.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating" {
+   Resource "{13E3F6EBBF581CAB}gebsanimals/data/fauna/crabs/snow/anims/walk_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating_idle_1" {
+   Resource "{7A07E05D3B6A1156}gebsanimals/data/fauna/crabs/snow/anims/walk_eating_idle_1.anm"
+  }
+ }
+}

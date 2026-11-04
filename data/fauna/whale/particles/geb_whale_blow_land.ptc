@@ -1,0 +1,85 @@
+EffectDef {
+ Emitors {
+  EmitorDef mist {
+   ShapeType Ellipse
+   ShapeSize 0.1375 0.1 0.1925
+   ConeAngle 0 0 14
+   MaxNum 140
+   BirthRate 160
+   BirthRateRND 0
+   Offset 0 0 0
+   Material "{D29B53088A5A3911}Graphics/Particles/materials/smoke/smoke_dust_01_W.emat"
+   SizeMultiplier 0.715
+   SizeRND 0.33
+   RandomRotDir 1
+   RotMultiplier 20
+   VelAngle 0
+   RandomAngle 1
+   Sort 0
+   Velocity 4.95
+   VelocityRND 1.375
+   AirResistance 1.5
+   GravityMultiply -0.04
+   Wind 1
+   AnimOnce 0
+   AnimFPS 10
+   LifetimeByAnim 0
+   RandomFrame 1
+   LifeTime 2.2
+   LifeTimeRND 0.7
+   Color {
+    0 0.92 0.94 0.96 1 0.9 0.92 0.95
+   }
+   Alpha {
+    0 0 0.06 0.55 0.35 0.4 0.75 0.15 1 0
+   }
+   Size {
+    0 0.25 0.4 0.75 1 1
+   }
+   EffectTime 0.7
+   Repeat 0
+   BRateMast {
+    0 1 0.6 1 1 0
+   }
+  }
+  EmitorDef spray {
+   ShapeType Ellipse
+   ShapeSize 0.11 0.1 0.165
+   ConeAngle 0 0 10
+   MaxNum 320
+   BirthRate 500
+   BirthRateRND 0
+   Offset 0 0 0
+   Material "{EBEAC23EEA40E9CC}Graphics/Particles/materials/enviroment/boat_drops_1_geyser.emat"
+   SizeMultiplier 0.44
+   SizeRND 0.22
+   RandomRotDir 1
+   RotMultiplier 20
+   VelAngle 0
+   RandomAngle 1
+   Sort 1
+   Velocity 4.675
+   VelocityRND 1.65
+   AirResistance 0.45
+   GravityMultiply 1
+   Wind 1
+   AnimOnce 0
+   AnimFPS 10
+   LifetimeByAnim 0
+   RandomFrame 1
+   LifeTime 1.26075
+   LifeTimeRND 0.3
+   Alpha {
+    0 0 0.05 0.8 0.6 0.6 1 0
+   }
+   Size {
+    0 0.4 0.3 1 1 1
+   }
+   EffectTime 0.45
+   Repeat 0
+   BRateMast {
+    0 1 0.6 1 1 0
+   }
+  }
+ }
+}

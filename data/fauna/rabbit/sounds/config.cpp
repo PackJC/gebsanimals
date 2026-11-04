@@ -17,7 +17,7 @@ class CfgSoundSets
 	{
 		soundShaders[]=
 		{
-			"rabbit_OnHit"
+			"rabbit_Calm"
 		};
 		sound3DProcessingType="infected3DProcessingType";
 		volumeCurve="infectedAttenuationCurve";
@@ -84,7 +84,7 @@ class CfgSoundShaders
 		{
 			
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_01",
 				0.80000001
 			}
 		};
@@ -97,22 +97,22 @@ class CfgSoundShaders
 		{
 			
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_01",
 				0.80000001
 			},
 			
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_02",
 				0.80000001
 			},
 			
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_03",
 				0.80000001
 			},
 			
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_01",
 				0.80000001
 			}
 		};
@@ -127,7 +127,7 @@ class CfgSoundShaders
 		{
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_01",
 				0.80000001
 			}
 		};
@@ -140,7 +140,7 @@ class CfgSoundShaders
 		{
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_01",
 				0.80000001
 			}
 		};
@@ -153,52 +153,52 @@ class CfgSoundShaders
 		{
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_01",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_02",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_03",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_04",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_05",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_06",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_07",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_08",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_09",
 				0.80000001
 			},
 
 			{
-				"gebsanimals\data\fauna\rabbit\sounds\rabbit1",
+				"DZ\sounds\ai\animals\brown_hare\idle\brown_hare_idle_10",
 				0.80000001
 			}
 		};

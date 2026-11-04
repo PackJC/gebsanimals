@@ -14,15 +14,9 @@ modded class PluginRecipesManager
 	{
 		super.RegisterRecipies();
 
-		/*
-			FOOD RECIPES
-		*/
-
-		//Animals: prepare a turkey, craft a raccoon-skin cap 	
-		RegisterRecipe(new PrepareTurkey);
+		// Animals: craft a raccoon-skin cap. (Turkeys are skinned like any animal; the old PrepareTurkey
+		// recipe took the live animal's class as an ingredient, so it could never run, and was removed.)
 		RegisterRecipe(new craftRacoonSkinCap);
-
-
 	}
 
 };

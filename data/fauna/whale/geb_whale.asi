@@ -1,0 +1,415 @@
+AnimSetInstanceSource {
+ Template "{E38A912167E878BF}DZ/animals/animations/!graph_files/Herbivores/Herbivores_AnimTemplate.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Deaths.death_run.death_F" {
+   Resource "{FF00EE3EB9AA64E0}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_L" {
+   Resource "{C6DEF6232E46C1B0}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_R" {
+   Resource "{C6DEF6232E46C1B0}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_F" {
+   Resource "{A98E5274A167E642}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_L" {
+   Resource "{A98E5274A167E642}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_R" {
+   Resource "{A98E5274A167E642}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_F" {
+   Resource "{B040094EA308A480}gebsanimals/data/fauna/whale/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_L" {
+   Resource "{78DDD254AD25DE7F}gebsanimals/data/fauna/whale/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_R" {
+   Resource "{78DDD254AD25DE7F}gebsanimals/data/fauna/whale/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_F" {
+   Resource "{A98E5274A167E642}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_L" {
+   Resource "{A98E5274A167E642}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_R" {
+   Resource "{A98E5274A167E642}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.!_T_pose" {
+   Resource "{30143ACC11B90C98}gebsanimals/data/fauna/whale/anims/__t_pose.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{A98E5274A167E642}gebsanimals/data/fauna/whale/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_stand" {
+   Resource "{78DDD254AD25DE7F}gebsanimals/data/fauna/whale/anims/deaths_death_stand_death_l.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L800" {
+   Resource "{B5D4EEA0464D5EFB}gebsanimals/data/fauna/whale/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{B5D4EEA0464D5EFB}gebsanimals/data/fauna/whale/anims/jump_run_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L800" {
+   Resource "{5CECD2C7985361BA}gebsanimals/data/fauna/whale/anims/jump_walk_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{62AAFFBB6F1902B1}gebsanimals/data/fauna/whale/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{4C0FBA2524AD0372}gebsanimals/data/fauna/whale/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_grazing" {
+   Resource "{B88EFF1609A8E8DB}gebsanimals/data/fauna/whale/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_nervous" {
+   Resource "{B88EFF1609A8E8DB}gebsanimals/data/fauna/whale/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{857DD27CC1FDE8A3}gebsanimals/data/fauna/whale/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{45EE2E9B8EC7F2D9}gebsanimals/data/fauna/whale/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{F4F847914D7D8D88}gebsanimals/data/fauna/whale/anims/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{62AAFFBB6F1902B1}gebsanimals/data/fauna/whale/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{AF1F0D56A2F84072}gebsanimals/data/fauna/whale/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{18B3211E1F48E89D}gebsanimals/data/fauna/whale/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_1" {
+   Resource "{12D7A3D58FC0A203}gebsanimals/data/fauna/whale/anims/secondary_action_stand_nervous_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_2" {
+   Resource "{E7E30CB9E7441AB5}gebsanimals/data/fauna/whale/anims/secondary_action_stand_nervous_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_3" {
+   Resource "{5EC9E3AC9F12593F}gebsanimals/data/fauna/whale/anims/secondary_action_stand_nervous_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_4" {
+   Resource "{9D256800EE673384}gebsanimals/data/fauna/whale/anims/secondary_action_stand_nervous_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.secondary_action_stand_nervous_5" {
+   Resource "{90629EF0974D839B}gebsanimals/data/fauna/whale/anims/secondary_action_stand_nervous_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing" {
+   Resource "{F9677C629C5AAEC3}gebsanimals/data/fauna/whale/anims/stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_resting" {
+   Resource "{B88EFF1609A8E8DB}gebsanimals/data/fauna/whale/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous" {
+   Resource "{43EF8B1D1332BBA3}gebsanimals/data/fauna/whale/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous_slow" {
+   Resource "{43EF8B1D1332BBA3}gebsanimals/data/fauna/whale/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_1" {
+   Resource "{4EC1623A9BC64B24}gebsanimals/data/fauna/whale/anims/stand_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_2" {
+   Resource "{2E9F000011188440}gebsanimals/data/fauna/whale/anims/stand_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_3" {
+   Resource "{6F84EAA0E357FBC7}gebsanimals/data/fauna/whale/anims/stand_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{742A3FD75FDD458A}gebsanimals/data/fauna/whale/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_resting" {
+   Resource "{B88EFF1609A8E8DB}gebsanimals/data/fauna/whale/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_grazing" {
+   Resource "{CF3AD8FE43BFC721}gebsanimals/data/fauna/whale/anims/stand_nervous_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_1" {
+   Resource "{8C41B2523BBFA858}gebsanimals/data/fauna/whale/anims/stand_nervous_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_2" {
+   Resource "{BBEE9D2FB027A0DE}gebsanimals/data/fauna/whale/anims/stand_nervous_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_3" {
+   Resource "{6B03217162E38ED3}gebsanimals/data/fauna/whale/anims/stand_nervous_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{66CC0FFB302FD1F8}gebsanimals/data/fauna/whale/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{C14B86A8A9D3F3B8}gebsanimals/data/fauna/whale/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_L144" {
+   Resource "{D52AE5B45E180FDB}gebsanimals/data/fauna/whale/anims/turn_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_R144" {
+   Resource "{74F0358C6A140F8A}gebsanimals/data/fauna/whale/anims/turn_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{4C1FA2363F7AF582}gebsanimals/data/fauna/whale/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_lookat" {
+   Resource "{4C1FA2363F7AF582}gebsanimals/data/fauna/whale/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing" {
+   Resource "{2D063E672BC41936}gebsanimals/data/fauna/whale/anims/walk_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_1" {
+   Resource "{3B67233A52E2AF27}gebsanimals/data/fauna/whale/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_2" {
+   Resource "{3B67233A52E2AF27}gebsanimals/data/fauna/whale/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_3" {
+   Resource "{3B67233A52E2AF27}gebsanimals/data/fauna/whale/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat" {
+   Resource "{B8B26B1670A7F6A0}gebsanimals/data/fauna/whale/anims/walk_grazing_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat_2_stand_nervous" {
+   Resource "{E0109C4288714D57}gebsanimals/data/fauna/whale/anims/walk_grazing_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144" {
+   Resource "{C2BC860203B665BA}gebsanimals/data/fauna/whale/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144_lookat" {
+   Resource "{5DD4E8AAE85D96DD}gebsanimals/data/fauna/whale/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72" {
+   Resource "{C2D73F1FAB23BDD3}gebsanimals/data/fauna/whale/anims/walk_grazing_turn_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72_lookat" {
+   Resource "{0D14058589E92F40}gebsanimals/data/fauna/whale/anims/walk_grazing_turn_l72_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144" {
+   Resource "{6636CF24A9BD303D}gebsanimals/data/fauna/whale/anims/walk_grazing_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144_lookat" {
+   Resource "{B9EE0FE60D9E57D7}gebsanimals/data/fauna/whale/anims/walk_grazing_turn_r144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72" {
+   Resource "{6636CF24A9BD303D}gebsanimals/data/fauna/whale/anims/walk_grazing_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72_lookat" {
+   Resource "{B9EE0FE60D9E57D7}gebsanimals/data/fauna/whale/anims/walk_grazing_turn_r144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_lookat_ADD_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{9B703F4922D15C8E}gebsanimals/data/fauna/whale/anims/walk_lookat_add_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt_lookat" {
+   Resource "{1258A4E3FC74A2B2}gebsanimals/data/fauna/whale/anims/walk_opt_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_optimal" {
+   Resource "{8A7CF5DBBE21E37A}gebsanimals/data/fauna/whale/anims/walk_optimal.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{5655B521B3E7D951}gebsanimals/data/fauna/whale/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_lookat" {
+   Resource "{5655B521B3E7D951}gebsanimals/data/fauna/whale/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_L" {
+   Resource "{194DF522AE087E4B}gebsanimals/data/fauna/whale/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_R" {
+   Resource "{43FFCC074E541425}gebsanimals/data/fauna/whale/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_L" {
+   Resource "{194DF522AE087E4B}gebsanimals/data/fauna/whale/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_R" {
+   Resource "{43FFCC074E541425}gebsanimals/data/fauna/whale/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_L" {
+   Resource "{194DF522AE087E4B}gebsanimals/data/fauna/whale/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_R" {
+   Resource "{43FFCC074E541425}gebsanimals/data/fauna/whale/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_1" {
+   Resource "{A7F6A34C65E2E3A2}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_resting_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_2" {
+   Resource "{7396C16A65C84112}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_resting_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_3" {
+   Resource "{DED65D00F180DB64}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_resting_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_4" {
+   Resource "{1814AF55EE09B3FE}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_resting_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.resting.secondary_action_calm_5" {
+   Resource "{0450D820E05CA932}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_resting_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_1" {
+   Resource "{CFFE35D6DF26C8CA}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_2" {
+   Resource "{5BA833E7D4645582}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_3" {
+   Resource "{7C1E84CEFF8BA7FC}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_4" {
+   Resource "{7A61BE1695CB1493}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_grazing.secondary_action_calm_5" {
+   Resource "{67A2F40CD740204C}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_1" {
+   Resource "{CFFE35D6DF26C8CA}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_2" {
+   Resource "{5BA833E7D4645582}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_3" {
+   Resource "{7C1E84CEFF8BA7FC}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_4" {
+   Resource "{7A61BE1695CB1493}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.stand_nervous.secondary_action_calm_5" {
+   Resource "{67A2F40CD740204C}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_stand_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_1" {
+   Resource "{13BAEF4065EF13F9}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_2" {
+   Resource "{53B9D2BEAA165C56}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_3" {
+   Resource "{0935A706A0BCF391}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_4" {
+   Resource "{E0F18D3B41400744}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_grazing.secondary_action_calm_5" {
+   Resource "{EDF198E9A99F8379}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_grazing_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_1" {
+   Resource "{9C99D93F9AF17A6F}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_1.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_2" {
+   Resource "{78B569E5AD2AE71F}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_2.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_3" {
+   Resource "{3A2CFCB0FF39E4F3}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_3.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_4" {
+   Resource "{2D6D363C41604DA2}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_4.anm"
+  }
+  AnimSetInstanceSource_Line "SecondaryActionsCalm.walk_optimal.secondary_action_calm_5" {
+   Resource "{8E7D20733BFFAADE}gebsanimals/data/fauna/whale/anims/secondaryactionscalm_walk_optimal_secondary_action_calm_5.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_F" {
+   Resource "{9ED872B1004294CB}gebsanimals/data/fauna/whale/anims/startturns_resting_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L144" {
+   Resource "{B15E3BF6373D8FCC}gebsanimals/data/fauna/whale/anims/startturns_resting_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L72" {
+   Resource "{54FA822BC492A527}gebsanimals/data/fauna/whale/anims/startturns_resting_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R144" {
+   Resource "{31DE53F73F97EF8F}gebsanimals/data/fauna/whale/anims/startturns_resting_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R72" {
+   Resource "{01B8F0A888804825}gebsanimals/data/fauna/whale/anims/startturns_resting_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_F" {
+   Resource "{BA085829918FEFBC}gebsanimals/data/fauna/whale/anims/startturns_stand_grazing_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L144" {
+   Resource "{6118AB9CA3D9AD3A}gebsanimals/data/fauna/whale/anims/startturns_stand_grazing_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L72" {
+   Resource "{1693492ABA3EF67E}gebsanimals/data/fauna/whale/anims/startturns_stand_grazing_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R144" {
+   Resource "{A9429C50BFABD0B9}gebsanimals/data/fauna/whale/anims/startturns_stand_grazing_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R72" {
+   Resource "{6CBAE773AD7ECE98}gebsanimals/data/fauna/whale/anims/startturns_stand_grazing_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_F" {
+   Resource "{634B8A3774AE0224}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L144" {
+   Resource "{77117233DFD2E13F}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L72" {
+   Resource "{34C4431F66B9EAC0}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R144" {
+   Resource "{569C7FA2FA0E7A07}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R72" {
+   Resource "{E1DEF408E8193EEF}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_F" {
+   Resource "{076BBD309EADDABB}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L144" {
+   Resource "{1ED26A42C1A15711}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L72" {
+   Resource "{EDD908D51205D7F7}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R144" {
+   Resource "{93279D4C10ED0236}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R72" {
+   Resource "{C6482FCC4B7444B2}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_F" {
+   Resource "{076BBD309EADDABB}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L144" {
+   Resource "{1ED26A42C1A15711}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L72" {
+   Resource "{EDD908D51205D7F7}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R144" {
+   Resource "{93279D4C10ED0236}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R72" {
+   Resource "{C6482FCC4B7444B2}gebsanimals/data/fauna/whale/anims/startturns_stand_nervous_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_F" {
+   Resource "{D459CA2054BEFBD3}gebsanimals/data/fauna/whale/anims/stopturns_2_stand_grazing_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_L72" {
+   Resource "{06CD285F0BE2D126}gebsanimals/data/fauna/whale/anims/stopturns_2_stand_grazing_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_R72" {
+   Resource "{C9CF0782A4AF070A}gebsanimals/data/fauna/whale/anims/stopturns_2_stand_grazing_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_F" {
+   Resource "{53F2E9248E0EE4D7}gebsanimals/data/fauna/whale/anims/stopturns_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_L72" {
+   Resource "{01DB002795D7DE4E}gebsanimals/data/fauna/whale/anims/stopturns_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_R72" {
+   Resource "{1E7064A78E2C1979}gebsanimals/data/fauna/whale/anims/stopturns_2_stand_nervous_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_F" {
+   Resource "{7DE90DFB13AB166D}gebsanimals/data/fauna/whale/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_L72" {
+   Resource "{7DE90DFB13AB166D}gebsanimals/data/fauna/whale/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_R72" {
+   Resource "{7DE90DFB13AB166D}gebsanimals/data/fauna/whale/anims/stopturns_walk_lookat_2_stand_nervous_stop_walk_f.anm"
+  }
+ }
+}

@@ -1,0 +1,601 @@
+AnimSetInstanceSource {
+ Template "{BB39AA754092B629}DZ/animals_bliss/animations/!graph_files/bear/Bear_AnimTemplate.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Deaths.death_run.death_F" {
+   Resource "{76D4C88447E2F8D7}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_L" {
+   Resource "{76D4C88447E2F8D7}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_R" {
+   Resource "{76D4C88447E2F8D7}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_F" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_L" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_run.death_end_R" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_F" {
+   Resource "{6746F005E02CCFF4}gebsanimals/data/fauna/chimp/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_L" {
+   Resource "{6746F005E02CCFF4}gebsanimals/data/fauna/chimp/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_R" {
+   Resource "{6746F005E02CCFF4}gebsanimals/data/fauna/chimp/anims/deaths_death_stand_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_F" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_L" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_stand.death_end_R" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_twolegs.death_F" {
+   Resource "{42E4D4D99ABBB4D9}gebsanimals/data/fauna/chimp/anims/deaths_death_twolegs_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_twolegs.death_L" {
+   Resource "{42E4D4D99ABBB4D9}gebsanimals/data/fauna/chimp/anims/deaths_death_twolegs_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_twolegs.death_R" {
+   Resource "{42E4D4D99ABBB4D9}gebsanimals/data/fauna/chimp/anims/deaths_death_twolegs_death_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_twolegs.death_end_F" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_twolegs.death_end_L" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Deaths.death_twolegs.death_end_R" {
+   Resource "{85233F00C65C1C86}gebsanimals/data/fauna/chimp/anims/deaths_death_run_death_end_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{96B0C7FC729B6CE1}gebsanimals/data/fauna/chimp/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_stand" {
+   Resource "{96B0C7FC729B6CE1}gebsanimals/data/fauna/chimp/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.furious_turn_L144" {
+   Resource "{8E6D8FB3655E5953}gebsanimals/data/fauna/chimp/anims/furious_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.furious_turn_L144_L_correction" {
+   Resource "{AE1ED383627CBB88}gebsanimals/data/fauna/chimp/anims/furious_turn_l144_l_correction.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.furious_turn_L144_R_correction" {
+   Resource "{FA0E739F148506A0}gebsanimals/data/fauna/chimp/anims/furious_turn_l144_r_correction.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.furious_turn_R144" {
+   Resource "{335806420C645C86}gebsanimals/data/fauna/chimp/anims/furious_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.furious_turn_R144_L_correction" {
+   Resource "{0FC6E73441752021}gebsanimals/data/fauna/chimp/anims/furious_turn_r144_l_correction.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.furious_turn_R144_R_correction" {
+   Resource "{D48BC43669F2F3D0}gebsanimals/data/fauna/chimp/anims/furious_turn_r144_r_correction.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H100_L800" {
+   Resource "{4198C7858FF9CC2D}gebsanimals/data/fauna/chimp/anims/jump_run_h100_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L800" {
+   Resource "{CEE0F48EC125BA6A}gebsanimals/data/fauna/chimp/anims/jump_run_h160_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L800" {
+   Resource "{2845A92C667631DD}gebsanimals/data/fauna/chimp/anims/jump_walk_h110_l800.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.look_roll_L_2sec" {
+   Resource "{016A038E01E43188}gebsanimals/data/fauna/chimp/anims/look_roll_l_2sec.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.look_roll_L_3sec" {
+   Resource "{51FE20DEE66FBC14}gebsanimals/data/fauna/chimp/anims/look_roll_l_3sec.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.look_roll_R_2sec" {
+   Resource "{59D0E0C91E31F09C}gebsanimals/data/fauna/chimp/anims/look_roll_r_2sec.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.look_roll_R_3sec" {
+   Resource "{4F76BA1821CB2980}gebsanimals/data/fauna/chimp/anims/look_roll_r_3sec.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{96161B2DC6D60BD1}gebsanimals/data/fauna/chimp/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting" {
+   Resource "{E2EF75752F9FD447}gebsanimals/data/fauna/chimp/anims/resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_grazing" {
+   Resource "{E8B9C91974EC7EF9}gebsanimals/data/fauna/chimp/anims/resting_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_2_stand_nervous" {
+   Resource "{A1A57AE1B7C617BE}gebsanimals/data/fauna/chimp/anims/resting_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_1" {
+   Resource "{6F92E134C7701C34}gebsanimals/data/fauna/chimp/anims/resting_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_2" {
+   Resource "{C4BCD751DD7AB384}gebsanimals/data/fauna/chimp/anims/resting_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_idle_3" {
+   Resource "{9952786F6940A6C5}gebsanimals/data/fauna/chimp/anims/resting_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.resting_lookat_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{00E4AFA4918DEE88}gebsanimals/data/fauna/chimp/anims/resting_lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast" {
+   Resource "{C3C1F9F8F3099E60}gebsanimals/data/fauna/chimp/anims/run_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast_attacking" {
+   Resource "{BB022665A7DBD2E0}gebsanimals/data/fauna/chimp/anims/run_fast_attacking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_fast_attacking_intimidate" {
+   Resource "{ACC46E47F3721F4C}gebsanimals/data/fauna/chimp/anims/run_fast_attacking_intimidate.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow" {
+   Resource "{C875C1094068AAF8}gebsanimals/data/fauna/chimp/anims/run_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow_attacking" {
+   Resource "{849FA001DDD23745}gebsanimals/data/fauna/chimp/anims/run_slow_attacking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow_attacking_intimidate" {
+   Resource "{67F58C496768F57E}gebsanimals/data/fauna/chimp/anims/run_slow_attacking_intimidate.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow_turn_L144" {
+   Resource "{F053E5E85131DDF0}gebsanimals/data/fauna/chimp/anims/run_slow_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_slow_turn_R144" {
+   Resource "{760B59EC04A76460}gebsanimals/data/fauna/chimp/anims/run_slow_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_attacking" {
+   Resource "{E84852E2962A1FCF}gebsanimals/data/fauna/chimp/anims/stand_attacking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_attacking_2" {
+   Resource "{35CC1BF247CCDC0F}gebsanimals/data/fauna/chimp/anims/stand_attacking_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing" {
+   Resource "{13BCA4052A293648}gebsanimals/data/fauna/chimp/anims/stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_resting" {
+   Resource "{9D6C7FC57E2FBAF3}gebsanimals/data/fauna/chimp/anims/stand_grazing_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous" {
+   Resource "{C09EBDD254912A6F}gebsanimals/data/fauna/chimp/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_2_stand_nervous_slow" {
+   Resource "{C09EBDD254912A6F}gebsanimals/data/fauna/chimp/anims/stand_grazing_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_1" {
+   Resource "{E53631FB9E726BE1}gebsanimals/data/fauna/chimp/anims/stand_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_2" {
+   Resource "{2E79ECFF1D44C63D}gebsanimals/data/fauna/chimp/anims/stand_grazing_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_grazing_idle_3" {
+   Resource "{C016E643D5481559}gebsanimals/data/fauna/chimp/anims/stand_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{2606DA1009E670BB}gebsanimals/data/fauna/chimp/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_resting" {
+   Resource "{73BF802D10B79BAD}gebsanimals/data/fauna/chimp/anims/stand_nervous_2_resting.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_grazing" {
+   Resource "{5FB986EF5CBE0A75}gebsanimals/data/fauna/chimp/anims/stand_nervous_2_stand_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_nervous_twolegs" {
+   Resource "{3BECAE357EB43718}gebsanimals/data/fauna/chimp/anims/stand_nervous_2_stand_nervous_twolegs.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_nervous_twolegs_L72" {
+   Resource "{C85F73627B71C59C}gebsanimals/data/fauna/chimp/anims/stand_nervous_2_stand_nervous_twolegs_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_nervous_twolegs_R72" {
+   Resource "{A61C818604C0E98A}gebsanimals/data/fauna/chimp/anims/stand_nervous_2_stand_nervous_twolegs_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_ADDbleat_1" {
+   Resource "{96161B2DC6D60BD1}gebsanimals/data/fauna/chimp/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_ADDbleat_2" {
+   Resource "{96161B2DC6D60BD1}gebsanimals/data/fauna/chimp/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_1" {
+   Resource "{14B0924ED6E98FE7}gebsanimals/data/fauna/chimp/anims/stand_nervous_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_2" {
+   Resource "{65E35BFD60882011}gebsanimals/data/fauna/chimp/anims/stand_nervous_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle_3" {
+   Resource "{0146AB6E2C078866}gebsanimals/data/fauna/chimp/anims/stand_nervous_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_ontwolegs" {
+   Resource "{8AF4421A48FBB26F}gebsanimals/data/fauna/chimp/anims/stand_nervous_ontwolegs.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_2_stand_nervous" {
+   Resource "{95950C0DDF951E38}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_idle_1" {
+   Resource "{AA0FE33FCAD9DD5E}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_idle_2" {
+   Resource "{9BC520941E4003CE}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_idle_3" {
+   Resource "{46FC9E0B4BC202E9}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_roar_1" {
+   Resource "{1C3A2AAE89571489}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_roar_2" {
+   Resource "{F4F5F53B4A522456}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_roar_3" {
+   Resource "{ABA028CDD82F47EB}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_roar_4" {
+   Resource "{2646FA56C24097F1}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_roar_5" {
+   Resource "{47B31D714903F57E}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_5.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_turn_L72" {
+   Resource "{5C0C7A5916C4907D}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_turn_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_twolegs_turn_R72" {
+   Resource "{840194BF79B1E9A9}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_turn_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_fast" {
+   Resource "{0E232F05F47DF12B}gebsanimals/data/fauna/chimp/anims/trot_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.trot_slow" {
+   Resource "{812F2853D51FB59B}gebsanimals/data/fauna/chimp/anims/trot_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_L144" {
+   Resource "{4DD924BCD066B33B}gebsanimals/data/fauna/chimp/anims/turn_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.turn_run_R144" {
+   Resource "{18E6279FA5CCD577}gebsanimals/data/fauna/chimp/anims/turn_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast" {
+   Resource "{0ED44E5DDDCA1392}gebsanimals/data/fauna/chimp/anims/walk_fast.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_attacking" {
+   Resource "{19CE5E5155756B73}gebsanimals/data/fauna/chimp/anims/walk_fast_attacking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_attacking_intimidate" {
+   Resource "{86088B67E773CC29}gebsanimals/data/fauna/chimp/anims/walk_fast_attacking_intimidate.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_fast_lookat" {
+   Resource "{743B2782879F0834}gebsanimals/data/fauna/chimp/anims/walk_fast_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing" {
+   Resource "{4DBB860680DDDB07}gebsanimals/data/fauna/chimp/anims/walk_grazing.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_1" {
+   Resource "{220BD8C030ABD7DB}gebsanimals/data/fauna/chimp/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_2" {
+   Resource "{220BD8C030ABD7DB}gebsanimals/data/fauna/chimp/anims/walk_grazing_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_idle_3" {
+   Resource "{595A14F2DED6FB2E}gebsanimals/data/fauna/chimp/anims/walk_grazing_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat" {
+   Resource "{DDE3E3B2FEB0B831}gebsanimals/data/fauna/chimp/anims/walk_grazing_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_lookat_2_stand_nervous" {
+   Resource "{21B7CAEBD339A4AE}gebsanimals/data/fauna/chimp/anims/walk_grazing_lookat_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144" {
+   Resource "{3644464F451EEE91}gebsanimals/data/fauna/chimp/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L144_lookat" {
+   Resource "{0867404980E2E933}gebsanimals/data/fauna/chimp/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72" {
+   Resource "{3644464F451EEE91}gebsanimals/data/fauna/chimp/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_L72_lookat" {
+   Resource "{0867404980E2E933}gebsanimals/data/fauna/chimp/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144" {
+   Resource "{3644464F451EEE91}gebsanimals/data/fauna/chimp/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R144_lookat" {
+   Resource "{0867404980E2E933}gebsanimals/data/fauna/chimp/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72" {
+   Resource "{3644464F451EEE91}gebsanimals/data/fauna/chimp/anims/walk_grazing_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_grazing_turn_R72_lookat" {
+   Resource "{0867404980E2E933}gebsanimals/data/fauna/chimp/anims/walk_grazing_turn_l144_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_lookat_ADD_LD_FD_RD_LZ_FZ_RZ_LU_FU_RU" {
+   Resource "{96161B2DC6D60BD1}gebsanimals/data/fauna/chimp/anims/lookat_ld_fd_rd_lz_fz_rz_lu_fu_ru.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_opt_lookat" {
+   Resource "{C7442DF154D9CA01}gebsanimals/data/fauna/chimp/anims/walk_opt_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_optimal" {
+   Resource "{C7442DF154D9CA01}gebsanimals/data/fauna/chimp/anims/walk_opt_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow" {
+   Resource "{8987EE16F4D3640D}gebsanimals/data/fauna/chimp/anims/walk_slow.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_attacking" {
+   Resource "{20D291873063B340}gebsanimals/data/fauna/chimp/anims/walk_slow_attacking.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_attacking_L120" {
+   Resource "{617CE07C23A81729}gebsanimals/data/fauna/chimp/anims/walk_slow_attacking_l120.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_attacking_R120" {
+   Resource "{D375BDDC1601D0EF}gebsanimals/data/fauna/chimp/anims/walk_slow_attacking_r120.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_attacking_intimidate" {
+   Resource "{237BF87C560ECD21}gebsanimals/data/fauna/chimp/anims/walk_slow_attacking_intimidate.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_slow_lookat" {
+   Resource "{B3CAD86CD108CDE8}gebsanimals/data/fauna/chimp/anims/walk_slow_lookat.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_L" {
+   Resource "{B7CC1C48801AC067}gebsanimals/data/fauna/chimp/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_low_speed.Hit_R" {
+   Resource "{92BE0319E6E4DEA0}gebsanimals/data/fauna/chimp/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_L" {
+   Resource "{B7CC1C48801AC067}gebsanimals/data/fauna/chimp/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_run.Hit_R" {
+   Resource "{92BE0319E6E4DEA0}gebsanimals/data/fauna/chimp/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_L" {
+   Resource "{B7CC1C48801AC067}gebsanimals/data/fauna/chimp/anims/hits_hit_low_speed_hit_l.anm"
+  }
+  AnimSetInstanceSource_Line "Hits.Hit_stand.Hit_R" {
+   Resource "{92BE0319E6E4DEA0}gebsanimals/data/fauna/chimp/anims/hits_hit_low_speed_hit_r.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_1" {
+   Resource "{756B3A6389AE0763}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_1.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_1_alt2" {
+   Resource "{3D7239EF0925274F}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_1_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_1_alt3" {
+   Resource "{89856038C29B7B2E}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_1_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_2" {
+   Resource "{26646A1ADCFE3FE0}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_2_alt2" {
+   Resource "{E415FDE3D264E565}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_2_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_2_alt3" {
+   Resource "{CB3CAE661DB1CFB1}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_2_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_3" {
+   Resource "{39976ED4D775492C}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_3_alt2" {
+   Resource "{13BFCA50FAB24ACF}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_3_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_3_alt3" {
+   Resource "{211B3528048D251C}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_3_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_4" {
+   Resource "{A0B52A9C12AF3FD9}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_4.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_4_alt2" {
+   Resource "{FFD1D069F7F1F62C}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_4_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_4_alt3" {
+   Resource "{DB9836F6524AEF80}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_4_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_5" {
+   Resource "{E59DAC4B884578AB}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_5.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_5_alt2" {
+   Resource "{3D3BB7EA32BAEC5C}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_5_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsFourLegs.stand_nervous_roar_5_alt3" {
+   Resource "{F6516A064CC4D632}gebsanimals/data/fauna/chimp/anims/roars_roarsfourlegs_stand_nervous_roar_5_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsRun.stand_nervous_roar_3" {
+   Resource "{5FB1E29E9BE9A4F4}gebsanimals/data/fauna/chimp/anims/roars_roarsrun_stand_nervous_roar_3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsRun.stand_nervous_roar_3_alt2" {
+   Resource "{EDBBF153E73101D2}gebsanimals/data/fauna/chimp/anims/roars_roarsrun_stand_nervous_roar_3_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsRun.stand_nervous_roar_3_alt3" {
+   Resource "{44BD68D693A760B1}gebsanimals/data/fauna/chimp/anims/roars_roarsrun_stand_nervous_roar_3_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_1" {
+   Resource "{1C3A2AAE89571489}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_1.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_1_alt2" {
+   Resource "{6A90112E148CA830}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_1_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_1_alt3" {
+   Resource "{0D613DA5F405C82C}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_1_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_2" {
+   Resource "{F4F5F53B4A522456}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_2_alt2" {
+   Resource "{D042EA6A271D08DC}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_2_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_2_alt3" {
+   Resource "{ABAD923A4B6B1FF9}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_2_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_3" {
+   Resource "{ABA028CDD82F47EB}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_3_alt2" {
+   Resource "{8F43736917A372E3}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_3_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_3_alt3" {
+   Resource "{7ECA7686B4EC381F}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_3_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_4" {
+   Resource "{2646FA56C24097F1}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_4.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_4_alt2" {
+   Resource "{73CAB8B57C3E0214}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_4_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_4_alt3" {
+   Resource "{8E5A20704CD18A63}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_4_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_5" {
+   Resource "{47B31D714903F57E}gebsanimals/data/fauna/chimp/anims/stand_nervous_twolegs_roar_5.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_5_alt2" {
+   Resource "{3333BE91E5983844}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_5_alt2.anm"
+  }
+  AnimSetInstanceSource_Line "Roars.RoarsTwoLegs.stand_nervous_roar_5_alt3" {
+   Resource "{864003017E4B0110}gebsanimals/data/fauna/chimp/anims/roars_roarstwolegs_stand_nervous_roar_5_alt3.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_F" {
+   Resource "{6CA53B6C2E6198B8}gebsanimals/data/fauna/chimp/anims/startturns_resting_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L144" {
+   Resource "{8772DC452F8A769E}gebsanimals/data/fauna/chimp/anims/startturns_resting_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_L72" {
+   Resource "{7CD402DE1029DDE0}gebsanimals/data/fauna/chimp/anims/startturns_resting_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R144" {
+   Resource "{658FF6DDB1DFF816}gebsanimals/data/fauna/chimp/anims/startturns_resting_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.resting_2_run.Start_R72" {
+   Resource "{6DA93D82EA58F39B}gebsanimals/data/fauna/chimp/anims/startturns_resting_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_F" {
+   Resource "{7A94D3BA9E89CCA0}gebsanimals/data/fauna/chimp/anims/startturns_stand_grazing_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L144" {
+   Resource "{D47C19167541B939}gebsanimals/data/fauna/chimp/anims/startturns_stand_grazing_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_L72" {
+   Resource "{9AF09E259F5288F2}gebsanimals/data/fauna/chimp/anims/startturns_stand_grazing_2_walk_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R144" {
+   Resource "{C5C6A1F3A52DC299}gebsanimals/data/fauna/chimp/anims/startturns_stand_grazing_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_grazing_2_walk.Start_R72" {
+   Resource "{C386C95F2D364BDF}gebsanimals/data/fauna/chimp/anims/startturns_stand_grazing_2_walk_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_F" {
+   Resource "{0D857B69568F02E2}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L144" {
+   Resource "{9F4E3DC620DFC6F5}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_L72" {
+   Resource "{ABF918977BF85CA8}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R144" {
+   Resource "{F21E12BD3E5565E1}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run.Start_R72" {
+   Resource "{C814D67CD234F394}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run_attack.Start_F" {
+   Resource "{6AC48C6AD02659E2}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_attack_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run_attack.Start_L144" {
+   Resource "{8DABB304D643EBB8}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_attack_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run_attack.Start_L72" {
+   Resource "{46DAAA86263FD2FE}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_attack_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run_attack.Start_R144" {
+   Resource "{0B4C21F91678D9B5}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_attack_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_run_attack.Start_R72" {
+   Resource "{C96D67B559769E1A}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_run_attack_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_F" {
+   Resource "{0AFF938DEAB3F10B}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L144" {
+   Resource "{044A73BF1A2189BB}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_L72" {
+   Resource "{044A73BF1A2189BB}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R144" {
+   Resource "{008204BD24A8665F}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk.Start_R72" {
+   Resource "{008204BD24A8665F}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_attack.Start_F" {
+   Resource "{981A364514E698B3}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_attack_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_attack.Start_L144" {
+   Resource "{BE27754CF0F062C5}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_attack_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_attack.Start_L72" {
+   Resource "{43FD680572DA4135}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_attack_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_attack.Start_R144" {
+   Resource "{1DCB74F0E5E2D638}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_attack_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_attack.Start_R72" {
+   Resource "{C49C59A20485D0A8}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_attack_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_F" {
+   Resource "{0AFF938DEAB3F10B}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L144" {
+   Resource "{044A73BF1A2189BB}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_start_l144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_L72" {
+   Resource "{AE61B97FCC7AD8DA}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_lookat_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R144" {
+   Resource "{008204BD24A8665F}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_start_r144.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_nervous_2_walk_lookat.Start_R72" {
+   Resource "{2C7405EB720CE758}gebsanimals/data/fauna/chimp/anims/startturns_stand_nervous_2_walk_lookat_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_two_legs_run.Start_F" {
+   Resource "{F0386F0A4BD055D2}gebsanimals/data/fauna/chimp/anims/startturns_stand_two_legs_run_start_f.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_two_legs_run.Start_L72" {
+   Resource "{4BCAB7C48E9FE29C}gebsanimals/data/fauna/chimp/anims/startturns_stand_two_legs_run_start_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StartTurns.stand_two_legs_run.Start_R72" {
+   Resource "{AD8AE2A5A256DB94}gebsanimals/data/fauna/chimp/anims/startturns_stand_two_legs_run_start_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_F" {
+   Resource "{5F76479294E84369}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_grazing_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_L72" {
+   Resource "{3880ED902CF958F1}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_grazing_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_grazing.stop_walk_R72" {
+   Resource "{34C5EC2FF59ED20A}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_grazing_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_F" {
+   Resource "{3A70C508C1959850}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_L72" {
+   Resource "{DF8FE2D1000D63F6}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.2_stand_nervous.stop_walk_R72" {
+   Resource "{6535E5F0101772EF}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_nervous_stop_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_F" {
+   Resource "{3A70C508C1959850}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_nervous_stop_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_L72" {
+   Resource "{DF8FE2D1000D63F6}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_nervous_stop_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "StopTurns.walk_lookat_2_stand_nervous.stop_walk_R72" {
+   Resource "{6535E5F0101772EF}gebsanimals/data/fauna/chimp/anims/stopturns_2_stand_nervous_stop_walk_r72.anm"
+  }
+ }
+}

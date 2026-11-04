@@ -1,3 +1,5 @@
+// The turkeys' calls and body sounds (both birds' sets); written by tools/turkey/make_sounds.py (sources
+// and credits there, in tools/turkey/source/SOURCES.md and in the README).
 class CfgPatches
 {
 	class gebsanimals_sounds_turkey
@@ -7,819 +9,175 @@ class CfgPatches
 		requiredVersion=0.1;
 		requiredAddons[]=
 		{
-			"DZ_Data"
+			"DZ_Data",
+			"DZ_Sounds_Effects"
 		};
 	};
 };
-class CfgSoundSets
-{	
-	class baseAnimal_SoundSet;
-	class TurkeyChick_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyChick_SoundShader"
-		};
-	};
-	class TurkeyCluck_A_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_A_SoundShader"
-		};
-	};
-	class TurkeyCluck_A_High_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_A_High_SoundShader"
-		};
-	};
-	class TurkeyCluck_B_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_B_SoundShader"
-		};
-	};
-	class TurkeyCluck_B_High_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_B_High_SoundShader"
-		};
-	};
-	class TurkeyCluck_C_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_C_SoundShader"
-		};
-	};
-	class TurkeyCluck_C_High_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_C_High_SoundShader"
-		};
-	};
-	class TurkeyCluck_D_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_D_SoundShader"
-		};
-	};
-	class TurkeyCluck_D_High_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_D_High_SoundShader"
-		};
-	};
-	class TurkeyCluck_E_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_E_SoundShader"
-		};
-	};
-	class TurkeyCluck_E_High_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_E_High_SoundShader"
-		};
-	};
-	class TurkeyCluck_X_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_X_SoundShader"
-		};
-	};
-	class TurkeyCluck_Silky_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_Silky_SoundShader"
-		};
-	};
-	class TurkeyCluck_Silky_High_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCluck_Silky_High_SoundShader"
-		};
-	};
-	class TurkeyCrow_A_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCrow_A_SoundShader"
-		};
-	};
-	class TurkeyCrow_B_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCrow_B_SoundShader"
-		};
-	};
-	class TurkeyCrow_C_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCrow_C_SoundShader"
-		};
-	};
-	class TurkeyCrow_D_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCrow_D_SoundShader"
-		};
-	};
-	class TurkeyCrow_E_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCrow_E_SoundShader"
-		};
-	};
-	class TurkeyCrow_F_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCrow_F_SoundShader"
-		};
-	};
-	class TurkeyCrow_G_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyCrow_G_SoundShader"
-		};
-	};
-	class TurkeyScream_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"TurkeyScream_SoundShader"
-		};
-	};
-
-		class BirdFlapping_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"BirdFlapping_SoundShader"
-		};
-	};
-	class BirdFlapping_short_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"BirdFlapping_short_SoundShader"
-		};
-	};
-	class BirdFlapping_mid_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"BirdFlapping_mid_SoundShader"
-		};
-	};
-	class BirdFlapping_long_SoundSet: baseAnimal_SoundSet
-	{
-		soundShaders[]=
-		{
-			"BirdFlapping_long_SoundShader"
-		};
-	};
-};
-
-
-
 class CfgSoundShaders
 {
-	class TurkeyChick_SoundShader
+	class geb_Turkey_Gobble_SoundShader
 	{
 		samples[]=
 		{
-			
-			{
-				"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
+			{"gebsanimals\data\fauna\turkey\sounds\gobble_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\gobble_1",1},
+			{"gebsanimals\data\fauna\turkey\sounds\gobble_2",1},
+			{"gebsanimals\data\fauna\turkey\sounds\gobble_3",1},
+			{"gebsanimals\data\fauna\turkey\sounds\gobble_4",1},
+			{"gebsanimals\data\fauna\turkey\sounds\gobble_5",1},
+			{"gebsanimals\data\fauna\turkey\sounds\gobble_6",1},
+			{"gebsanimals\data\fauna\turkey\sounds\gobble_7",1}
 		};
-		volume=0.56234133;
+		volume=1.0833;
+		range=140;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Turkey_Drum_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\turkey\sounds\drum_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\drum_1",1},
+			{"gebsanimals\data\fauna\turkey\sounds\spit_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\spit_1",1}
+		};
+		volume=0.411;
+		range=25;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Turkey_Putt_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\turkey\sounds\putt_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\putt_1",1},
+			{"gebsanimals\data\fauna\turkey\sounds\putt_2",1},
+			{"gebsanimals\data\fauna\turkey\sounds\putt_3",1},
+			{"gebsanimals\data\fauna\turkey\sounds\putt_4",1},
+			{"gebsanimals\data\fauna\turkey\sounds\putt_5",1},
+			{"gebsanimals\data\fauna\turkey\sounds\putt_6",1},
+			{"gebsanimals\data\fauna\turkey\sounds\putt_7",1}
+		};
+		volume=1.4183;
 		range=60;
 		rangeCurve="defaultAnimalAttenuationCurve";
 	};
-	class TurkeyCluck_A_SoundShader
+	class geb_Turkey_Cluck_SoundShader
 	{
 		samples[]=
 		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
+			{"gebsanimals\data\fauna\turkey\sounds\cluck_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\cluck_1",1},
+			{"gebsanimals\data\fauna\turkey\sounds\cluck_2",1}
 		};
-		volume=0.56234133;
+		volume=0.3885;
+		range=35;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Turkey_Purr_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\turkey\sounds\purr_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\purr_1",1},
+			{"gebsanimals\data\fauna\turkey\sounds\purr_2",1}
+		};
+		volume=0.3412;
+		range=15;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Turkey_Flap_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\turkey\sounds\flapburst_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\flapburst_1",1},
+			{"gebsanimals\data\fauna\turkey\sounds\flapburst_2",1}
+		};
+		volume=0.3003;
+		range=40;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Turkey_Takeoff_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\turkey\sounds\takeoff_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\takeoff_1",1}
+		};
+		volume=0.369;
 		range=60;
 		rangeCurve="defaultAnimalAttenuationCurve";
 	};
-	class TurkeyCluck_A_High_SoundShader
+	class geb_Turkey_Dust_SoundShader
 	{
 		samples[]=
 		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
+			{"gebsanimals\data\fauna\turkey\sounds\dust_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\dust_1",1}
 		};
-		volume=0.56234133;
-		range=60;
+		volume=0.3827;
+		range=15;
 		rangeCurve="defaultAnimalAttenuationCurve";
 	};
-	class TurkeyCluck_B_SoundShader
+	class geb_Turkey_Yelp_SoundShader
 	{
 		samples[]=
 		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
+			{"gebsanimals\data\fauna\turkey\sounds\yelp_0",1},
+			{"gebsanimals\data\fauna\turkey\sounds\yelp_1",1},
+			{"gebsanimals\data\fauna\turkey\sounds\yelp_2",1}
 		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_B_High_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-			
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_C_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_C_High_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-				"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-			"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_D_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_D_High_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_E_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_E_High_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_X_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_Silky_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.3548134;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCluck_Silky_High_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.3548134;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCrow_A_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCrow_B_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCrow_C_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCrow_D_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCrow_E_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCrow_F_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyCrow_G_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-	class TurkeyScream_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			},
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=0.56234133;
-		range=60;
-		rangeCurve="defaultAnimalAttenuationCurve";
-	};
-
-	class TurkeyCrowX1_SoundShader
-	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=2.2387211;
+		volume=0.5778;
 		range=80;
 		rangeCurve="defaultAnimalAttenuationCurve";
 	};
-	class TurkeyCrowX1_tailDistant_SoundShader
+};
+class CfgSoundSets
+{
+	class geb_Turkey_base_SoundSet
 	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume=3.9810717;
-		range=400;
-		rangeCurve[]=
-		{
-			{0,0},
-			{300,0.1},
-			{350,0.5},
-			{400,1}
-		};
+		sound3DProcessingType="animal3DProcessingType";
+		volumeCurve="animalAttenuationCurve";
+		spatial="true";
+		doppler="false";
+		loop="false";
 	};
-	class TurkeyCrowX1_TailForest_SoundShader
+	class geb_Turkey_Gobble_SoundSet: geb_Turkey_base_SoundSet
 	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume="(1-interior/1.4)*forest/3";
-		range=360;
-		rangeCurve[]=
-		{
-			{0,0},
-			{80,0.30000001},
-			{100,0.60000002},
-			{150,1},
-			{360,1}
-		};
+		soundShaders[]={"geb_Turkey_Gobble_SoundShader"};
 	};
-	class TurkeyCrowX1_tailHouses_SoundShader
+	class geb_Turkey_Drum_SoundSet: geb_Turkey_base_SoundSet
 	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume="(1-interior/1.4)*houses/3";
-		range=360;
-		rangeCurve[]=
-		{
-			{0,0},
-			{80,0.30000001},
-			{100,0.60000002},
-			{150,1},
-			{360,1}
-		};
+		soundShaders[]={"geb_Turkey_Drum_SoundShader"};
 	};
-	class TurkeyCrowX1_tailInterior_SoundShader
+	class geb_Turkey_Putt_SoundSet: geb_Turkey_base_SoundSet
 	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume="interior";
-		range=15;
-		rangeCurve[]=
-		{
-			{0,1},
-			{8,0.40000001},
-			{10,0.2},
-			{15,0}
-		};
+		soundShaders[]={"geb_Turkey_Putt_SoundShader"};
 	};
-	class TurkeyCrowX1_tailMeadows_SoundShader
+	class geb_Turkey_Cluck_SoundSet: geb_Turkey_base_SoundSet
 	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume="(1-interior/1.4)*(meadows/2 max sea/2)/3";
-		range=360;
-		rangeCurve[]=
-		{
-			{0,0},
-			{80,0.30000001},
-			{100,0.60000002},
-			{150,1},
-			{360,1}
-		};
+		soundShaders[]={"geb_Turkey_Cluck_SoundShader"};
 	};
-	class TurkeyCrowX1_tailTrees_SoundShader
+	class geb_Turkey_Purr_SoundSet: geb_Turkey_base_SoundSet
 	{
-		samples[]=
-		{
-			
-			{
-"gebsanimals\data\fauna\turkey\sounds\gobble",
-				1
-			}
-		};
-		volume="(1-interior/1.4)*trees/3";
-		range=360;
-		rangeCurve[]=
-		{
-			{0,0},
-			{80,0.30000001},
-			{100,0.60000002},
-			{150,1},
-			{360,1}
-		};
+		soundShaders[]={"geb_Turkey_Purr_SoundShader"};
+	};
+	class geb_Turkey_Flap_SoundSet: geb_Turkey_base_SoundSet
+	{
+		soundShaders[]={"geb_Turkey_Flap_SoundShader"};
+	};
+	class geb_Turkey_Takeoff_SoundSet: geb_Turkey_base_SoundSet
+	{
+		soundShaders[]={"geb_Turkey_Takeoff_SoundShader"};
+	};
+	class geb_Turkey_Dust_SoundSet: geb_Turkey_base_SoundSet
+	{
+		soundShaders[]={"geb_Turkey_Dust_SoundShader"};
+	};
+	class geb_Turkey_Yelp_SoundSet: geb_Turkey_base_SoundSet
+	{
+		soundShaders[]={"geb_Turkey_Yelp_SoundShader"};
 	};
 };

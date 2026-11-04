@@ -30,24 +30,42 @@ class CfgMods
 		// Without this the engine looks for gebsanimals/Anims/cfg/skeletons.anim.xml
 		// and logs "ANIMATION (E): Can't load ..." on every start; point it at vanilla's.
 		skeletonDefinitions="DZ/anims/cfg/skeletons.anim.xml";
-		credits="DayZ Modding Community";
+		credits="Geb";
 		author="Geb";
 		authorID="0";
-		version="2.0.0";
+		version="2.0.1";
 		extra=0;
 		type="mod";
 		dependencies[]=
 		{
-			"World"
+			"Game",
+			"World",
+			"Mission"
 		};
 		class defs
 		{
+			class gameScriptModule
+			{
+				value="";
+				files[]=
+				{
+					"gebsanimals/scripts/3_game"
+				};
+			};
 			class worldScriptModule
 			{
 				value="";
 				files[]=
 				{
-					"gebsanimals/scripts"
+					"gebsanimals/scripts/4_world"
+				};
+			};
+			class missionScriptModule
+			{
+				value="";
+				files[]=
+				{
+					"gebsanimals/scripts/5_mission"
 				};
 			};
 		};

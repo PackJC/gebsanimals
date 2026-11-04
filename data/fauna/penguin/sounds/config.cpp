@@ -1,3 +1,5 @@
+// The penguin's voice and body sounds; written by tools/penguin/make_sounds.py (sources and credits
+// there and in the README).
 class CfgPatches
 {
 	class gebsanimals_sounds_penguin
@@ -7,202 +9,117 @@ class CfgPatches
 		requiredVersion=0.1;
 		requiredAddons[]=
 		{
-			"DZ_Data"
+			"DZ_Data",
+			"DZ_Sounds_Effects"
 		};
+	};
+};
+class CfgSoundShaders
+{
+	class geb_Penguin_Call_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\penguin\sounds\call_0",1},
+			{"gebsanimals\data\fauna\penguin\sounds\call_1",1},
+			{"gebsanimals\data\fauna\penguin\sounds\call_2",1}
+		};
+		volume=0.6217;
+		range=140;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Penguin_Grunt_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\penguin\sounds\grunt_0",1},
+			{"gebsanimals\data\fauna\penguin\sounds\grunt_1",1},
+			{"gebsanimals\data\fauna\penguin\sounds\grunt_2",1},
+			{"gebsanimals\data\fauna\penguin\sounds\grunt_3",1}
+		};
+		volume=0.3915;
+		range=60;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Penguin_Death_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\penguin\sounds\death_0",1},
+			{"gebsanimals\data\fauna\penguin\sounds\death_1",1}
+		};
+		volume=0.5862;
+		range=80;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Penguin_Flap_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\penguin\sounds\flap_0",1},
+			{"gebsanimals\data\fauna\penguin\sounds\flap_1",1}
+		};
+		volume=0.2518;
+		range=35;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Penguin_Bite_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\penguin\sounds\bite_0",1},
+			{"gebsanimals\data\fauna\penguin\sounds\bite_1",1},
+			{"gebsanimals\data\fauna\penguin\sounds\bite_2",1}
+		};
+		volume=0.6255;
+		range=15;
+		rangeCurve="defaultAnimalAttenuationCurve";
+	};
+	class geb_Penguin_Slide_SoundShader
+	{
+		samples[]=
+		{
+			{"gebsanimals\data\fauna\penguin\sounds\slide_0",1},
+			{"gebsanimals\data\fauna\penguin\sounds\slide_1",1},
+			{"gebsanimals\data\fauna\penguin\sounds\slide_2",1}
+		};
+		volume=0.4494;
+		range=30;
+		rangeCurve="defaultAnimalAttenuationCurve";
 	};
 };
 class CfgSoundSets
 {
-	class penguin_Calm_soundset
+	class geb_Penguin_base_SoundSet
 	{
-		soundShaders[]=
-		{
-			"penguin_OnHit"
-		};
-		sound3DProcessingType="infected3DProcessingType";
-		volumeCurve="infectedAttenuationCurve";
-		spatial=1;
-		doppler=0;
-		loop=0;
+		sound3DProcessingType="animal3DProcessingType";
+		volumeCurve="animalAttenuationCurve";
+		spatial="true";
+		doppler="false";
+		loop="false";
 	};
-
-	class penguin_Attack_soundset
+	class geb_Penguin_Call_SoundSet: geb_Penguin_base_SoundSet
 	{
-		soundShaders[] =
-		{
-			"penguin_Attack"
-		};
-		sound3DProcessingType = "infected3DProcessingType";
-		volumeCurve = "infectedAttenuationCurve";
-		spatial = 1;
-		doppler = 0;
-		loop = 0;
+		soundShaders[]={"geb_Penguin_Call_SoundShader"};
 	};
-	class penguin_Agr_soundset
+	class geb_Penguin_Grunt_SoundSet: geb_Penguin_base_SoundSet
 	{
-		soundShaders[] =
-		{
-			"penguin_Agr"
-		};
-		sound3DProcessingType = "infected3DProcessingType";
-		volumeCurve = "infectedAttenuationCurve";
-		spatial = 1;
-		doppler = 0;
-		loop = 0;
+		soundShaders[]={"geb_Penguin_Grunt_SoundShader"};
 	};
-	class penguin_Soundset
+	class geb_Penguin_Death_SoundSet: geb_Penguin_base_SoundSet
 	{
-		soundShaders[] =
-		{
-			"penguin_Run"
-		};
-		sound3DProcessingType = "infected3DProcessingType";
-		volumeCurve = "infectedAttenuationCurve";
-		spatial = 1;
-		doppler = 0;
-		loop = 0;
+		soundShaders[]={"geb_Penguin_Death_SoundShader"};
 	};
-	class penguin_Onhit_soundset
+	class geb_Penguin_Flap_SoundSet: geb_Penguin_base_SoundSet
 	{
-		soundShaders[] =
-		{
-			"penguin_OnHit"
-		};
-		sound3DProcessingType = "infected3DProcessingType";
-		volumeCurve = "infectedAttenuationCurve";
-		spatial = 1;
-		doppler = 0;
-		loop = 0;
+		soundShaders[]={"geb_Penguin_Flap_SoundShader"};
 	};
-};
-
-class CfgSoundShaders
-{
-	class penguin_Attack
+	class geb_Penguin_Bite_SoundSet: geb_Penguin_base_SoundSet
 	{
-		samples[]=
-		{
-			
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			}
-		};
-		volume=0.30000001;
-		range=44;
+		soundShaders[]={"geb_Penguin_Bite_SoundShader"};
 	};
-	class penguin_Onhit
+	class geb_Penguin_Slide_SoundSet: geb_Penguin_base_SoundSet
 	{
-		samples[]=
-		{
-			
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-			
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-			
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-			
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			}
-		};
-		volume=0.2;
-		range=44;
-	};
-
-
-	class penguin_Agr
-	{
-		samples[] =
-		{
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			}
-		};
-		volume = 1.4400001;
-		range = 120;
-	};
-	class penguin_Calm
-	{
-		samples[] =
-		{
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			}
-		};
-		volume = 0.40000001;
-		range = 65;
-	};
-	class penguin_Run
-	{
-		samples[] =
-		{
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			},
-
-			{
-				"gebsanimals\data\fauna\penguin\sounds\penguin1",
-				0.80000001
-			}
-		};
-		volume = 0.1;
-		range = 33;
+		soundShaders[]={"geb_Penguin_Slide_SoundShader"};
 	};
 };

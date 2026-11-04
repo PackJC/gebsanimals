@@ -1,0 +1,106 @@
+AnimSetInstanceSource {
+ Template "{9968FEA53DB3D19E}DZ/animals/animations/!graph_files/AmbientLife/AmbientLife.ast"
+ ParentTemplates {
+ }
+ Lines {
+  AnimSetInstanceSource_Line "Default.Normal.death" {
+   Resource "{837EF902F8BD8032}gebsanimals/data/fauna/penguin/anims/death.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.death_end" {
+   Resource "{F22C3D02E9A9D5F8}gebsanimals/data/fauna/penguin/anims/death_end.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H110_L350" {
+   Resource "{D44AD3B83C7EDF81}gebsanimals/data/fauna/penguin/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_run_H160_L350" {
+   Resource "{D44AD3B83C7EDF81}gebsanimals/data/fauna/penguin/anims/jump_run_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.jump_walk_H110_L350" {
+   Resource "{071C8433504C8D3A}gebsanimals/data/fauna/penguin/anims/jump_walk_h110_l350.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run" {
+   Resource "{4803BC4C9AFAB729}gebsanimals/data/fauna/penguin/anims/run.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_escape" {
+   Resource "{7AD39EDBDBD9B861}gebsanimals/data/fauna/penguin/anims/run_escape.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_L144" {
+   Resource "{F5059CFBFFE7A81F}gebsanimals/data/fauna/penguin/anims/run_turn_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.run_turn_R144" {
+   Resource "{6CC8409C0748B3F9}gebsanimals/data/fauna/penguin/anims/run_turn_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating" {
+   Resource "{03BF8EFAC837FBDB}gebsanimals/data/fauna/penguin/anims/stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_2_stand_nervous" {
+   Resource "{142CD31A8C15CBF6}gebsanimals/data/fauna/penguin/anims/stand_eating_2_stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_1" {
+   Resource "{26225F272CB91BA6}gebsanimals/data/fauna/penguin/anims/stand_eating_idle_1.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_2" {
+   Resource "{06B339DDBE6A2FCD}gebsanimals/data/fauna/penguin/anims/stand_eating_idle_2.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_3" {
+   Resource "{2F66578A7577D8A1}gebsanimals/data/fauna/penguin/anims/stand_eating_idle_3.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_eating_idle_4" {
+   Resource "{B14924DF9A91F193}gebsanimals/data/fauna/penguin/anims/stand_eating_idle_4.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous" {
+   Resource "{882A43CCFA43A157}gebsanimals/data/fauna/penguin/anims/stand_nervous.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_2_stand_eating" {
+   Resource "{76BF95546AF0AE34}gebsanimals/data/fauna/penguin/anims/stand_nervous_2_stand_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_idle" {
+   Resource "{7736C77326FBCB16}gebsanimals/data/fauna/penguin/anims/stand_nervous_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_left" {
+   Resource "{F1524414481F3C34}gebsanimals/data/fauna/penguin/anims/stand_nervous_left.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.stand_nervous_right" {
+   Resource "{1EC0FD9E0C654B38}gebsanimals/data/fauna/penguin/anims/stand_nervous_right.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_F" {
+   Resource "{EF239818F8E65123}gebsanimals/data/fauna/penguin/anims/start_run_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L144" {
+   Resource "{377FC0AD6405D8E8}gebsanimals/data/fauna/penguin/anims/start_run_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_L72" {
+   Resource "{5A4CA129FB248BBD}gebsanimals/data/fauna/penguin/anims/start_run_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R144" {
+   Resource "{9D4E70E6DAC325E7}gebsanimals/data/fauna/penguin/anims/start_run_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_run_R72" {
+   Resource "{428FC987F61140E7}gebsanimals/data/fauna/penguin/anims/start_run_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_F" {
+   Resource "{D3A52F3E8422669E}gebsanimals/data/fauna/penguin/anims/start_walk_f.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L144" {
+   Resource "{48EA8CBC49E69342}gebsanimals/data/fauna/penguin/anims/start_walk_l144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_L72" {
+   Resource "{6F17B64F99B3A63D}gebsanimals/data/fauna/penguin/anims/start_walk_l72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R144" {
+   Resource "{185A24763E0592C5}gebsanimals/data/fauna/penguin/anims/start_walk_r144.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.start_walk_R72" {
+   Resource "{AF7F0EEB2536E514}gebsanimals/data/fauna/penguin/anims/start_walk_r72.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk" {
+   Resource "{39AE8DBCA44A84C4}gebsanimals/data/fauna/penguin/anims/walk.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating" {
+   Resource "{64C9ED3F654391E8}gebsanimals/data/fauna/penguin/anims/walk_eating.anm"
+  }
+  AnimSetInstanceSource_Line "Default.Normal.walk_eating_idle_1" {
+   Resource "{E604F621BC7709DC}gebsanimals/data/fauna/penguin/anims/walk_eating_idle_1.anm"
+  }
+ }
+}
