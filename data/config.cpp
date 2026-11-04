@@ -2414,7 +2414,8 @@ class cfgVehicles
 	//Cow Skeleton
 	class geb_Elephant: Animal_BosTaurus
 	{
-		// its own skeleton and animations on the cow's AI (tools/elephant), true size; every body face is in camo
+		// its own skeleton and animations (tools/elephant) and its own AI, a copy of the cow's (data/fauna/elephant/
+		// config.cpp); true size; every body face is in camo
 		hiddenSelections[]=
 		{
 			"camo"
@@ -2432,7 +2433,7 @@ class cfgVehicles
 		model = "\gebsanimals\data\fauna\elephant\geb_elephant.p3d";
 		displayName="$STR_Elephant";
 		descriptionShort="$STR_ElephantDesc";
-		aiAgentTemplate="Herbivores_BosTaurus";
+		aiAgentTemplate="geb_Elephant";
 		injuryLevels[]={1,0.5,0.2,0};
 		class DamageSystem
 		{
@@ -2667,7 +2668,7 @@ class cfgVehicles
 			};
 		};
 		// its own skeleton and clips (geb_elephant.asi fills every slot of the cow's instance) on the cow's graph,
-		// so the cow's AI drives it; the skeleton is listed in Anims/cfg/skeletons.anim.xml (mod.cpp)
+		// so its own AI (a copy of the cow's) drives it; the skeleton is listed in Anims/cfg/skeletons.anim.xml (mod.cpp)
 		class enfanimsys
 		{
 			meshObject="gebsanimals\data\fauna\elephant\geb_elephant_skeleton.xob";
@@ -5327,7 +5328,8 @@ class cfgVehicles
 	//Cow Skeleton
 	class geb_Giraffe: AnimalBase
 	{
-		// its own skeleton and animations on the red deer's AI (tools/giraffe), true size; every body face is in camo
+		// its own skeleton and animations (tools/giraffe) and its own AI, a copy of the red deer's (data/fauna/giraffe/
+		// config.cpp); true size; every body face is in camo
 		hiddenSelections[]=
 		{
 			"camo"
@@ -5345,7 +5347,7 @@ class cfgVehicles
 		model = "\gebsanimals\data\fauna\giraffe\geb_giraffe.p3d";
 		displayName="$STR_Giraffe";
 		descriptionShort="$STR_GiraffeDesc";
-		aiAgentTemplate="Herbivores_CervusElaphus";
+		aiAgentTemplate="geb_Giraffe";
 		injuryLevels[]={1,0.5,0.2,0};
 		class DamageSystem
 		{
@@ -5574,7 +5576,7 @@ class cfgVehicles
 			};
 		};
 		// its own skeleton and clips (geb_giraffe.asi fills every slot of the red deer's instance) on the deer's
-		// graph, so the deer's AI drives it; the skeleton is listed in Anims/cfg/skeletons.anim.xml (mod.cpp)
+		// graph, so its own AI (a copy of the deer's) drives it; the skeleton is listed in Anims/cfg/skeletons.anim.xml (mod.cpp)
 		class enfanimsys
 		{
 			meshObject="gebsanimals\data\fauna\giraffe\geb_giraffe_skeleton.xob";

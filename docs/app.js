@@ -127,7 +127,8 @@
           h("dt", { text: "Classname" }), h("dd", {}, clsButton(a.cls))))
     ]);
     const animalCards = kind => {
-      const list = D.animals.filter(a => kind === "all" || a.kind === kind);
+      // the bears and the cheetah are mammals too (the stats count them so): Predators is the narrower filter
+      const list = D.animals.filter(a => kind === "all" || a.kind === kind || (kind === "Mammal" && a.kind === "Predator"));
       stagger($("#animal-grid"), list.map(a => h("button", { class: "card", type: "button", onclick: () => animalSheet(a), "aria-label": a.name + ", details" },
         h("div", { class: "pic" }, img(a.img, "")),
         h("div", { class: "info" },
@@ -260,16 +261,25 @@
 
   // ---- classnames
   const filter = $("#class-filter"), search = $("#class-search"), tbody = $("#class-body"), countEl = $("#class-count");
+  const copyList = $("#class-copy");
   if (tbody && D.classes) {
     [...new Set(D.classes.map(c => c[1]))].forEach(c => filter.add(new Option(c, c)));
+    let rows = D.classes;
     const table = () => {
       const q = search.value.trim().toLowerCase(), cat = filter.value;
-      const rows = D.classes.filter(([cls, c, name]) => (!cat || c === cat) && (!q || (cls + " " + name).toLowerCase().includes(q)));
+      rows = D.classes.filter(([cls, c, name]) => (!cat || c === cat) && (!q || (cls + " " + name).toLowerCase().includes(q)));
       tbody.replaceChildren(...rows.map(([cls, c, name]) => h("tr", {}, h("td", {}, clsButton(cls)), h("td", { text: name }), h("td", { text: c }))));
       countEl.textContent = rows.length + (rows.length === 1 ? " class" : " classes");
     };
     filter.addEventListener("change", table);
     search.addEventListener("input", table);
     table();
+    // the classnames shown (the whole list, or what the search and category leave), one per line
+    if (copyList) {
+      copyList.hidden = false;
+      copyList.addEventListener("click", () => {
+        if (rows.length) copy(rows.map(r => r[0]).join("\n"), rows.length + (rows.length === 1 ? " classname" : " classnames") + " copied");
+      });
+    }
   }
 })();

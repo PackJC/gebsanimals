@@ -1,0 +1,73 @@
+classname,category,name
+geb_Elephant,Animal,African Elephant
+geb_ElephantCow,Animal,African Elephant Cow
+geb_Bison,Animal,American Bison
+geb_Blackbear,Animal,American Black Bear
+geb_Camel,Animal,Bactrian Camel
+geb_SeaLion,Animal,California Sea Lion
+geb_SeaLionCow,Animal,California Sea Lion Cow
+geb_Cheetah,Animal,Cheetah
+geb_Chimp,Animal,Chimpanzee
+geb_Rabbit,Animal,Cottontail Rabbit
+geb_Penguin,Animal,Emperor Penguin
+geb_Pandabear,Animal,Giant Panda
+geb_Giraffe,Animal,Giraffe
+geb_Whale,Animal,Humpback Whale
+geb_Mallard,Animal,Mallard
+geb_MallardHen,Animal,Mallard Hen
+geb_Peacock,Animal,Peacock
+geb_Polarbear,Animal,Polar Bear
+geb_Racoon,Animal,Raccoon
+geb_Kangaroo,Animal,Red Kangaroo
+geb_KingCrabLive,Animal,Red King Crab
+geb_RiverBuffalo,Animal,River Buffalo
+geb_RiverBuffaloCow,Animal,River Buffalo Cow
+geb_SnowCrabLive,Animal,Snow Crab
+geb_Gazelle,Animal,Thomson's Gazelle
+geb_WaterBuffalo,Animal,Water Buffalo
+geb_WaterBuffaloCow,Animal,Water Buffalo Cow
+geb_Turkey,Animal,Wild Turkey
+geb_Female_Turkey,Animal,Wild Turkey Hen
+geb_BisonMeat,Meat,Bison Meat
+geb_CamelMeat,Meat,Camel Meat
+geb_CheetahMeat,Meat,Cheetah Meat
+geb_ChimpMeat,Meat,Chimpanzee Meat
+geb_ElephantMeat,Meat,Elephant Meat
+geb_GazelleMeat,Meat,Gazelle Meat
+geb_GiraffeMeat,Meat,Giraffe Meat
+geb_KangarooMeat,Meat,Kangaroo Meat
+geb_KingCrabLegMeat,Meat,King Crab Legs
+geb_MallardMeat,Meat,Mallard Breast
+geb_PeacockMeat,Meat,Peacock Breast
+geb_PenguinMeat,Meat,Penguin Meat
+geb_RabbitMeat,Meat,Rabbit Meat
+geb_RacoonMeat,Meat,Raccoon Meat
+geb_SeaLionMeat,Meat,Sea Lion Meat
+geb_SnowCrabLegMeat,Meat,Snow Crab Legs
+geb_TurkeyMeat,Meat,Turkey Meat
+geb_WaterBuffaloMeat,Meat,Water Buffalo Meat
+geb_WhaleBlubber,Meat,Whale Blubber
+geb_WhaleMeat,Meat,Whale Meat
+geb_BisonPelt,Pelt,Bison Robe
+geb_BlackbearPelt,Pelt,Black Bear Pelt
+geb_CamelPelt,Pelt,Camel Pelt
+geb_CheetahPelt,Pelt,Cheetah Pelt
+geb_ElephantPelt,Pelt,Elephant Hide
+geb_GazellePelt,Pelt,Gazelle Hide
+geb_PandabearPelt,Pelt,Giant Panda Pelt
+geb_GiraffePelt,Pelt,Giraffe Hide
+geb_KangarooPelt,Pelt,Kangaroo Hide
+geb_PolarbearPelt,Pelt,Polar Bear Pelt
+geb_RacoonPelt,Pelt,Raccoon Pelt
+geb_RiverBuffaloPelt,Pelt,River Buffalo Hide
+geb_SeaLionPelt,Pelt,Sea Lion Bull Hide
+geb_SeaLionCowPelt,Pelt,Sea Lion Cow Hide
+geb_WaterBuffaloPelt,Pelt,Water Buffalo Hide
+geb_ElephantTusk,Resource,Elephant Tusk
+geb_RacoonTail,Resource,Raccoon Tail
+geb_RiverBuffaloHorn,Resource,River Buffalo Horn
+geb_WaterBuffaloHorn,Resource,Water Buffalo Horn
+geb_Headdress_BlackBear,Clothing,Black Bear Headdress
+geb_Headdress_Panda,Clothing,Giant Panda Headdress
+geb_Headdress_PolarBear,Clothing,Polar Bear Headdress
+geb_RacoonSkinCap,Clothing,Raccoon Skin Cap

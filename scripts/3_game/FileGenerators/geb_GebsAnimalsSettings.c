@@ -1,7 +1,7 @@
 // Server settings for the animals Geb's Animals spawns by itself, near players: the mallards on ponds and rivers
 // (geb_MallardSpawner), the humpback whales offshore and now and then one stranded (geb_WhaleSpawner), and the crabs
-// on the beaches (geb_CrabSpawner). Every other animal comes through a vanilla event, set in the economy files
-// (geb_GebsAnimalsFiles).
+// on the beaches (geb_CrabSpawner). Every other animal comes through its own event and territory, set in the economy
+// files (geb_GebsAnimalsFiles).
 //
 // $profile:Gebs/gebsanimals-settings.json is written with the defaults on the first start. After that it is read on
 // every start and written back only when another version of the mod made it: the admin's values stay, a setting the

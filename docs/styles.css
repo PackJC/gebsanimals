@@ -193,6 +193,15 @@ b { font-weight: 600; }
 .search input:focus, .select select:focus { border-color: var(--link); background: var(--surface); }
 .search input::-webkit-search-cancel-button { cursor: pointer; }
 .count { color: var(--faint); font-size: 14px; }
+.dl-group { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.dl { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 42px; padding: 0 16px;
+  border: 1px solid var(--hair); border-radius: 999px; background: var(--tile); color: var(--text); font-size: 14px;
+  font-weight: 500; white-space: nowrap; cursor: pointer; transition: border-color .2s, background .2s; }
+.dl:hover { border-color: var(--link); background: var(--surface); text-decoration: none; }
+.dl:active { transform: scale(.97); }
+.dl[hidden] { display: none; }
+.dl svg { width: 15px; height: 15px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round;
+  stroke-linejoin: round; }
 
 /* --- Cards ----------------------------------------------------------------------------------------- */
 
@@ -274,7 +283,9 @@ b { font-weight: 600; }
 
 /* --- Classnames ------------------------------------------------------------------------------------ */
 
-.table { border: 1px solid var(--hair); border-radius: 22px; overflow: hidden; background: var(--surface); }
+/* clip, not hidden: hidden makes the table its own scroller, so the sticky header sat 52px down inside it, over the
+   first row; clipped, the header sticks under the nav as the page scrolls */
+.table { border: 1px solid var(--hair); border-radius: 22px; overflow: hidden; overflow: clip; background: var(--surface); }
 .table table { width: 100%; border-collapse: collapse; }
 .table th { position: sticky; top: 52px; z-index: 1; text-align: left; padding: 14px 20px; font-size: 13px; font-weight: 600;
   color: var(--muted); background: var(--surface); border-bottom: 1px solid var(--hair); }
@@ -408,7 +419,10 @@ b { font-weight: 600; }
   .how li::after { display: none; }
   .legend { grid-template-columns: 1fr; gap: 14px; margin-top: 40px; }
   .search input { width: 100%; }
-  .tools .search, .tools .select { flex: 1 1 100%; }
+  .tools .search, .tools .select, .tools .dl-group { flex: 1 1 100%; }
+  .dl-group { flex-wrap: nowrap; }
+  .dl-group .dl { flex: 1 1 0; padding: 0 10px; }
+  .dl .long { display: none; }
   .select select { width: 100%; }
   .seg, #animal-filter { display: flex; flex-wrap: nowrap; justify-content: flex-start; width: auto; max-width: 100%;
     margin-bottom: 24px; overflow-x: auto; scrollbar-width: none; }
