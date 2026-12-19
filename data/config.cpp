@@ -26,9 +26,7 @@ class CfgPatches
 
 /*
 
-
 	Fauna
-
 
 */
 class FoodAnimationSources;
@@ -57,7 +55,6 @@ class cfgVehicles
 	class MackerelFilletMeat;
 	class Headdress_Bear;
 	class Lard;
-
 
 	class geb_Chimp: Animal_UrsusArctos
 	{
@@ -1184,7 +1181,6 @@ class cfgVehicles
 		};
 	};
 
-
 	//Goat Skeleton
 	class geb_Rabbit : AnimalBase
 	{
@@ -1723,7 +1719,6 @@ class cfgVehicles
 		};
 	};
 
-
 	//Cow Skeleton
 	class geb_Camel: AnimalBase
 	{
@@ -1757,27 +1752,27 @@ class cfgVehicles
 					hitpoints=500;
 					healthLevels[]=
 					{
-						
+
 						{
 							1,
 							{}
 						},
-						
+
 						{
 							0.69999999,
 							{}
 						},
-						
+
 						{
 							0.5,
 							{}
 						},
-						
+
 						{
 							0.30000001,
 							{}
 						},
-						
+
 						{
 							0,
 							{}
@@ -2410,7 +2405,6 @@ class cfgVehicles
 		};
 	};
 
-
 	//Cow Skeleton
 	class geb_Elephant: Animal_BosTaurus
 	{
@@ -2444,27 +2438,27 @@ class cfgVehicles
 					hitpoints=1600;
 					healthLevels[]=
 					{
-						
+
 						{
 							1,
 							{}
 						},
-						
+
 						{
 							0.69999999,
 							{}
 						},
-						
+
 						{
 							0.5,
 							{}
 						},
-						
+
 						{
 							0.30000001,
 							{}
 						},
-						
+
 						{
 							0,
 							{}
@@ -3075,27 +3069,27 @@ class cfgVehicles
 					hitpoints=1100;
 					healthLevels[]=
 					{
-						
+
 						{
 							1,
 							{}
 						},
-						
+
 						{
 							0.69999999,
 							{}
 						},
-						
+
 						{
 							0.5,
 							{}
 						},
-						
+
 						{
 							0.30000001,
 							{}
 						},
-						
+
 						{
 							0,
 							{}
@@ -5358,27 +5352,27 @@ class cfgVehicles
 					hitpoints=700;
 					healthLevels[]=
 					{
-						
+
 						{
 							1,
 							{}
 						},
-						
+
 						{
 							0.69999999,
 							{}
 						},
-						
+
 						{
 							0.5,
 							{}
 						},
-						
+
 						{
 							0.30000001,
 							{}
 						},
-						
+
 						{
 							0,
 							{}
@@ -6045,27 +6039,27 @@ class cfgVehicles
 					hitpoints=280;
 					healthLevels[]=
 					{
-						
+
 						{
 							1,
 							{}
 						},
-						
+
 						{
 							0.69999999,
 							{}
 						},
-						
+
 						{
 							0.5,
 							{}
 						},
-						
+
 						{
 							0.30000001,
 							{}
 						},
-						
+
 						{
 							0,
 							{}
@@ -6740,27 +6734,27 @@ class cfgVehicles
 					hitpoints=160;
 					healthLevels[]=
 					{
-						
+
 						{
 							1,
 							{}
 						},
-						
+
 						{
 							0.69999999,
 							{}
 						},
-						
+
 						{
 							0.5,
 							{}
 						},
-						
+
 						{
 							0.30000001,
 							{}
 						},
-						
+
 						{
 							0,
 							{}
@@ -8156,7 +8150,6 @@ class cfgVehicles
 		};
 	};
 
-
 	// geb_Mallard: the mallard, land duck and free duck (tools/duck/make_config.py)
 	class geb_Mallard : AnimalBase
 	{
@@ -8965,7 +8958,6 @@ class cfgVehicles
 			"dz\gear\food\data\meat_breast_rotten.rvmat"
 		};
 	};
-
 
 	//Bear Skeleton
 	class geb_Blackbear: Animal_UrsusArctos

@@ -82,7 +82,7 @@ class CfgSoundShaders
 	{
 		samples[]=
 		{
-			
+
 			{
 				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_01",
 				0.80000001
@@ -95,22 +95,22 @@ class CfgSoundShaders
 	{
 		samples[]=
 		{
-			
+
 			{
 				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_01",
 				0.80000001
 			},
-			
+
 			{
 				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_02",
 				0.80000001
 			},
-			
+
 			{
 				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_03",
 				0.80000001
 			},
-			
+
 			{
 				"DZ\sounds\ai\animals\brown_hare\pain\brown_hare_pain_01",
 				0.80000001
@@ -119,7 +119,6 @@ class CfgSoundShaders
 		volume=0.2;
 		range=44;
 	};
-
 
 	class rabbit_Agr
 	{
