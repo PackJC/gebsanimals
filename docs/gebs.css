@@ -1,0 +1,184 @@
+/* The shared look of every Geb's mod site: a sky in the mod's own colours, the pine treeline from the logos and
+   plain solid surfaces. This same file sits in each mod's docs folder, beside gebs/, and loads after the site's own
+   stylesheet. A page picks its colours with data-mod on <html>. Change it here, then copy it to the other mods. */
+
+:root {
+  --nav-h: 60px;
+  --ground: 84px;
+  --trees: clamp(110px, 17vw, 230px);
+}
+html[data-mod] { --shore: var(--near); --bg: #fff; --soft: var(--tint); --tile: var(--tint); --link: var(--accent); scroll-padding-top: 84px; }
+
+@media (prefers-color-scheme: dark) {
+  html[data-mod] { --shore: var(--night); --bg: var(--night); --soft: var(--night-soft); --surface: var(--night-card); --tile: var(--night-card);
+    --menu: var(--night-card); --code-bg: #0a0a0c; }
+}
+
+/* --- One sky for each mod ------------------------------------------------------------------------ */
+
+[data-mod="animals"] {
+  --top: #3d1016;
+  --sky: radial-gradient(46% 40% at 50% 74%, #ffb36b 0, rgba(255, 140, 80, .55) 45%, transparent 100%), linear-gradient(#3d1016, #8c2a20 48%, #e0643a 82%);
+  --far: #7d2a1c; --near: #1d0b0a; --deep: #1d0b0a; --tint: #fbf3f0;
+  --night: #100a09; --night-soft: #180e0c; --night-card: #241613;
+}
+[data-mod="plants"] {
+  --top: #0b3a25;
+  --sky: radial-gradient(46% 40% at 50% 74%, #e9f59a 0, rgba(180, 225, 110, .5) 45%, transparent 100%), linear-gradient(#0b3a25, #1c7046 48%, #7fbf5a 82%);
+  --far: #1f6a3f; --near: #08190f; --deep: #08190f; --tint: #f1f8f2;
+  --night: #080d0a; --night-soft: #0d1510; --night-card: #15211a;
+}
+[data-mod="mushrooms"] {
+  --top: #321803;
+  --sky: radial-gradient(46% 40% at 50% 74%, #ffdf9a 0, rgba(250, 180, 80, .55) 45%, transparent 100%), linear-gradient(#321803, #864407 48%, #dd8c2c 82%);
+  --far: #74400d; --near: #190d03; --deep: #190d03; --tint: #fbf5ec;
+  --night: #0f0a05; --night-soft: #171008; --night-card: #231910;
+}
+[data-mod="fish"] {
+  --top: #0f3357;
+  --sky: linear-gradient(#0f3357, #2c5c86 calc(100% - var(--ground) - 210px), #d9814a calc(100% - var(--ground)));
+  --far: #35506b; --near: #0b2036; --deep: #061a2c; --tint: #eff6fc;
+  --night: #070b10; --night-soft: #0b1219; --night-card: #131e29;
+}
+[data-mod="aircraft"] {
+  --top: #0c4c92;
+  --sky: linear-gradient(#0c4c92, #2478c8 46%, #8fcaf3 84%);
+  --far: #3d7296; --near: #0b2433; --deep: #071a26; --tint: #eff6fc;
+  --night: #070b10; --night-soft: #0b1219; --night-card: #131e29;
+}
+[data-mod="alien"] {
+  --top: #020a08;
+  --sky: radial-gradient(48% 42% at 50% 80%, rgba(120, 255, 150, .75) 0, rgba(60, 210, 110, .34) 45%, transparent 100%), linear-gradient(#020a08, #07291d 55%, #0f5a38 86%);
+  --far: #0d4a30; --near: #020b07; --deep: #020b07; --tint: #eff9f2;
+  --night: #060a08; --night-soft: #0a120e; --night-card: #121d17;
+}
+[data-mod="smokies"] {
+  --top: #161b38;
+  --sky: linear-gradient(#161b38, rgba(22, 27, 56, .66) 34%, rgba(22, 27, 56, .5) 62%, rgba(22, 27, 56, .05) 90%), url(assets/img/hero.webp) center 62% / cover, #4a55a8;
+  --far: transparent; --near: #0e1220; --deep: #0e1220; --tint: #f3f4fc;
+  --night: #090a10; --night-soft: #0e1019; --night-card: #171a28;
+}
+
+/* --- Navigation: a solid bar in the colour the sky starts with, so the two read as one ----------------- */
+
+.nav { background: var(--top); border: 0; box-shadow: none; color: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.nav-inner { height: var(--nav-h); }
+.nav .brand { min-width: 0; color: #fff; }
+.nav .brand .glyph { background: #fff; }
+.nav .brand svg { fill: #fff; }
+.nav .brand span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.nav .pill.small, .nav .menu { flex: none; }
+.nav .menu span { background: #fff; }
+.nav-links a { color: rgba(255, 255, 255, .76); font-weight: 500; }
+.nav-links a:hover, .nav-links a.active, .nav-links a[aria-current] { color: #fff; }
+.nav .pill.small { min-height: 36px; padding: 0 18px; background: #fff; color: #16161a; font-size: 14px; }
+.nav .pill.small:hover { background: rgba(255, 255, 255, .86); }
+
+/* --- Hero ------------------------------------------------------------------------------------------ */
+
+.hero { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; overflow: hidden;
+  min-height: min(82vh, 780px); padding: 72px var(--gutter) 0;
+  background: linear-gradient(var(--near), var(--shore) 90%) left bottom -2px / 100% calc(var(--ground) + 2px) no-repeat, var(--sky); color: #fff; text-align: center; }
+.hero::before, .hero::after { content: ""; position: absolute; left: 0; right: 0; z-index: -1; pointer-events: none;
+  bottom: calc(var(--ground) - 2px); height: var(--trees); background: var(--far); clip-path: inset(4px 0 0);
+  -webkit-mask: url(gebs/trees-far.svg) center bottom / auto 100% repeat-x; mask: url(gebs/trees-far.svg) center bottom / auto 100% repeat-x; }
+.hero::after { bottom: calc(var(--ground) - 5px); height: calc(var(--trees) * .72); background: var(--near);
+  -webkit-mask-image: url(gebs/trees-near.svg); mask-image: url(gebs/trees-near.svg); }
+.hero .eyebrow { display: block; margin: 0 0 14px; color: rgba(255, 255, 255, .88); font: 600 17px/1.3 var(--font);
+  letter-spacing: -.01em; text-transform: none; }
+.hero h1 { max-width: 14ch; font-size: clamp(46px, 8.6vw, 108px); line-height: 1; text-wrap: balance; color: #fff; background: none;
+  -webkit-text-fill-color: currentColor; text-shadow: 0 2px 30px rgba(0, 0, 0, .18); }
+.hero .lede { max-width: 700px; margin-top: 20px; color: rgba(255, 255, 255, .92); font-size: clamp(18px, 2vw, 22px); line-height: 1.4;
+  text-wrap: pretty; text-shadow: 0 1px 14px rgba(0, 0, 0, .25); }
+.hero .lede b { color: #fff; }
+.hero .cta { gap: 12px; margin-top: 28px; }
+.hero .pill, .hero .link-arrow { min-height: 50px; padding: 0 26px; border-radius: 999px; font-size: 17px; font-weight: 600; box-shadow: none; }
+.hero .pill { background: #fff; color: #16161a; }
+.hero .pill:hover { background: rgba(255, 255, 255, .88); box-shadow: none; }
+.hero .pill:not([hidden]) + .pill, .hero .link-arrow { display: inline-flex; align-items: center; border: 2px solid rgba(255, 255, 255, .8);
+  background: none; color: #fff; }
+.hero .pill:not([hidden]) + .pill:hover, .hero .link-arrow:hover { background: #fff; color: #16161a; text-decoration: none; }
+.hero .link-arrow::after { content: none; }
+.hero .fine { margin: 18px 0 0; color: rgba(255, 255, 255, .84); font-size: 15px; }
+.hero .badges { margin-top: 14px; }
+.hero .lineup { width: 100%; margin-top: auto; padding: 44px 12px 20px; }
+.hero .lineup::after { content: none; }
+.hero .lineup img { filter: drop-shadow(0 14px 10px rgba(0, 0, 0, .45)); }
+
+/* fish swim under the waterline, planes fly over the trees */
+[data-mod="fish"] { --ground: clamp(200px, 27vw, 320px); --trees: clamp(56px, 7vw, 92px); }
+[data-mod="fish"] .hero { background: linear-gradient(#3f8db8, #125a8c 30%, #07294a 74%, var(--shore) 97%) left bottom -2px / 100% calc(var(--ground) + 2px) no-repeat, var(--sky); }
+[data-mod="fish"] .hero .lineup { height: var(--ground); margin-top: calc(var(--trees) + 26px); padding: 0 12px 24px; }
+[data-mod="smokies"] .hero { padding-bottom: calc(var(--ground) + var(--trees) * .72 + 8px); }
+[data-mod="smokies"] { --ground: 36px; }
+[data-mod="mushrooms"] .lineup { max-width: 940px; }
+[data-mod="aircraft"] { --ground: 48px; }
+[data-mod="aircraft"] .lineup { padding-bottom: 160px; }
+[data-mod="aircraft"] .lineup img { filter: drop-shadow(0 20px 18px rgba(4, 30, 60, .35)); }
+
+/* --- Stats: a plain row of numbers on the ground under the scene ------------------------------------- */
+
+.stats { width: 100%; margin: 0; padding: 40px max(var(--gutter), calc((100% - 1080px) / 2)) 52px; border: 0; border-radius: 0; background: var(--shore);
+  box-shadow: none; color: #fff; }
+.stat { border-color: rgba(255, 255, 255, .16); }
+.stat b { color: #fff; font-size: clamp(30px, 4.2vw, 50px); font-variant-numeric: tabular-nums; }
+.stat span { margin-top: 8px; color: rgba(255, 255, 255, .72); }
+
+/* --- Sections -------------------------------------------------------------------------------------- */
+
+/* where a dark section follows the stats, the ground runs on into it */
+.band { padding: 104px 0; background: var(--bg); }
+main:has(> .stats + .band.dark) { --shore: var(--deep); }
+.band.dark { background: var(--deep); --surface: rgba(255, 255, 255, .08); --tile: rgba(255, 255, 255, .1); --soft: rgba(255, 255, 255, .1);
+  --muted: rgba(255, 255, 255, .7); --hair: rgba(255, 255, 255, .13); --link: #fff; }
+.head { margin-bottom: 40px; }
+.head h2 { font-size: clamp(34px, 5vw, 58px); text-wrap: balance; }
+.head .eyebrow { font-size: 16px; }
+.sub { font-size: clamp(17px, 1.7vw, 20px); line-height: 1.5; }
+.num { background: var(--accent); color: var(--accent-text); }
+.card, .tile, .panel, .callout, .how li, .feature, .item { border-radius: 14px; }
+.card, .table, .tile { border: 1px solid var(--hair); }
+.band .card { box-shadow: none; }
+.table th { top: var(--nav-h); }
+
+/* --- Footer: the trees again, and every other mod --------------------------------------------------- */
+
+.foot { position: relative; border: 0; background: var(--deep); color: rgba(255, 255, 255, .62); font-size: 13px; }
+.foot::before { content: ""; position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: clamp(56px, 8vw, 104px);
+  background: var(--deep); pointer-events: none; clip-path: inset(3px 0 0);
+  -webkit-mask: url(gebs/trees-near.svg) center bottom / auto 100% repeat-x; mask: url(gebs/trees-near.svg) center bottom / auto 100% repeat-x; }
+main > section:last-child { padding-bottom: calc(96px + clamp(56px, 8vw, 104px)); }
+.foot .brand, .foot nav a, .foot p a { color: #fff; }
+.foot .brand .glyph { background: #fff; }
+.foot .brand svg { fill: #fff; }
+.foot-top { border-color: rgba(255, 255, 255, .14); }
+.foot nav { flex-wrap: wrap; }
+.foot .family { gap: 8px 22px; margin-bottom: 22px; }
+.foot .family span { flex: 0 0 100%; color: rgba(255, 255, 255, .62); }
+.foot .family a { color: #fff; }
+.foot .family a[aria-current] { color: rgba(255, 255, 255, .5); }
+
+/* Sections are there from the start: nothing waits for a scroll */
+.js .reveal { opacity: 1; transform: none; }
+
+@media (max-width: 960px) {
+  .nav-links { top: var(--nav-h); background: var(--top); border-bottom: 1px solid rgba(255, 255, 255, .16); }
+  .nav-links a { color: #fff; border-color: rgba(255, 255, 255, .16); }
+  .nav-links a:last-child { border-bottom: 0; }
+}
+@media (max-width: 720px) {
+  :root { --ground: 48px; }
+  .nav-inner { gap: 10px; }
+  .hero { min-height: 0; padding-top: 48px; }
+  .hero .lineup { padding: 56px 0 14px; }
+  [data-mod="aircraft"] .lineup { padding-bottom: 96px; }
+  [data-mod="fish"] { --ground: 180px; }
+  [data-mod="aircraft"] { --ground: 36px; }
+  .stats { padding: 28px 12px 36px; row-gap: 24px; }
+  .band { padding: 72px 0; }
+}
+@media (max-width: 420px) {
+  .nav .brand { font-size: 15px; gap: 7px; }
+  .nav .pill.small { padding: 0 13px; font-size: 13px; }
+}
+code { overflow-wrap: anywhere; }

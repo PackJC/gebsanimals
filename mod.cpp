@@ -1,6 +1,6 @@
 name = "Geb's Animals";
 dir = "gebsanimals";
-overview = "Geb's Animals: 29 new animals for DayZ";
+overview = "Geb's Animals: 30 new animals for DayZ";
 credits = "Geb";
 author = "Geb";
 authorID = "0";

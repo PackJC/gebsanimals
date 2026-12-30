@@ -1,8 +1,6 @@
 <h1 align="center">
   <br>
-  <img src=".github/logo.png" alt="Geb's Animals" width="500"/>
-  <br>
-  <a href="https://discord.gg/G8uSGZ8yyf" style="width:250"><img src="https://i.imgur.com/4IyA522.png" alt="Join Our Discord" width="250" style="margin-left:9%"/></a><img src="https://i.imgur.com/3rhti8A.gif" alt="Like & Favorite" width="500" style="margin-left:-10%"/>
+  <a href="https://packjc.github.io/gebsanimals/"><img src=".github/logo.png" alt="Geb's Animals" width="500"></a>
   <br>
 </h1>
 
@@ -13,16 +11,18 @@
   <img alt="DayZ Version" src="https://img.shields.io/badge/DayZ-v1.30-teal?style=for-the-badge">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2764114664"><img alt="Workshop Subscribers" src="https://img.shields.io/steam/subscriptions/2764114664?style=for-the-badge&color=purple&label=Workshop%20Subs"></a>
   <a href="https://packjc.github.io/gebsanimals/"><img alt="Website" src="https://img.shields.io/badge/Website-Field%20Guide-c0392b?style=for-the-badge"></a>
+  <a href="https://discord.gg/G8uSGZ8yyf"><img alt="Join the Discord" src="https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">
   <a href="https://packjc.github.io/gebsanimals/">Website</a> •
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2764114664">Steam Workshop</a> •
   <a href="#key-features">Key Features</a> •
   <a href="#installation">Installation</a> •
-  <a href="#main-classnames">Classnames</a> •
+  <a href="#classnames">Classnames</a> •
+  <a href="CHANGELOG.md">Changelog</a> •
   <a href="#credits">Credits</a> •
-  <a href="#license">License & Terms</a> •
-  <a href='CHANGELOG.md'>Change Log</a>
+  <a href="#license">License &amp; Terms</a>
 </p>
 
 ## Information
@@ -47,21 +47,7 @@ The animals are server-configured Central Economy encounters rather than free fo
 * **Crafting**: a coonskin cap from a raccoon pelt and tail.
 * **Server-controlled by design**: nothing replaces vanilla wildlife. Each animal has its own event and territory, so it lives in groups of its own kind beside the vanilla herds, in the zones of the vanilla animal it moves like (the bears where the brown bear lives, camels and gazelles on the red deer's land, the cheetah and the giant spider on the wolves'), on any map that has them (the mallards, whales and crabs excepted: they spawn by themselves, and `gebsanimals-settings.json` switches each off or sets how many there are). You add only the species you want, and each one's numbers are its own event's.
 * **Ready-made economy files**: on start the server writes the types, the events and the territories to `$profile:Gebs/mpmissions/`, like Gebsfish, and only rewrites them when the mod updates.
-* Supported languages:
-  - English
-  - Czech
-  - German
-  - Russian
-  - Polish
-  - Hungarian
-  - Italian
-  - Spanish
-  - French
-  - Chinese (Traditional and Simplified)
-  - Japanese
-  - Portuguese
-  > **Note**
-  > Although supported languages are listed above, we cannot verify complete accuracy. If you are a native speaker and notice anything wrong, please reach out to us in the Discord via a ticket to assist us in getting proper translations.
+* **Supported languages**: English, Czech, German, Russian, Polish, Hungarian, Italian, Spanish, French, Chinese (Traditional and Simplified), Japanese and Portuguese. If you're a native speaker and spot a bad translation, please tell us in the [Discord](https://discord.gg/G8uSGZ8yyf).
 
 ## Installation
 
@@ -74,7 +60,7 @@ The animals are server-configured Central Economy encounters rather than free fo
 
 The [server-owner guide](https://packjc.github.io/gebsanimals/#setup) walks through every step, with copy-ready XML.
 
-## Main Classnames
+## Classnames
 
 | Category | Classnames |
 | --- | --- |
@@ -84,24 +70,25 @@ The [server-owner guide](https://packjc.github.io/gebsanimals/#setup) walks thro
 | Resources | `geb_ElephantTusk`, `geb_RacoonTail`, `geb_WaterBuffaloHorn`, `geb_RiverBuffaloHorn`, `geb_SpiderSilk` |
 | Clothing | `geb_RacoonSkinCap` (crafted), `geb_Headdress_BlackBear`, `geb_Headdress_PolarBear`, `geb_Headdress_Panda` (from skinning the bears) |
 
-The complete searchable list of 75 public config classes is on the [project website](https://packjc.github.io/gebsanimals/#classnames), to copy or to download as [a plain list](https://packjc.github.io/gebsanimals/assets/gebsanimals-classnames.txt) or [a CSV](https://packjc.github.io/gebsanimals/assets/gebsanimals-classnames.csv).
+The complete searchable list of 75 public config classes is on the [website](https://packjc.github.io/gebsanimals/#classnames), to copy or to download as [a plain list](https://packjc.github.io/gebsanimals/assets/gebsanimals-classnames.txt) or [a CSV](https://packjc.github.io/gebsanimals/assets/gebsanimals-classnames.csv).
 
-## The Geb's family
+## The Geb's Family
 
 Every mod by Geb stands on its own, so a server can run the ones it wants:
 
 * [Gebsfish](https://github.com/PackJC/gebsfish) ([wiki](https://packjc.github.io/gebsfish/)): the fishing overhaul, with 94 catchable species, rods, lures, coolers, the jon boat and more
 * [Geb's Animals](https://github.com/PackJC/gebsanimals) ([website](https://packjc.github.io/gebsanimals/)) (this mod): 30 wildlife species
-* [Geb's Plants](https://github.com/PackJC/gebsplants) ([website](https://packjc.github.io/gebsplants/)): 30 garden crops including wild ginseng
+* [Geb's Plants](https://github.com/PackJC/gebsplants) ([website](https://packjc.github.io/gebsplants/)): 85 garden crops including wild ginseng and berries
 * [Geb's Mushrooms](https://github.com/PackJC/gebsmushrooms) ([website](https://packjc.github.io/gebsmushrooms/)): 69 edible, poisonous and psychedelic fungi
 * [Alien Invasion](https://github.com/PackJC/alieninvasion) ([website](https://packjc.github.io/alieninvasion/)): UFO crash sites, Little Green Men and the Montauk plasma rifle
-* [Thanksgiving](https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800) (Workshop): Pilgrim clothes, turkeys and a flintlock musket for the holiday
-* [Great Smoky Mountains](https://github.com/PackJC/greatsmokymountains) ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2812533524)): a 20 x 20 km map of the Smokies at real scale
+* [Geb's Aircraft](https://github.com/PackJC/gebsaircraft) ([website](https://packjc.github.io/gebsaircraft/)): flyable planes, the Super Cub and the Bf 109, on wheels or on floats
+* [Great Smoky Mountains](https://github.com/PackJC/greatsmokymountains) ([website](https://packjc.github.io/greatsmokymountains/)): a 20 x 20 km map of the Smokies at real scale
 
 Geb's Animals, Plants and Mushrooms used to be one mod, **Geb's Flora & Fauna**. The classnames are unchanged: a server that ran it should load all three to keep every item players already have, because leaving one out deletes its items from the server's storage at the next restart.
 
 ## Credits
 
+- Geb, creator and author
 - [CADNav](https://www.cadnav.com/) for the camel, elephant, chimpanzee, cheetah, peacock, rabbit, giraffe, penguin, mallard, bison, sea lion, humpback whale, water buffalo, Thomson's gazelle and giant spider models
 - [Brown Raccoon model](https://www.turbosquid.com/3d-models/3d-fully-rigged-brown-raccoon-model-1710706) and [Rigged Turkey model](https://www.turbosquid.com/3d-models/turkey-rigged-3d-model-1602065)
 - SoundBible's [chimpanzee](https://soundbible.com/1188-Chimpanzee.html) (Attribution 3.0) and [elephant](https://soundbible.com/1140-Elephant.html) recordings
@@ -129,13 +116,14 @@ Geb's Animals, Plants and Mushrooms used to be one mod, **Geb's Flora & Fauna**.
 
 ## Support
 
-If you like this project and think it has improved your server in any way, consider contributing! We are always looking for help with ideas, new models, and any monetary support that can help improve the mod. Open a ticket in the [Discord](https://discord.gg/G8uSGZ8yyf) to discuss how you can contribute, or report a bug on [GitHub](https://github.com/PackJC/gebsanimals/issues).
+If you like Geb's Animals and think it has improved your server in any way, consider contributing! We are always looking for help with ideas, new models, and any monetary support that can help improve the mod. Open a ticket in the [Discord](https://discord.gg/G8uSGZ8yyf) to discuss how you can contribute, or report a bug on [GitHub](https://github.com/PackJC/gebsanimals/issues).
 
 ## License
 
 [Attribution-NonCommercial-NoDerivatives 4.0 International](https://github.com/PackJC/gebsanimals/blob/master/LICENSE)
 
 ## Usage & Terms
+
 This item is NOT authorized (strictly forbidden) for any of these conditions:
 - posting on Steam, except under the Steam account Cole.
 - hosting on any download server other than Geb's Animals current workshop download.
@@ -144,12 +132,17 @@ This item is NOT authorized (strictly forbidden) for any of these conditions:
 - to create derivative works.
 
 ## PERMISSION IS NOT GRANTED FOR THIS MOD TO BE INCLUDED IN A "SERVER PACK" or "MOD PACK" DO NOT EVEN ASK TO REPACK. NO. NOT ALLOWED.
+
 Use a Collection if you want to include this mod on your server for your users.
 
 ## Monetization
-You are hereby given monetization approval under the conditions that you follow the DayZ Server Monetization agreement and have obtained permission from Bohemia. Read more here https://www.bohemia.net/monetization
+
+You are hereby given monetization approval under the conditions that you follow the DayZ Server Monetization agreement and have obtained permission from Bohemia. Read more here: https://www.bohemia.net/monetization
 
 ## Donations
-We accept donations at https://www.paypal.com/paypalme/packjc every dollar counts and we greatly appreciate any contributions!
+
+We accept donations at https://www.paypal.com/paypalme/packjc. Every dollar counts and we greatly appreciate any contributions!
 
 ### Copyright © Smoky Mountain Software 2022-2026
+
+DayZ and Bohemia Interactive are trademarks or registered trademarks of Bohemia Interactive. This community project is not affiliated with or endorsed by Bohemia Interactive.

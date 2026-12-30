@@ -54,10 +54,10 @@ Every mod by Geb stands on its own, so a server can run the ones it wants:
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2757509117]Gebsfish[/url]: the fishing overhaul, with 94 catchable species, rods, lures, coolers, the jon boat and more
 [*] [b]Geb's Animals[/b] (this mod): 30 wildlife species
-[*] [url=https://packjc.github.io/gebsplants/]Geb's Plants[/url]: 30 garden crops including wild ginseng
-[*] [url=https://packjc.github.io/gebsmushrooms/]Geb's Mushrooms[/url]: 69 edible, poisonous and psychedelic fungi
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344]Geb's Plants[/url]: 85 garden crops including wild ginseng and berries
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3823626210]Geb's Mushrooms[/url]: 69 edible, poisonous and psychedelic fungi
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2840597308]Alien Invasion[/url]: UFO crash sites, Little Green Men and the Montauk plasma rifle
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800]Thanksgiving[/url]: Pilgrim clothes, turkeys and a flintlock musket for the holiday
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800]Geb's Aircraft[/url]: flyable planes, the Super Cub and the Bf 109, on wheels or on floats
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2812533524]Great Smoky Mountains[/url]: a 20 x 20 km map of the Smokies at real scale
 [/list]
 
