@@ -100,7 +100,6 @@ html[data-mod] { --shore: var(--near); --bg: #fff; --soft: var(--tint); --tile: 
 .hero .pill:not([hidden]) + .pill:hover, .hero .link-arrow:hover { background: #fff; color: #16161a; text-decoration: none; }
 .hero .link-arrow::after { content: none; }
 .hero .fine { margin: 18px 0 0; color: rgba(255, 255, 255, .84); font-size: 15px; }
-.hero .badges { margin-top: 14px; }
 .hero .lineup { width: 100%; margin-top: auto; padding: 44px 12px 20px; }
 .hero .lineup::after { content: none; }
 .hero .lineup img { filter: drop-shadow(0 14px 10px rgba(0, 0, 0, .45)); }
@@ -136,9 +135,25 @@ main:has(> .stats + .band.dark) { --shore: var(--deep); }
 .head .eyebrow { font-size: 16px; }
 .sub { font-size: clamp(17px, 1.7vw, 20px); line-height: 1.5; }
 .num { background: var(--accent); color: var(--accent-text); }
-.card, .tile, .panel, .callout, .how li, .feature, .item { border-radius: 14px; }
-.card, .table, .tile { border: 1px solid var(--hair); }
-.band .card { box-shadow: none; }
+.card, .tile, .panel, .how li, .feature, .item { border-radius: 14px; }
+.card, .tile, .item, .band .table, .band.soft .panel { border: 1px solid var(--hair); }
+.band .card, .band .item, .band .table, .band .panel { box-shadow: none; }
+
+/* What a mod adds: three cards to a row, each with a short bar in the mod's colour */
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.tile { padding: 30px 28px 32px; background: var(--tile); }
+.tile::before { content: ""; display: block; width: 28px; height: 4px; margin-bottom: 20px; border-radius: 2px; background: var(--accent); }
+.tile h3 { margin: 0 0 8px; font-size: 21px; font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
+.tile p { margin: 0; color: var(--muted); font-size: 16px; }
+@media (min-width: 721px) { .grid.cards { grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); } }
+@media (max-width: 960px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 720px) {
+  .tiles { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .tile { padding: 24px 22px 26px; }
+}
 .table th { top: var(--nav-h); }
 
 /* --- Footer: the trees again, and every other mod --------------------------------------------------- */
@@ -161,6 +176,17 @@ main > section:last-child { padding-bottom: calc(96px + clamp(56px, 8vw, 104px))
 /* Sections are there from the start: nothing waits for a scroll */
 .js .reveal { opacity: 1; transform: none; }
 
+/* The menu folds into a button at 960 px, or sooner on the sites with more links in it */
+@media (max-width: 1100px) {
+  [data-mod="fish"] .nav-links { top: var(--nav-h); background: var(--top); border-bottom: 1px solid rgba(255, 255, 255, .16); }
+  [data-mod="fish"] .nav-links a { color: #fff; border-color: rgba(255, 255, 255, .16); }
+  [data-mod="fish"] .nav-links a:last-child { border-bottom: 0; }
+}
+@media (max-width: 1060px) {
+  [data-mod="aircraft"] .nav-links, [data-mod="alien"] .nav-links { top: var(--nav-h); background: var(--top); border-bottom: 1px solid rgba(255, 255, 255, .16); }
+  [data-mod="aircraft"] .nav-links a, [data-mod="alien"] .nav-links a { color: #fff; border-color: rgba(255, 255, 255, .16); }
+  [data-mod="aircraft"] .nav-links a:last-child, [data-mod="alien"] .nav-links a:last-child { border-bottom: 0; }
+}
 @media (max-width: 960px) {
   .nav-links { top: var(--nav-h); background: var(--top); border-bottom: 1px solid rgba(255, 255, 255, .16); }
   .nav-links a { color: #fff; border-color: rgba(255, 255, 255, .16); }
